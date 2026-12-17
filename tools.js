@@ -56,7 +56,7 @@ window.TOOLS = [
   url: "https://munakanaanih-sys.github.io/Assessment_Tools/",
   img: { ar: "img/la_form_ar.webp", he: "img/la_form_he.webp" },
   img2: { ar: "img/la_prompt_ar.webp", he: "img/la_prompt_he.webp" },
-  video: { drive: "1uLH0bs_YUbLfuxDCT1lXenytZ2W5OIuM" },
+  video: { ar: { drive: "1uLH0bs_YUbLfuxDCT1lXenytZ2W5OIuM" }, he: { mp4: "files/languages-video-he.mp4" } },
   name:  { ar: "بناء امتحانات اللغات", he: "בניית מבחנים בשפות", en: "Language Exam Builder" },
   short: { ar: "امتحان أو اختبار قصير أو مهمة أو ورقة عمل في العربية والعبرية والإنجليزية، مع مفتاح تصحيح.",
            he: "מבחן, בוחן, משימה או דף עבודה בערבית, בעברית ובאנגלית, עם מחוון.",
@@ -74,7 +74,10 @@ window.TOOLS = [
   examples: [
     { kind: "PDF", url: "https://drive.google.com/file/d/1wJDK6fTo7u7FeAAgafH49HILKhmnLPvG/view?usp=drive_link",
       title: { ar: "امتحان مسح في الإنجليزية، الصف التاسع", he: "מבחן מיפוי באנגלית, כיתה ט׳", en: "English mapping exam, grade 9" },
-      desc:  { ar: "ست مهام حسب مجالات الكفاية", he: "שש משימות לפי תחומי הכשירות", en: "Six tasks by competency domain" } }
+      desc:  { ar: "ست مهام حسب مجالات الكفاية", he: "שש משימות לפי תחומי הכשירות", en: "Six tasks by competency domain" } },
+    { kind: "PDF", url: "files/languages-user-guide-he.pdf",
+      title: { ar: "دليل المستخدم بالعبرية", he: "מדריך למשתמש בעברית", en: "User guide (Hebrew)" },
+      desc:  { ar: "15 خطوة مع صور من المنصة، ومنها تحسين أداة قائمة واستوديو الاستماع", he: "15 צעדים עם צילומי מסך מהפלטפורמה, כולל שיפור כלי קיים ואולפן השמיעה", en: "15 steps with platform screenshots, including improving a tool and the listening studio" } }
   ]
 },
 {
