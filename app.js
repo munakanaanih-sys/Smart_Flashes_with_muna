@@ -10,7 +10,7 @@
       heroSub: "أدوات ذكية للمعلمين ومركّزي التقييم: بناء امتحانات، تقييم بديل، تصحيح، وتحليل مسوحات وخطط تدخّل. لكل أداة شرح وخطوات وفيديو وأمثلة من الميدان.",
       startH: "من وين نبدأ؟", startP: "اختاروا دوركم، ونقترح عليكم الأدوات الأنسب للبداية.", startAll: "أو تصفّحوا كل الأدوات ↓", startClose: "إخفاء",
       roles: [["teacher", "👩‍🏫", "معلم/ة", "أوراق عمل، تقييم بديل وتصحيح"], ["subject", "📚", "مركّز/ة موضوع", "امتحانات حسب المهارات وتخطيط مع الطاقم"], ["assess", "🎯", "مركّز/ة تقييم", "فحص امتحانات، مسوحات وخطط تدخّل"], ["lead", "🏫", "إدارة", "نتائج المدرسة، رزنامة وتقييم أصحاب الوظائف"]],
-      qrH: "QR للورشات", qrP: "امسحوا الرمز بالهاتف لفتح صفحة هذه الأداة.", qrDl: "تنزيل الرمز (PNG)", qrAll: "كل رموز QR للطباعة", qrPageH: "رموز QR لكل الأدوات", qrPageP: "للورشات والعروض: كل رمز يفتح صفحة الشرح والإرشاد للأداة على الهاتف. اطبعوا الصفحة أو نزّلوا رمزًا واحدًا.", print: "🖨️ طباعة", siteName: "الموقع كله",
+      see: "شاهدوا الأداة", vidSoonPill: "🎬 الفيديو قريبًا", tips: "نصائح", related: "أداة قريبة", qrH: "QR للورشات", qrP: "امسحوا الرمز بالهاتف لفتح صفحة هذه الأداة.", qrDl: "تنزيل الرمز (PNG)", qrAll: "كل رموز QR للطباعة", qrPageH: "رموز QR لكل الأدوات", qrPageP: "للورشات والعروض: كل رمز يفتح صفحة الشرح والإرشاد للأداة على الهاتف. اطبعوا الصفحة أو نزّلوا رمزًا واحدًا.", print: "🖨️ طباعة", siteName: "الموقع كله",
       heroCta: "استكشفوا الأدوات", heroAbout: "تعرّفوا عليّ",
       flow: [["📝", "تعبّئون نموذجًا قصيرًا"], ["✨", "تحصلون على برومبت كامل"], ["🤖", "تلصقونه في Claude"], ["✅", "تراجعون منتجًا جاهزًا"]],
       search: "ابحثوا عن أداة...", all: "الكل",
@@ -37,7 +37,7 @@
       heroSub: "כלים חכמים למורים ולרכזי הערכה: בניית מבחנים, הערכה חלופית, בדיקת מבחנים, וניתוח מיפויים ותוכניות התערבות. לכל כלי הסבר, שלבים, סרטון ודוגמאות מהשטח.",
       startH: "מאיפה מתחילים?", startP: "בחרו את התפקיד שלכם, ונציע את הכלים המתאימים להתחלה.", startAll: "או עיינו בכל הכלים ↓", startClose: "הסתרה",
       roles: [["teacher", "👩‍🏫", "מורה", "דפי עבודה, הערכה חלופית ובדיקת מבחנים"], ["subject", "📚", "רכז/ת מקצוע", "מבחנים לפי מיומנויות ותכנון עם הצוות"], ["assess", "🎯", "רכז/ת הערכה", "בדיקת מבחנים, מיפויים ותוכניות התערבות"], ["lead", "🏫", "הנהלה", "תוצאות בית הספר, לוח עבודה והערכת בעלי תפקידים"]],
-      qrH: "QR לסדנאות", qrP: "סרקו את הקוד בטלפון כדי לפתוח את עמוד הכלי.", qrDl: "הורדת הקוד (PNG)", qrAll: "כל קודי ה-QR להדפסה", qrPageH: "קודי QR לכל הכלים", qrPageP: "לסדנאות ולמצגות: כל קוד פותח בטלפון את עמוד ההסבר וההדרכה של הכלי. הדפיסו את העמוד או הורידו קוד בודד.", print: "🖨️ הדפסה", siteName: "האתר כולו",
+      see: "ככה זה נראה", vidSoonPill: "🎬 סרטון בקרוב", tips: "טיפים", related: "כלי קשור", qrH: "QR לסדנאות", qrP: "סרקו את הקוד בטלפון כדי לפתוח את עמוד הכלי.", qrDl: "הורדת הקוד (PNG)", qrAll: "כל קודי ה-QR להדפסה", qrPageH: "קודי QR לכל הכלים", qrPageP: "לסדנאות ולמצגות: כל קוד פותח בטלפון את עמוד ההסבר וההדרכה של הכלי. הדפיסו את העמוד או הורידו קוד בודד.", print: "🖨️ הדפסה", siteName: "האתר כולו",
       heroCta: "לכלים", heroAbout: "הכירו אותי",
       flow: [["📝", "ממלאים טופס קצר"], ["✨", "מקבלים פרומפט שלם"], ["🤖", "מדביקים ב-Claude"], ["✅", "בודקים תוצר מוכן"]],
       search: "חפשו כלי...", all: "הכול",
@@ -64,7 +64,7 @@
       heroSub: "Smart tools for teachers and assessment coordinators: exam building, alternative assessment, grading, mapping analysis and intervention plans. Every tool has an explanation, steps, a video and real examples.",
       startH: "Where do I start?", startP: "Choose your role and we'll suggest the best tools to begin with.", startAll: "or browse all the tools ↓", startClose: "Hide",
       roles: [["teacher", "👩‍🏫", "Teacher", "Worksheets, alternative assessment and grading"], ["subject", "📚", "Subject coordinator", "Skill-based exams and planning with the team"], ["assess", "🎯", "Assessment coordinator", "Exam review, mappings and intervention plans"], ["lead", "🏫", "School leadership", "School results, staff calendar and role evaluations"]],
-      qrH: "QR for workshops", qrP: "Scan with a phone to open this tool's page.", qrDl: "Download QR (PNG)", qrAll: "All QR codes for printing", qrPageH: "QR codes for every tool", qrPageP: "For workshops and presentations: each code opens the tool's guide page on a phone. Print this page or download a single code.", print: "🖨️ Print", siteName: "The whole site",
+      see: "See it in action", vidSoonPill: "🎬 Video coming soon", tips: "Tips", related: "Related tool", qrH: "QR for workshops", qrP: "Scan with a phone to open this tool's page.", qrDl: "Download QR (PNG)", qrAll: "All QR codes for printing", qrPageH: "QR codes for every tool", qrPageP: "For workshops and presentations: each code opens the tool's guide page on a phone. Print this page or download a single code.", print: "🖨️ Print", siteName: "The whole site",
       heroCta: "Explore the tools", heroAbout: "Meet me",
       flow: [["📝", "Fill in a short form"], ["✨", "Get a complete prompt"], ["🤖", "Paste it into Claude"], ["✅", "Review a ready product"]],
       search: "Search for a tool...", all: "All",
@@ -300,14 +300,23 @@
     var prev = TOOLS[(idx - 1 + TOOLS.length) % TOOLS.length], next = TOOLS[(idx + 1) % TOOLS.length];
     var openLabel = tl.urlLabel ? L(tl.urlLabel) : t("openTool");
     var shots = [img(tl.img), img(tl.img2)].filter(Boolean);
+    var gal = tl.gallery ? tl.gallery.map(function (g) { return { src: img(g.img), cap: L(g.cap) }; }) : shots.map(function (x) { return { src: x, cap: "" }; });
+    var tips = (tl.tips && (tl.tips[lang] || tl.tips.ar)) || [];
+    var top;
+    if (tl.video) top = '<div class="box"><h2>🎬 ' + t("video") + "</h2>" + videoHTML(tl.video) + "</div>";
+    else if (gal.length) top = '<div class="box"><h2>👀 ' + t("see") + ' <span class="soonpill">' + t("vidSoonPill") + '</span></h2><div class="gallery' + (gal.length === 1 ? " one" : "") + '">' +
+      gal.map(function (g) { return '<figure><img src="' + esc(g.src) + '" alt="" loading="lazy">' + (g.cap ? "<figcaption>" + esc(g.cap) + "</figcaption>" : "") + "</figure>"; }).join("") + "</div></div>";
+    else top = "";
+    if (!tl.video) shots = [];
     var ex = tl.examples || [];
     var steps = (tl.steps && (tl.steps[lang] || tl.steps.ar)) || [];
     var gets = (tl.get && (tl.get[lang] || tl.get.ar)) || [];
 
     var main =
-      '<div class="box"><h2>🎬 ' + t("video") + "</h2>" + videoHTML(tl.video) + "</div>" +
-      '<div class="box"><h2>💡 ' + t("whatIs") + "</h2><p style=\"margin:0\">" + esc(L(tl.about)) + "</p></div>" +
+      top +
+      '<div class="box"><h2>💡 ' + t("whatIs") + (!tl.video && !gal.length ? ' <span class="soonpill">' + t("vidSoonPill") + "</span>" : "") + "</h2><p style=\"margin:0\">" + esc(L(tl.about)) + "</p></div>" +
       '<div class="box"><h2>🪜 ' + t("howTo") + ' <span class="n">' + steps.length + "</span></h2><ol class=\"steps\">" + steps.map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("") + "</ol></div>" +
+      (tips.length ? '<div class="box"><h2>💡 ' + t("tips") + '</h2><ul class="gets">' + tips.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></div>" : "") +
       (tl.prompt ? '<div class="box prompt"><h2>✍️ ' + t("prompt") + '</h2><pre id="ptext"' + (tl.promptDir === "rtl" ? ' class="rtl"' : "") + ">" + esc(tl.prompt) + '</pre><button class="btn dark" id="copyBtn" type="button">' + t("copy") + "</button></div>" : "") +
       '<div class="box"><h2>🗂️ ' + t("examples") + (ex.length ? ' <span class="n">' + ex.length + "</span>" : "") + "</h2>" +
         (ex.length ? '<ul class="ex">' + ex.map(function (e) {
@@ -320,6 +329,7 @@
         (tl.guide ? '<a class="btn soft"' + ext(tl.guide) + ">📘 " + esc(tl.guideLabel ? L(tl.guideLabel) : t("guidePage")) + "</a>" : "") + "</div>" +
       '<div class="box"><h2>🎁 ' + t("youGet") + '</h2><ul class="gets">' + gets.map(function (g) { return "<li>" + esc(g) + "</li>"; }).join("") + "</ul></div>" +
       (shots.length ? '<div class="box"><h2>🖼️ ' + t("shots") + '</h2><div class="shots">' + shots.map(function (s) { return '<img src="' + esc(s) + '" alt="" loading="lazy">'; }).join("") + "</div></div>" : "") +
+      (tl.related ? tl.related.map(tool).filter(Boolean).map(function (r) { return '<a class="box relbox" href="#/tool/' + r.id + '"><small>🔗 ' + t("related") + "</small><b>" + (r.icon || "") + " " + esc(L(r.name)) + "</b><span>" + esc(L(r.short)) + "</span></a>"; }).join("") : "") +
       '<div class="box qrbox"><h2>📱 ' + t("qrH") + '</h2><img src="img/qr/' + tl.id + '.svg" alt="QR" width="180" height="180" onerror="this.parentNode.remove()"><p>' + t("qrP") + '</p><a class="btn soft" href="img/qr/' + tl.id + '.png" download="qr-' + tl.id + '.png">⬇ ' + t("qrDl") + '</a><a class="lnk" href="#/qr">' + t("qrAll") + "</a></div>" +
       '<div class="box" style="background:#fffaf0"><p style="margin:0;font-size:14.5px;color:var(--muted)">🔒 ' + t("remember") + "</p></div>" +
       "</div>";
@@ -343,7 +353,7 @@
       var fail = function () { cb.textContent = t("copyFail"); };
       try { navigator.clipboard.writeText(txt).then(ok, fail); } catch (e) { fail(); }
     });
-    app.querySelectorAll(".shots img").forEach(function (im) {
+    app.querySelectorAll(".shots img, .gallery img").forEach(function (im) {
       im.addEventListener("click", function () {
         var d = document.createElement("div"); d.className = "lb"; d.innerHTML = '<img src="' + im.src + '" alt="">';
         d.addEventListener("click", function () { d.remove(); }); document.body.appendChild(d);

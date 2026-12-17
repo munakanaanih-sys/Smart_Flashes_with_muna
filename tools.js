@@ -236,6 +236,15 @@ window.TOOLS = [
   id: "board", cat: "lesson", icon: "📷",
   url: "https://claude.ai/new",
   urlLabel: { ar: "افتحوا Claude", he: "פתחו את Claude", en: "Open Claude" },
+  gallery: [
+    { img: "img/board_before.webp", cap: { ar: "قبل: صورة اللوح كما رُفعت إلى Claude (حصة فيزياء، الحركة في خط مستقيم)", he: "לפני: צילום הלוח כפי שהועלה ל-Claude (שיעור פיזיקה, תנועה בקו ישר)", en: "Before: the board photo uploaded to Claude (physics, motion in a straight line)" } },
+    { img: "img/board_after_1.webp", cap: { ar: "بعد: الصفحة الأولى من ورقة العمل، بنفس الرموز والرسم الذي على اللوح", he: "אחרי: העמוד הראשון של דף העבודה, עם אותם סימנים ואיור כמו בלוח", en: "After: page one of the worksheet, with the same symbols and drawing as the board" } },
+    { img: "img/board_after_3.webp", cap: { ar: "بعد: صفحة طول المسار والإزاحة، مع تعريفات وجدول مقارنة", he: "אחרי: עמוד אורך מסלול והעתק, עם הגדרות וטבלת השוואה", en: "After: the path length and displacement page, with definitions and a comparison table" } }
+  ],
+  tips: { ar: ["صوّروا اللوح كله من الأمام، بدون انعكاس ضوء. إذا كان اللوح عريضًا صوّروه بصورتين وأرفقوهما معًا.", "اكتبوا الصف في الرسالة إن لم يكن واضحًا من اللوح.", "إذا لم يقرأ Claude جزءًا من اللوح سيقول ذلك: صحّحوه له في نفس المحادثة.", "لطلب تعديل: «اجعلها أسهل»، «أضف سؤالين تحدٍّ»، «قصّر الورقة لصفحتين»."],
+          he: ["צלמו את כל הלוח מלפנים, בלי השתקפות אור. אם הלוח רחב, צלמו שתי תמונות וצרפו את שתיהן.", "כתבו את הכיתה בהודעה אם היא לא ברורה מהלוח.", "אם Claude לא הצליח לקרוא חלק מהלוח הוא יגיד זאת: תקנו אותו באותה שיחה.", "לבקשת שינוי: ״תעשה קל יותר״, ״תוסיף שתי שאלות אתגר״, ״תקצר לשני עמודים״."],
+          en: ["Photograph the whole board straight on, without glare. For a wide board, take two photos and attach both.", "Mention the grade in your message if it isn't clear from the board.", "If Claude can't read part of the board it will say so: correct it in the same chat.", "To change something: \"make it easier\", \"add two challenge questions\", \"shorten to two pages\"."] },
+  related: ["worksheets-skill"],
   video: null,
   name:  { ar: "من اللوح إلى ورقة عمل", he: "מהלוח לדף עבודה", en: "From Board to Worksheet" },
   short: { ar: "صوّروا اللوح في نهاية الحصة واحصلوا على عارضة شرح، ورقة عمل للطلاب، ونسخة محلولة للمعلم.",
@@ -287,7 +296,7 @@ window.TOOLS = [
   examples: [
     { kind: "PDF", url: "files/worksheets-skill-guide.pdf",
       title: { ar: "دليل التركيب والاستعمال للمعلمين", he: "מדריך התקנה ושימוש למורים (ערבית)", en: "Install and use guide for teachers (Arabic)" },
-      desc:  { ar: "صفحتان: التركيب، الاستعمال، ونصائح", he: "שני עמודים: התקנה, שימוש וטיפים", en: "Two pages: installing, using, tips" } }
+      desc:  { ar: "صفحة واحدة: التركيب، الاستعمال، ونصائح", he: "עמוד אחד: התקנה, שימוש וטיפים", en: "One page: installing, using, tips" } }
   ]
 },
 
@@ -296,6 +305,12 @@ window.TOOLS = [
   id: "grading", cat: "grade", icon: "🖍️",
   url: "https://munakanaanih-sys.github.io/Exam-Grading-Platform/",
   img: "img/grading.webp",
+  gallery: [
+    { img: { ar: "img/grading_s1_ar.webp", he: "img/grading_s1_he.webp" }, cap: { ar: "المرحلة 1: معلومات الامتحان وقائمة فحص المصادقة والخصوصية", he: "שלב 1: פרטי המבחן ורשימת בדיקה לאישור ולפרטיות", en: "Stage 1: exam details and the approval and privacy checklist" } },
+    { img: { ar: "img/grading_s2_ar.webp", he: "img/grading_s2_he.webp" }, cap: { ar: "المرحلة 2: نص جاهز لـ Claude يبني مفتاح التصحيح، وأنتم تراجعونه", he: "שלב 2: טקסט מוכן ל-Claude שבונה את המחוון, ואתם בודקים אותו", en: "Stage 2: a ready text for Claude to build the key, which you review" } },
+    { img: { ar: "img/grading_s3_ar.webp", he: "img/grading_s3_he.webp" }, cap: { ar: "المرحلة 3: قائمة فحص قبل المسح الضوئي، بدون أسماء طلاب", he: "שלב 3: רשימת בדיקה לפני הסריקה, בלי שמות תלמידים", en: "Stage 3: a checklist before scanning, with no student names" } }
+  ],
+  related: ["grading-prompt"],
   video: null,
   name:  { ar: "مرافق تصحيح الامتحانات", he: "מלווה בדיקת מבחנים", en: "Exam Grading Companion" },
   short: { ar: "تصحيح الامتحانات بالذكاء الاصطناعي في كل المواضيع، مع الحفاظ على الخصوصية: أرقام امتحانات بدل أسماء الطلاب.",
