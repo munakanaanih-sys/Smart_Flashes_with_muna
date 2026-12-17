@@ -406,7 +406,7 @@ window.TOOLS = [
     { kind: "W", url: "https://munakanaanih-sys.github.io/from-mapping-to-planning/guide/files/template-general-intervention-plan-he.docx",
       title: { ar: "قالب: خطة تدخّل صفية لتحسين التحصيل (عبري)", he: "שבלונה: תוכנית התערבות כיתתית לשיפור הישגים", en: "Template: class intervention plan (Hebrew)" },
       desc:  { ar: "ملف لكل صف ولكل امتحان: معطيات، خارطة مهارات، تدخّل لكل مهارة، إثراء وتقييم الخطة", he: "קובץ לכל כיתה ולכל מבחן: נתונים, מיפוי מיומנויות, התערבות לכל מיומנות, העשרה והערכת התוכנית", en: "One file per class and exam: data, skills map, intervention per skill, enrichment and review" } },
-    { kind: "W", url: "https://munakanaanih-sys.github.io/from-mapping-to-planning/guide/files/template-english-SMART-intervention-plan.docx",
+    { kind: "W", url: "files/template-english-SMART-intervention-plan.docx",
       title: { ar: "قالب: خطة تدخّل SMART للإنجليزية", he: "שבלונה: תוכנית התערבות SMART באנגלית", en: "Template: SMART intervention plan for English" },
       desc:  { ar: "الإعدادية، مبني على مهام المسح", he: "חטיבת ביניים, בנויה על משימות המיפוי", en: "Middle school, built on the mapping tasks" } },
     { kind: "PDF", url: "https://munakanaanih-sys.github.io/from-mapping-to-planning/guide/files/user-guide-ar.pdf",
