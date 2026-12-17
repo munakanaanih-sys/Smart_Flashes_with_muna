@@ -341,7 +341,7 @@ window.TOOLS = [
   url: "https://munakanaanih-sys.github.io/mapping_with_muna/",
   img: { ar: "img/analysis_ar.webp", he: "img/analysis_he.webp" },
   img2: { ar: "img/compass_ar.webp", he: "img/compass_he.webp" },
-  video: { drive: "1MQzmmSDEb37HlITSmyzx0oSiqrX4lQ79" },
+  video: { ar: { drive: "1MQzmmSDEb37HlITSmyzx0oSiqrX4lQ79" }, he: { mp4: "files/mapping-video-he.mp4" } },
   name:  { ar: "منصة المرافق للمسح الصفي", he: "פלטפורמה לבניית וניתוח מיפוי כיתתי", en: "Class Mapping Companion" },
   short: { ar: "من الامتحان إلى ملف Excel جاهز لرصد العلامات، مع تحليل حسب السؤال ومهارة بلوم والموضوع والصف.",
            he: "מהמבחן לקובץ Excel מוכן להזנת ציונים, עם ניתוח לפי שאלה, מיומנות לפי בלום, נושא וכיתה.",
@@ -359,7 +359,10 @@ window.TOOLS = [
   examples: [
     { kind: "X", url: "https://docs.google.com/spreadsheets/d/1aAiSRWK_jFgMv41GMmVdfOzGJ337l3IX/edit?usp=drive_link",
       title: { ar: "ملف المسح لامتحان الإنجليزية، الصف التاسع", he: "מיצבית למבחן המיפוי באנגלית, כיתה ט׳", en: "Mapping file for the English exam, grade 9" },
-      desc:  { ar: "36 سؤالًا، 4 صفوف، تحليل للطبقة وأضعف 3 وأقوى 3 أسئلة", he: "36 שאלות, 4 כיתות, ניתוח שכבתי ו-3 השאלות החלשות והחזקות", en: "36 questions, 4 classes, grade-level analysis, 3 weakest and strongest questions" } }
+      desc:  { ar: "36 سؤالًا، 4 صفوف، تحليل للطبقة وأضعف 3 وأقوى 3 أسئلة", he: "36 שאלות, 4 כיתות, ניתוח שכבתי ו-3 השאלות החלשות והחזקות", en: "36 questions, 4 classes, grade-level analysis, 3 weakest and strongest questions" } },
+    { kind: "PDF", url: "files/mapping-user-guide-he.pdf",
+      title: { ar: "دليل المستخدم بالعبرية", he: "מדריך למשתמש בעברית", en: "User guide (Hebrew)" },
+      desc:  { ar: "16 خطوة مع صور من المنصة، بمعطيات وهمية", he: "16 צעדים עם צילומי מסך מהפלטפורמה, על נתונים בדויים", en: "16 steps with platform screenshots, using made-up data" } }
   ]
 },
 {
@@ -387,7 +390,8 @@ window.TOOLS = [
   url: "https://munakanaanih-sys.github.io/from-mapping-to-planning/",
   guide: "https://munakanaanih-sys.github.io/from-mapping-to-planning/guide/",
   img: { ar: "img/plan_ar.webp", he: "img/plan_he.webp" },
-  video: { mp4: "https://munakanaanih-sys.github.io/from-mapping-to-planning/guide/files/from-mapping-to-planning-video-ar.mp4" },
+  video: { ar: { mp4: "https://munakanaanih-sys.github.io/from-mapping-to-planning/guide/files/from-mapping-to-planning-video-ar.mp4" },
+           he: { mp4: "https://munakanaanih-sys.github.io/from-mapping-to-planning/guide/files/from-mapping-to-planning-video-he.mp4" } },
   name:  { ar: "من المسح إلى التخطيط", he: "מהמיפוי הכיתתי לתוכנית התערבות", en: "From Mapping to Planning" },
   short: { ar: "من ملف نتائج المسح إلى تقرير ملخّص، ثم خطة تدخّل حسب ساعات المدرسة وبرامجها ومواردها.",
            he: "מקובץ תוצאות המיפוי לדוח מסכם, ואז לתוכנית התערבות לפי השעות, התוכניות והמשאבים של בית הספר.",

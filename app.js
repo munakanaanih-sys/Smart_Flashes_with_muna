@@ -283,6 +283,8 @@
 
   // ---------- صفحة أداة ----------
   function videoHTML(v) {
+    // a video per language: { ar: {...}, he: {...} } — falls back to Arabic
+    if (v && (v.ar || v.he || v.en)) v = v[lang] || v.ar || v.he || v.en;
     if (!v) return '<div class="novid"><div><b>🎬</b><strong>' + t("videoSoon") + "</strong><br>" + t("videoSoon2") + "</div></div>";
     if (v.drive) return '<div class="video"><iframe src="https://drive.google.com/file/d/' + esc(v.drive) + '/preview" allow="autoplay; fullscreen" allowfullscreen loading="lazy" title="video"></iframe></div>';
     if (v.youtube) return '<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/' + esc(v.youtube) + '" allow="fullscreen" allowfullscreen loading="lazy" title="video"></iframe></div>';
