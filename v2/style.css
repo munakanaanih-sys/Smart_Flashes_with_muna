@@ -173,3 +173,4 @@ html[dir=ltr] .flow .ar{transform:scaleX(-1)}
 .foot img{border-radius:50%}
 .foot b{display:block;color:var(--gold2)}
 .ab-page + .foot,.tool-page + .foot{margin-top:0}
+.prompt pre.rtl{direction:rtl;text-align:right;font-family:inherit;font-size:14px}

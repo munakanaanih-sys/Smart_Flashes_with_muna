@@ -164,6 +164,9 @@ window.TOOLS = [
            he: ["בחרו מקצוע, כיתה ושפה.", "בחרו מסלול: כללי (ממוחשב) או יצירתי.", "בחרו סוג משימה, רמות בלום ופעילויות, והעלו חומרי לימוד אם תרצו.", "העתיקו את הפרומפט, פתחו את Claude והדביקו.", "נסו את המשימה בעצמכם ואז שתפו את הקישור עם התלמידים."],
            en: ["Choose the subject, grade and language.", "Choose a path: general (computer-based) or creative.", "Pick the task type, Bloom levels and activities, and upload study materials if you wish.", "Copy the prompt, open Claude and paste it.", "Try the task yourself, then share the link with students."] },
   examples: [
+    { kind: "PDF", url: "files/alt-assessment-booklet.pdf",
+      title: { ar: "كرّاسة التقييم البديل: دليل المعلم", he: "חוברת הערכה חלופית: מדריך למורה", en: "Alternative assessment booklet: teacher's guide" },
+      desc:  { ar: "15 أداة تقييم، مفاتيح تقييم جاهزة لكل أداة، وربط بالفضاءات التعليمية، مع نماذج للطباعة (44 صفحة)", he: "15 כלי הערכה, מחוונים מוכנים לכל כלי, קישור למרחבי הלמידה וטפסים להדפסה (44 עמודים)", en: "15 assessment tools, ready rubrics for each, links to learning spaces, printable forms (44 pages)" } },
     { kind: "W", url: "https://docs.google.com/document/d/1Ggv8EkGY05TMi7kGVhcWEd7jLZMcMpfI/edit?usp=drive_link",
       title: { ar: "مهمة بديلة بالإنجليزية: World Festivals، الصف الثامن", he: "משימה חלופית באנגלית: World Festivals, כיתה ח׳", en: "English alternative task: World Festivals, grade 8" },
       desc:  { ar: "مهمتان يختار الطالب بينهما، بنفس معايير التقييم", he: "שתי משימות לבחירת התלמיד, אותם קריטריונים", en: "Two tasks to choose from, same criteria" } },
@@ -201,7 +204,17 @@ window.TOOLS = [
   steps: { ar: ["اضغطوا «تعبئة بمثال» لتروا كيف تبدو مهمة كاملة.", "المرحلة 1–2: بيانات الطاقم والوحدة، والمهارة التي تُقيَّم.", "المرحلة 3: اختاروا نوعين للمهمة واكتبوا مركّباتهما.", "المرحلة 4: مرشد التصحيح ونسبة المهارة إلى الشكل.", "المرحلة 5: الفحص الذاتي، ثم تنزيل ملفَّي Word."],
            he: ["לחצו ״מילוי בדוגמה״ כדי לראות איך נראית משימה שלמה.", "שלבים 1–2: פרטי הצוות והיחידה, והמיומנות שנבדקת.", "שלב 3: בחרו שני סוגי משימה וכתבו את רכיביהן.", "שלב 4: המחוון והיחס בין מיומנות לצורה.", "שלב 5: בדיקה עצמית, ואז הורדת שני קובצי ה-Word."],
            en: ["Click \"fill with an example\" to see a complete task.", "Stages 1–2: team and unit details, and the skill being assessed.", "Stage 3: choose two task types and write their components.", "Stage 4: the rubric and the skill/form ratio.", "Stage 5: self-check, then download the two Word files."] },
-  examples: []
+  examples: [
+    { kind: "W", url: "files/creative-example-student-plant-needs.docx",
+      title: { ar: "ملف الطالب: حاجات النبات للنمو، علوم، الصف الثامن", he: "קובץ התלמיד: צורכי הצמח לגדילה, מדעים, כיתה ח׳", en: "Student file: what plants need to grow, science, grade 8" },
+      desc:  { ar: "مهمتان للاختيار (فيلم وثائقي أو مجسّم)، 60% للمهارة و40% للشكل", he: "שתי משימות לבחירה (סרט תיעודי או דגם), 60% מיומנות ו-40% צורה", en: "Two tasks to choose (documentary or model), 60% skill, 40% form" } },
+    { kind: "W", url: "files/creative-example-teacher-plant-needs.docx",
+      title: { ar: "مرشد التقييم للمعلم: حاجات النبات للنمو", he: "מחוון למורה: צורכי הצמח לגדילה", en: "Teacher's rubric: what plants need to grow" },
+      desc:  { ar: "المهارة، سبب اختيارها، مرشد التصحيح وورقة رصد الدرجات", he: "המיומנות, למה נבחרה, המחוון ודף ריכוז הציונים", en: "The skill, why it was chosen, the rubric and grade sheet" } },
+    { kind: "PDF", url: "files/alt-assessment-booklet.pdf",
+      title: { ar: "كرّاسة التقييم البديل: دليل المعلم", he: "חוברת הערכה חלופית: מדריך למורה", en: "Alternative assessment booklet: teacher's guide" },
+      desc:  { ar: "15 أداة تقييم، مفاتيح تقييم جاهزة لكل أداة، وربط بالفضاءات التعليمية، مع نماذج للطباعة (44 صفحة)", he: "15 כלי הערכה, מחוונים מוכנים לכל כלי, קישור למרחבי הלמידה וטפסים להדפסה (44 עמודים)", en: "15 assessment tools, ready rubrics for each, links to learning spaces, printable forms (44 pages)" } },
+  ]
 },
 
 /* ---------------------------- متابعة التعلّم في الحصة ---------------------------- */
@@ -235,6 +248,35 @@ window.TOOLS = [
   ]
 },
 
+{
+  id: "worksheets-skill", cat: "lesson", icon: "📄",
+  url: "https://drive.google.com/uc?export=download&id=1CVy3SbkkwH2NWLM5jBtg1KCNFMCVmQzg",
+  urlLabel: { ar: "نزّلوا المهارة", he: "הורדת המיומנות", en: "Download the skill" },
+  guide: "files/worksheets-skill-guide.pdf",
+  guideLabel: { ar: "دليل التركيب والاستعمال (PDF)", he: "מדריך התקנה ושימוש (PDF, ערבית)", en: "Install & use guide (PDF, Arabic)" },
+  img: "img/worksheets_guide.webp",
+  video: null,
+  name:  { ar: "مهارة أوراق العمل والملخصات لـ Claude", he: "מיומנות דפי עבודה וסיכומים ל-Claude", en: "Worksheets & Summaries Skill for Claude" },
+  short: { ar: "تُضاف إلى Claude مرة واحدة، وبعدها جملة واحدة تكفي: ورقة عمل، ورقة محلولة، ملخص أو بطاقة خروج لأي موضوع وأي صف.",
+           he: "מוסיפים אותה ל-Claude פעם אחת, ואחר כך מספיק משפט אחד: דף עבודה, דף פתור, סיכום או כרטיס יציאה לכל נושא ולכל כיתה.",
+           en: "Add it to Claude once; after that one sentence is enough: a worksheet, solved sheet, summary or exit card for any topic and grade." },
+  about: { ar: "مهارة (Skill) تُركَّب في حساب Claude، فتبني أوراق عمل وأوراقًا محلولة وملخصات وبطاقات خروج لأي موضوع ولأي صف (1–12)، بالعربية أو العبرية أو الإنجليزية. مع كل ورقة مفتاح منفصل للمعلم يحدّد لكل سؤال مستوى بلوم والمهارة والعلامة. يمكن إرفاق صور اللوح أو صفحات من الكتاب، فتلتزم الأداة بشرحكم ومصطلحاتكم.",
+           he: "מיומנות (Skill) שמתקינים בחשבון Claude, והיא בונה דפי עבודה, דפים פתורים, סיכומים וכרטיסי יציאה לכל נושא ולכל כיתה (א׳–י״ב), בערבית, בעברית או באנגלית. לכל דף מצורף מפתח נפרד למורה שמציין לכל שאלה רמת בלום, מיומנות וניקוד. אפשר לצרף צילומי לוח או עמודים מהספר, והכלי נצמד להסבר ולמונחים שלכם.",
+           en: "A Skill you install in your Claude account. It builds worksheets, solved sheets, summaries and exit cards for any topic and grade (1–12), in Arabic, Hebrew or English, each with a separate teacher key giving the Bloom level, skill and score for every question. Attach board photos or textbook pages and it follows your explanations and terms." },
+  who:   { ar: "كل معلم ومعلمة", he: "כל מורה", en: "Every teacher" },
+  get:   { ar: ["ورقة عمل أو ورقة محلولة", "ملخص أو بطاقة خروج", "مفتاح للمعلم حسب مستويات بلوم"],
+           he: ["דף עבודה או דף פתור", "סיכום או כרטיס יציאה", "מפתח למורה לפי רמות בלום"],
+           en: ["A worksheet or solved sheet", "A summary or exit card", "A teacher key by Bloom level"] },
+  steps: { ar: ["نزّلوا ملف المهارة (smart-sparks-worksheets.zip) من الزر، ولا تفكّوا ضغطه.", "افتحوا صفحة المهارات في Claude: claude.ai/customize/skills، اضغطوا + ثم Upload a skill واختاروا الملف.", "تأكدوا أن المفتاح بجانب المهارة مفعّل، وأن Code execution and file creation مفعّلة في الإعدادات.", "افتحوا محادثة جديدة واكتبوا جملة واحدة فيها نوع الورقة والموضوع والصف، مثل: «اعمل ورقة عمل عن الكسور للصف الرابع».", "راجعوا الورقة قبل الطباعة، واطلبوا تعديلات بجملة بسيطة: «اجعلها أسهل»، «قصّرها لصفحة واحدة»."],
+           he: ["הורידו את קובץ המיומנות (smart-sparks-worksheets.zip) מהכפתור, בלי לחלץ אותו.", "פתחו את עמוד המיומנויות ב-Claude: claude.ai/customize/skills, לחצו + ואז Upload a skill ובחרו את הקובץ.", "ודאו שהמתג ליד המיומנות פעיל, ושהאפשרות Code execution and file creation מופעלת בהגדרות.", "פתחו שיחה חדשה וכתבו משפט אחד עם סוג הדף, הנושא והכיתה, למשל: ״צור דף עבודה על מחזור המים לכיתה ו׳״.", "עברו על הדף לפני ההדפסה, ובקשו שינויים במשפט פשוט: ״תעשה קל יותר״, ״תקצר לעמוד אחד״."],
+           en: ["Download the skill file (smart-sparks-worksheets.zip) with the button; don't unzip it.", "Open Claude's skills page (claude.ai/customize/skills), click +, then Upload a skill, and choose the file.", "Make sure the skill's toggle is on and Code execution and file creation is enabled in Settings.", "Open a new chat and write one sentence with the type, topic and grade, e.g. \"Make a worksheet on fractions for grade 4\".", "Review before printing, and ask for changes in plain words: \"make it easier\", \"fit it on one page\"."] },
+  examples: [
+    { kind: "PDF", url: "files/worksheets-skill-guide.pdf",
+      title: { ar: "دليل التركيب والاستعمال للمعلمين", he: "מדריך התקנה ושימוש למורים (ערבית)", en: "Install and use guide for teachers (Arabic)" },
+      desc:  { ar: "صفحتان: التركيب، الاستعمال، ونصائح", he: "שני עמודים: התקנה, שימוש וטיפים", en: "Two pages: installing, using, tips" } }
+  ]
+},
+
 /* ---------------------------- التصحيح ---------------------------- */
 {
   id: "grading", cat: "grade", icon: "🖍️",
@@ -256,6 +298,36 @@ window.TOOLS = [
            he: ["ודאו שיש אישור לשימוש ב-Claude בבית הספר, ותנו לכל תלמיד מספר מבחן.", "בנו את המחוון עם Claude ובדקו אותו היטב: כל טעות בו חוזרת אצל כל התלמידים.", "סרקו את המבחנים בלי שמות, בקובץ PDF אחד מסודר.", "בדקו שלושה מבחנים לניסיון והשוו לבדיקה שלכם, ואז בדקו במנות.", "עברו על המקרים שסומנו ״לבדיקה״, ואז העלו ושלחו."],
            en: ["Make sure Claude is approved at your school, and give each student an exam number.", "Build the key with Claude and review it carefully: any mistake repeats for every student.", "Scan the exams without names into one ordered PDF.", "Pilot-grade three exams against your own grading, then grade in batches.", "Resolve the cases flagged for review, then upload and send."] },
   examples: []
+},
+
+{
+  id: "grading-prompt", cat: "grade", icon: "🟢",
+  url: "https://claude.ai/new",
+  urlLabel: { ar: "افتحوا Claude", he: "פתחו את Claude", en: "Open Claude" },
+  guide: "files/grading-prompt-guide.docx",
+  guideLabel: { ar: "دليل الاستخدام (Word)", he: "מדריך שימוש (Word, ערבית)", en: "User guide (Word, Arabic)" },
+  video: null,
+  name:  { ar: "برومبت التصحيح السريع بالقلم الأخضر", he: "פרומפט בדיקה מהירה בעט ירוק", en: "Quick Green-Pen Grading Prompt" },
+  short: { ar: "برومبت واحد: ترفقون أوراق الطلاب، فيعيد Claude ملف PDF مصحّحًا بالأخضر فيه علامة كل سؤال وملاحظات وعلامة نهائية.",
+           he: "פרומפט אחד: מצרפים את דפי התלמידים, ו-Claude מחזיר PDF בדוק בירוק עם ציון לכל שאלה, הערות וציון סופי.",
+           en: "One prompt: attach student papers and Claude returns a PDF graded in green, with a score per question, notes and a final grade." },
+  about: { ar: "للتصحيح السريع بدون منصة. على صور ورقة الطالب نفسها: علامة لكل بند داخل دائرة خضراء مع ✓ أو ✗، ملاحظة قصيرة عند كل علامة منقوصة فيها الإجابة الصحيحة، الإجابة الصحيحة مكان كل بند متروك، وفي الصفحة الأولى العلامة النهائية وجدول علامات وجملة تشجيع. في المحادثة يكتب Claude ملخّصًا بالعلامات وأسباب الخصم. لتصحيح صف كامل بخصوصية تامة استعملوا «مرافق تصحيح الامتحانات».",
+           he: "לבדיקה מהירה בלי פלטפורמה. על צילומי הדף של התלמיד עצמו: ציון לכל סעיף בעיגול ירוק עם ✓ או ✗, הערה קצרה ליד כל ציון חסר עם התשובה הנכונה, התשובה הנכונה במקום כל סעיף שנשאר ריק, ובעמוד הראשון הציון הסופי, טבלת ציונים ומשפט עידוד. בשיחה Claude כותב סיכום של הציונים וסיבות ההורדה. לבדיקת כיתה שלמה בפרטיות מלאה השתמשו ב״מלווה בדיקת מבחנים״.",
+           en: "Quick grading without a platform. On the student's own pages: a score per item in a green circle with ✓ or ✗, a short note with the right answer wherever points are lost, the correct answer in any blank item, and on page one the final grade, a score table and an encouraging line. In the chat Claude summarizes scores and deductions. For a whole class with full privacy, use the Exam Grading Companion." },
+  who:   { ar: "المعلمون في كل المواضيع", he: "מורים בכל המקצועות", en: "Teachers of every subject" },
+  get:   { ar: ["ملف PDF مصحّح لكل طالب", "علامة لكل سؤال وملاحظات تصحيح", "ملخّص بالعلامات وأسباب الخصم"],
+           he: ["קובץ PDF בדוק לכל תלמיד", "ציון לכל שאלה והערות בדיקה", "סיכום ציונים וסיבות הורדה"],
+           en: ["A graded PDF per student", "A score per question with notes", "A summary of scores and deductions"] },
+  steps: { ar: ["انسخوا البرومبت من هذه الصفحة.", "عدّلوا ما بين الأقواس المربّعة: المادة والصف.", "افتحوا محادثة جديدة مع Claude والصقوا البرومبت.", "أرفقوا نموذج الإجابة إن وُجد، ثم صور أوراق الطلاب بالترتيب أو ملف PDF.", "راجعوا العلامات قبل اعتمادها، خصوصًا البنود التي لم يستطع Claude قراءتها."],
+           he: ["העתיקו את הפרומפט מהעמוד הזה.", "עדכנו את מה שבסוגריים המרובעים: מקצוע וכיתה.", "פתחו שיחה חדשה עם Claude והדביקו את הפרומפט.", "צרפו מחוון אם יש, ואחריו צילומי דפי התלמידים לפי הסדר או קובץ PDF.", "בדקו את הציונים לפני שמאשרים, בעיקר סעיפים ש-Claude לא הצליח לקרוא."],
+           en: ["Copy the prompt from this page.", "Edit the square brackets: subject and grade.", "Open a new Claude chat and paste the prompt.", "Attach the answer key if you have one, then the student pages in order or a PDF.", "Review the scores before using them, especially items Claude couldn't read."] },
+  prompt: "أنت معلّم/ة [المادة] ذو خبرة، وتصحّح امتحانات الطلاب بدقّة وإنصاف.\n \nما سأعطيك إيّاه:\n- نموذج الإجابة أو ورقة الامتحان الفارغة (إن وُجدت). إن لم أرفقها، حلّ الامتحان أنت أولًا وابنِ نموذج إجابة قبل التصحيح.\n- ورقة أو أكثر محلولة من الطلاب: صور أو ملف PDF.\n \nخطوات العمل:\n1. اقرأ كل صفحة بعناية، بما فيها خط اليد والشطب والرسوم. إذا لم تستطع قراءة إجابة بثقة، اذكر ذلك ولا تخمّن.\n2. صحّح كل سؤال وكل بند حسب العلامة المكتوبة بجانبه في الورقة:\n- أعطِ العلامة الكاملة للإجابة الصحيحة حتى لو اختلفت صياغتها عن النموذج.\n- في المسائل الحسابية وزّع العلامة على: القانون، التعويض، النتيجة مع الوحدة. أعطِ علامة جزئية على الخطوات الصحيحة حتى لو كانت النتيجة خاطئة.\n- في أسئلة التعليل اخصم إذا كان التعليل ناقصًا أو غير دقيق علميًا، حتى لو كان الجواب النهائي صحيحًا.\n- البند المتروك فارغًا علامته صفر.\n- لا تُعطِ أنصاف علامات إلا إذا كانت العلامة الأصلية تسمح بذلك.\n3. أنشئ ملف PDF مصحّح فوق صور ورقة الطالب نفسها، بقلم أخضر:\n- علامة البند داخل دائرة خضراء بجانب كل سؤال وبند (مثل 3/4)، في مكان فارغ لا يغطّي كتابة الطالب ولا نص السؤال.\n- ✓ بجانب الإجابات الصحيحة و ✗ بجانب الخاطئة.\n- عند كل علامة منقوصة: ملاحظة قصيرة بالأخضر تبيّن الخطأ والإجابة الصحيحة وكم خُصم، مثل (−1).\n- إذا ترك الطالب بندًا فارغًا، اكتب الإجابة الصحيحة في مكانه.\n- في الصفحة الأولى: العلامة النهائية داخل دائرة في خانة \"العلامة النهائية\"، ومربّع \"تقييم المعلّم\" فيه جدول بعلامة كل سؤال، ومجموع كل قسم، والعلامة الكلية، وجملة تشجيع قصيرة مع نصيحة للتحسين.\n4. بعد إنشاء الملف افتح كل صفحة وتأكّد أنه لا يوجد تداخل بين التصحيح وكتابة الطالب، وأن مجموع العلامات صحيح حسابيًا.\n5. اسم الملف: تصحيح_[اسم الطالب]_[العلامة].pdf. إذا كانت هناك عدّة أوراق طلاب، أنشئ ملفًا لكل طالب.\n \nفي ردّك في المحادثة اكتب فقط:\n- العلامة النهائية لكل طالب.\n- قائمة قصيرة بالبنود التي خُصمت منها علامات وسبب الخصم.\n- أي ملاحظة لي كمعلّمة: خطأ في نص الامتحان، أو رسم غير واضح في الطباعة، أو إجابة لم تستطع قراءتها.\n \nاكتب كل الملاحظات بالعربية، وبلغة يفهمها طالب في [الصف].",
+  promptDir: "rtl",
+  examples: [
+    { kind: "W", url: "files/grading-prompt-guide.docx",
+      title: { ar: "دليل استخدام برومبت التصحيح", he: "מדריך שימוש בפרומפט הבדיקה (ערבית)", en: "Grading prompt user guide (Arabic)" },
+      desc:  { ar: "خطوة بخطوة، حفظ البرومبت في مشروع، ونصائح للتصوير", he: "צעד אחר צעד, שמירת הפרומפט בפרויקט וטיפים לצילום", en: "Step by step, saving it in a Project, and photo tips" } }
+  ]
 },
 
 /* ---------------------------- المسح والتحليل والتخطيط ---------------------------- */
@@ -326,6 +398,12 @@ window.TOOLS = [
            he: ["העלו את קובץ ה-Excel עם התוצאות ובחרו טווחי ציונים.", "העתיקו את פרומפט הניתוח והדוח והדביקו ב-Claude יחד עם הקובץ.", "מלאו את משאבי בית הספר: שעות, תוכניות וצוות.", "העלו את שבלונת התוכנית אם יש, והעתיקו את פרומפט התוכנית ל-Claude.", "עברו על התוכנית עם הצוות: ההחלטה שלכם."],
            en: ["Upload the results Excel file and choose the grade bands.", "Copy the analysis and report prompt into Claude with the file.", "Fill in the school's resources: hours, programs and staff.", "Upload the plan template if you have one, and copy the plan prompt into Claude.", "Review the plan with the team: the decision is yours."] },
   examples: [
+    { kind: "W", url: "https://munakanaanih-sys.github.io/from-mapping-to-planning/guide/files/template-general-intervention-plan-he.docx",
+      title: { ar: "قالب: خطة تدخّل صفية لتحسين التحصيل (عبري)", he: "שבלונה: תוכנית התערבות כיתתית לשיפור הישגים", en: "Template: class intervention plan (Hebrew)" },
+      desc:  { ar: "ملف لكل صف ولكل امتحان: معطيات، خارطة مهارات، تدخّل لكل مهارة، إثراء وتقييم الخطة", he: "קובץ לכל כיתה ולכל מבחן: נתונים, מיפוי מיומנויות, התערבות לכל מיומנות, העשרה והערכת התוכנית", en: "One file per class and exam: data, skills map, intervention per skill, enrichment and review" } },
+    { kind: "W", url: "https://munakanaanih-sys.github.io/from-mapping-to-planning/guide/files/template-english-SMART-intervention-plan.docx",
+      title: { ar: "قالب: خطة تدخّل SMART للإنجليزية", he: "שבלונה: תוכנית התערבות SMART באנגלית", en: "Template: SMART intervention plan for English" },
+      desc:  { ar: "الإعدادية، مبني على مهام المسح", he: "חטיבת ביניים, בנויה על משימות המיפוי", en: "Middle school, built on the mapping tasks" } },
     { kind: "PDF", url: "https://munakanaanih-sys.github.io/from-mapping-to-planning/guide/files/user-guide-ar.pdf",
       title: { ar: "دليل المستخدم المصوَّر", he: "מדריך משתמש עם צילומי מסך (ערבית)", en: "Illustrated user guide (Arabic)" },
       desc:  { ar: "13 خطوة بصور حقيقية من المنصة", he: "13 שלבים עם צילומים מהפלטפורמה", en: "13 steps with real screenshots" } },
@@ -405,6 +483,50 @@ window.TOOLS = [
   steps: { ar: ["اختاروا لغة الواجهة ولغة الاستمارة.", "اكتبوا المسمّى الوظيفي والصقوا نص تعريف الدور من التعميم.", "اضغطوا «إنشاء استمارة التقييم».", "راجعوا البنود، ثم نزّلوا الاستمارة واطبعوها أو احفظوها PDF."],
            he: ["בחרו את שפת הממשק ואת שפת הטופס.", "כתבו את שם התפקיד והדביקו את טקסט הגדרת התפקיד מהחוזר.", "לחצו ״יצירת טופס הערכה״.", "עברו על הסעיפים, ואז הורידו את הטופס והדפיסו או שמרו כ-PDF."],
            en: ["Choose the interface and form languages.", "Enter the job title and paste the role definition text from the circular.", "Click \"Generate evaluation form\".", "Review the items, then download the form and print it or save it as PDF."] },
+  examples: []
+},
+{
+  id: "seven-arenas", cat: "lead", icon: "🧮",
+  url: "https://claude.ai/new",
+  urlLabel: { ar: "افتحوا Claude", he: "פתחו את Claude", en: "Open Claude" },
+  video: null,
+  name:  { ar: "تحليل مسح «السبع ساحات» (שבע הזירות)", he: "ניתוח מיפוי שבע הזירות", en: "Seven Arenas Survey Analysis" },
+  short: { ar: "من ملف إجابات المعلمين على استبيان السبع ساحات إلى ملف Excel وتقرير Word وعرض PowerPoint، بنفس الأرقام في الثلاثة.",
+           he: "מקובץ תשובות המורים לשאלון שבע הזירות לקובץ Excel, לדוח Word ולמצגת PowerPoint, עם אותם מספרים בשלושתם.",
+           en: "From teachers' answers to the Seven Arenas questionnaire to an Excel file, a Word report and a PowerPoint deck, with the same numbers in all three." },
+  about: { ar: "برومبت جاهز (بالعبرية) لتحليل نتائج שאלון שבע הזירות المصدَّرة من Google Forms. ينظّف المعطيات (تحويل «עמודה N»، استبعاد الخلايا التي فيها أكثر من إجابة، عدم إدخال عناوين بريد المعلمين)، يحسب المعدلات بمعادلات Excel، ويختار لكل ساحة نقاط القوة والتحدي حسب قواعد ثابتة مبنية على الأرقام فقط. إن أرفقتم عرض «ממצאי הזירות» من السنة الماضية يحافظ على تصميمه.",
+           he: "פרומפט מוכן לניתוח תוצאות שאלון שבע הזירות שיוצאו מ-Google Forms. הוא מנקה את הנתונים (המרת ״עמודה N״, השמטת תאים עם יותר מתשובה אחת, בלי כתובות מייל של מורים), מחשב ממוצעים בנוסחאות Excel, ובוחר לכל זירה חוזקות ואתגר לפי כללים קבועים שמבוססים על המספרים בלבד. אם מצרפים את מצגת ״ממצאי הזירות״ משנה קודמת, העיצוב שלה נשמר.",
+           en: "A ready prompt (in Hebrew) for analyzing Seven Arenas questionnaire results exported from Google Forms. It cleans the data (converts \"column N\", drops multi-answer cells, leaves out teachers' emails), calculates averages with Excel formulas, and picks strengths and a challenge for each arena by fixed rules based only on the numbers. Attach last year's \"arena findings\" deck and its design is kept." },
+  who:   { ar: "مركّزو التقييم والإدارات", he: "רכזי הערכה והנהלות", en: "Assessment coordinators and school leaders" },
+  get:   { ar: ["Excel: ملخّص وورقة لكل ساحة بالمعادلات", "Word: تقرير نتائج مع رسوم وتوصيات", "PowerPoint: ثلاث شرائح «ממצאי הזירות»", "قائمة بكل مشكلة وُجدت في المعطيات"],
+           he: ["Excel: סיכום וגיליון לכל זירה בנוסחאות", "Word: דוח ממצאים עם תרשימים והמלצות", "PowerPoint: שלוש שקופיות ״ממצאי הזירות״", "רשימה של כל בעיה שנמצאה בנתונים"],
+           en: ["Excel: summary plus a formula sheet per arena", "Word: findings report with charts and recommendations", "PowerPoint: three \"arena findings\" slides", "A list of every data problem found"] },
+  steps: { ar: ["صدّروا إجابات المعلمين من Google Forms إلى ملف Excel.", "انسخوا البرومبت واكتبوا اسم المدرسة والسنة مكان الأقواس.", "افتحوا محادثة جديدة في Claude، أرفقوا ملف الإجابات (وعرض السنة الماضية إن وُجد) والصقوا البرومبت.", "قارنوا الأرقام في الملفات الثلاثة وراجعوا قائمة مشاكل المعطيات.", "اعرضوا النتائج على الطاقم: هي نقطة انطلاق للحوار، لا حكم نهائي."],
+           he: ["ייצאו את תשובות המורים מ-Google Forms לקובץ Excel.", "העתיקו את הפרומפט וכתבו את שם בית הספר והשנה במקום הסוגריים.", "פתחו שיחה חדשה ב-Claude, צרפו את קובץ התשובות (ואת מצגת השנה הקודמת אם יש) והדביקו את הפרומפט.", "השוו את המספרים בשלושת הקבצים ועברו על רשימת בעיות הנתונים.", "הציגו את הממצאים לצוות: נקודת פתיחה לשיחה, לא שיפוט סופי."],
+           en: ["Export the teachers' answers from Google Forms to Excel.", "Copy the prompt and fill in the school name and year.", "Open a new Claude chat, attach the answers file (and last year's deck if you have it) and paste the prompt.", "Check the numbers match across the three files and review the data-problem list.", "Present the findings to staff as a starting point for discussion, not a final verdict."] },
+  prompt: "מצורף קובץ תשובות המורים לשאלון \"שבע הזירות\" (ייצוא מ-Google Forms).\nבית הספר: [שם בית הספר]. שנה: [שנה].\nאם מצורף קובץ PowerPoint קודם בשם \"ממצאי הזירות\" – השתמש בו כתבנית ושמור בדיוק על העיצוב שלו.\n\nהכן שלושה קבצים: Excel, Word ו-PowerPoint, לפי ההנחיות הבאות.\n\nשלב 1 – ניקוי וחישוב הנתונים\n- סולם התשובות: 1–5. תשובות שנרשמו כ\"עמודה N\" יומרו למספר N.\n- תאים שסומנה בהם יותר מתשובה אחת לא ייכללו בחישוב.\n- שורות ריקות או עמודות ללא היגד (כמו \"שורה 4\") לא יועברו ולא ייכללו בחישוב.\n- ממוצע היגד: ממוצע התשובות שנכללו.\n- ממוצע תחום (רכיב): ממוצע ממוצעי ההיגדים שבו.\n- ממוצע זירה: ממוצע ממוצעי ההיגדים בזירה, במשקל שווה לכל היגד.\n- השווה את נוסחי ההיגדים לכלי שבע הזירות. אם היגד משובש, חסר או מאחד שני היגדים – ציין זאת, ואל תבחר אותו כחוזקה או כאתגר.\n- אל תכלול כתובות מייל של משיבים באף קובץ.\n\nקובץ 1 – Excel: \"נתוני שבע הזירות - [שנה].xlsx\"\n- גיליון \"סיכום\" עם הכותרת \"כלי 7 הזירות: ממוצעים לפי זירה\" ושורה \"מבוסס על N תגובות מורים. סולם 1–5.\".\n  טבלה לכל זירה: מספר, שם הזירה, מספר ההיגדים, ממוצע כללי לזירה ודירוג (1 = הגבוהה ביותר). אחריה שורת \"ממוצע כל הזירות\", ומתחתיה \"הערות על הנתונים\" (המרות, תאים שלא נכללו, היגדים משובשים או חסרים).\n- גיליון לכל זירה (7 גיליונות, למשל \"1 מנהיגות ותרבות\"):\n  • כותרת: \"זירה N: [שם הזירה]\".\n  • שורת \"רכיב\" עם שמות הרכיבים, ושורת \"היגד\" עם נוסחי ההיגדים המלאים.\n  • שורה לכל משיב: מספר משיב, חותמת זמן ותשובות.\n  • שורות סיכום בנוסחאות Excel: \"ממוצע היגד\", \"מס' תשובות שנכללו\", \"ממוצע רכיב\", \"ממוצע כללי לזירה\".\n  • תאים עם יותר מתשובה אחת מסומנים בצהוב.\n- כל החישובים בנוסחאות ולא כערכים קבועים. כיוון הגיליונות מימין לשמאל.\n\nקובץ 2 – Word: \"דוח ממצאים - סקר 7 הזירות [שנה].docx\"\nמימין לשמאל, עם כותרות מסודרות. מבנה:\n1. כותרת: \"דוח ממצאים – סקר 7 הזירות\", ומתחתיה \"[שם בית הספר] | [שנה]\".\n2. תקציר מנהלים: מספר המשיבים, מספר ההיגדים ומספר התחומים, הציון הממוצע הכללי ומה הוא מעיד, החוזק הבולט והאתגר המרכזי.\n3. ממוצעים לפי תחום: גרף עמודות אופקי של כל התחומים (הרכיבים), ממוינים מהגבוה לנמוך, עם הערך ליד כל עמודה וקו מקווקו לממוצע הכללי.\n   צבעים: ירוק ל-4.30 ומעלה, כתום ל-3.80–4.29, אדום מתחת ל-3.80.\n4. חוזקות עיקריות: 4 התחומים הגבוהים עם הציונים, ופסקה שמסבירה מה ההיגדים הגבוהים ביותר מלמדים.\n5. אתגרים עיקריים: 5 התחומים הנמוכים עם הציונים, ופסקה שמזהה אם הם מתרכזים באשכול או בזירה אחת.\n   אחריהם גרף כפול: 5 ההיגדים הגבוהים ביותר (בירוק) ו-5 הנמוכים ביותר (באדום).\n6. המלצות לשיפור: 3–4 המלצות ממוספרות עם כותרת מודגשת ותבליטים, הנובעות ישירות מהאתגרים. ההמלצה האחרונה עוסקת בשימור החוזקות.\n7. נספח: טבלת ציונים מלאה של כל התחומים (ציון ממוצע ותחום), ממוינת מהגבוה לנמוך.\n8. הערת מקור בסוף: מספר משיבים, מספר היגדים ושיטת החישוב.\n- חשוב: הטקסט העברי בגרפים חייב להופיע בכיוון הנכון, לא הפוך. בדוק זאת בתמונת הגרף לפני ההכנסה למסמך.\n\nקובץ 3 – PowerPoint: \"ממצאי הזירות - [שנה].pptx\"\n- כותרת בכל שקופית: \"ממצאי הזירות מתוך שאלון שבע הזירות:\".\n- בראש כל שקופית רצועת אייקונים של שבע הזירות, ובתחתיתה עיטור גלים.\n- חלוקת הזירות:\n  • שקופית 1: מנהיגות ותרבות בית ספרית, צוות חינוכי, למידה רגשית-חברתית ואקלים. כוללת גם תיבת \"כלי מיפוי 7 זירות- אקסל ריק\".\n  • שקופית 2: הוראה-למידה-הערכה, חינוך חברתי קהילתי.\n  • שקופית 3: הורים וקהילה, סביבות למידה.\n- לכל זירה: שם ואייקון בצבע הזירה, ושלוש שורות. בכל שורה תווית צבעונית (חוזקות בכחול-טורקיז, אתגרים באדום, תובנות עיקריות בירוק), ולידה מלבן לבן עם הטקסט.\n- טקסט מימין לשמאל: תבליטים בחוזקות ובאתגרים, מספור בתובנות. ודא שהטקסט לא חורג מהמלבנים.\n\nכללי בחירה וניסוח לשקופיות (לכל זירה)\n- חוזקות: שני ההיגדים בעלי הממוצע הגבוה ביותר בזירה. הניסוח הוא נוסח ההיגד המקורי כמעט כלשונו, והממוצע בסוגריים.\n  דוגמה: \"בבית הספר קיים חזון ברור ומוסכם המבטא את זהותו הייחודית (4.71).\"\n- אתגר: ההיגד בעל הממוצע הנמוך ביותר בזירה. הניסוח מבוסס על נוסח ההיגד, עם הסתייגות לפי הממוצע:\n  • 4.0 ומעלה: \"...אך לפי תפיסת הצוות אינו מתקיים במלואו\"\n  • 3.5 עד 4.0: \"...מתקיים באופן חלקי בלבד\"\n  • מתחת ל-3.5: \"...קיים במידה מועטה יחסית\"\n  דוגמה: \"מערכת השעות נבנית על בסיס מיפוי צרכים, אך לפי תפיסת הצוות אינה מבטאת במלואה את יעדי בית הספר ואת זהותו הייחודית (4.21).\"\n- תובנות עיקריות: משפט עד שניים – מה חזק בזירה ומה הצעד הבא – על סמך המספרים בלבד, בלי להמציא פעולות או אירועים.\n- אם חוזקה בזירה נמוכה מ-4, ציין בתובנה שזו חוזקה יחסית בתוך הזירה.\n\nבדיקה ומסירה\n- ודא שהמספרים זהים בשלושת הקבצים.\n- פתח כל קובץ ובדוק: נוסחאות תקינות ב-Excel, גרפים קריאים ועברית בכיוון הנכון ב-Word, וטקסט שאינו חורג ב-PowerPoint.\n- בתשובה: טבלה קצרה עם ממוצע כל זירה וההיגדים שנבחרו לחוזקות ולאתגרים, ורשימה של כל בעיה שנמצאה בנתונים.",
+  promptDir: "rtl",
+  examples: []
+},
+{
+  id: "class-tracking", cat: "lead", icon: "🗒️",
+  url: "files/class-tracking-file-he.xlsx",
+  urlLabel: { ar: "نزّلوا الملف", he: "הורדת הקובץ", en: "Download the file" },
+  video: null,
+  name:  { ar: "ملف متابعة تربوية وسلوكية واجتماعية للصف", he: "קובץ מעקב פדגוגי, התנהגותי וחברתי לכיתה", en: "Class Pedagogical & Behavioral Tracking File" },
+  short: { ar: "ملف واحد في Drive يشاركه المربي مع معلمي الصف: كل معلم يعبّئ ورقته، والملف يجمع بطاقة لكل طالب وتوزيع العلامات تلقائيًا.",
+           he: "קובץ אחד ב-Drive שהמחנך משתף עם מורי הכיתה: כל מורה ממלא את הלשונית שלו, והקובץ מרכז כרטיס תלמיד והתפלגות ציונים אוטומטית.",
+           en: "One Drive file the homeroom teacher shares with the class's teachers: each fills their own tab, and the file builds a student card and grade distribution automatically." },
+  about: { ar: "ملف Excel بالعبرية للمربي: «ملف الصف» و«قائمة الطلاب» يعبّئها المربي مرة واحدة، ثم ورقة لكل موضوع (عربية، عبرية، إنجليزية، رياضيات، أحياء، فيزياء، كيمياء) يعبّئ فيها المعلم الخلايا الصفراء فقط: العلامات، الحضور، السلوك، المشاركة وتحضير الواجبات (سلّم 1–5). الملف يجمع كل ذلك في «معطيات الطلاب»، «ورقة ملخّصة»، «بطاقة طالب» و«توزيع العلامات»، مع حدود قابلة للتعديل (علامة النجاح، التميّز، الحضور المنخفض). الملف يحتوي أسماء طلاب بعد تعبئته، فيُشارك فقط مع معلمي الصف.",
+           he: "קובץ Excel למחנך: ״פרופיל כיתה״ ו״רשימת תלמידים״ ממלאים פעם אחת, ואז לשונית לכל מקצוע (ערבית, עברית, אנגלית, מתמטיקה, ביולוגיה, פיזיקה, כימיה) שבה המורה ממלא רק את התאים הצהובים: ציונים, נוכחות, התנהגות, השתתפות והכנת שיעורי בית (סולם 1–5). הקובץ מרכז הכול ב״נתוני תלמידים״, ״גיליון מסכם״, ״כרטיס תלמיד״ ו״התפלגות ציונים״, עם ספים שאפשר לשנות (ציון עובר, מצטיינים, נוכחות נמוכה). אחרי המילוי יש בו שמות תלמידים, ולכן משתפים אותו רק עם מורי הכיתה.",
+           en: "A Hebrew Excel file for homeroom teachers: fill in the class profile and student list once; then each subject tab (Arabic, Hebrew, English, math, biology, physics, chemistry) has yellow cells for grades, attendance, behaviour, participation and homework (1–5 scale). The file gathers everything into student data, a summary sheet, a student card and a grade distribution, with adjustable thresholds. Once filled it contains student names, so share it only with the class's teachers." },
+  who:   { ar: "المربون ومعلمو الصف", he: "מחנכים ומורי הכיתה", en: "Homeroom and class teachers" },
+  get:   { ar: ["بطاقة لكل طالب من كل المواضيع", "ورقة ملخّصة للصف", "توزيع العلامات تلقائيًا", "حدود قابلة للتعديل حسب سياسة المدرسة"],
+           he: ["כרטיס לכל תלמיד מכל המקצועות", "גיליון מסכם לכיתה", "התפלגות ציונים אוטומטית", "ספים שאפשר להתאים למדיניות בית הספר"],
+           en: ["A card per student across all subjects", "A class summary sheet", "Automatic grade distribution", "Thresholds you can match to school policy"] },
+  steps: { ar: ["المربي: ارفعوا الملف إلى Google Drive واحفظوه بصيغة Google Sheets.", "عبّئوا «ملف الصف» و«قائمة الطلاب».", "شاركوا الملف مع معلمي الصف بصلاحية تحرير.", "كل معلم: يفتح ورقة موضوعه ويعبّئ الخلايا الصفراء فقط (10–15 دقيقة). Google يحفظ تلقائيًا.", "المربي: يتابع الورقة الملخّصة وبطاقات الطلاب قبل اجتماع التقييم."],
+           he: ["המחנך: העלו את הקובץ ל-Google Drive ושמרו אותו כ-Google Sheets.", "מלאו את ״פרופיל כיתה״ ואת ״רשימת תלמידים״.", "שתפו את הקובץ עם מורי הכיתה בהרשאת עריכה.", "כל מורה: פותח את לשונית המקצוע שלו וממלא רק את התאים הצהובים (10–15 דקות). Google שומר אוטומטית.", "המחנך: עובר על הגיליון המסכם ועל כרטיסי התלמידים לפני ישיבת ההערכה."],
+           en: ["Homeroom teacher: upload the file to Google Drive and save it as Google Sheets.", "Fill in the class profile and student list.", "Share it with the class's teachers as editors.", "Each teacher opens their subject tab and fills only the yellow cells (10–15 minutes); Google saves automatically.", "Homeroom teacher: review the summary sheet and student cards before the assessment meeting."] },
   examples: []
 }
 ];

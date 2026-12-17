@@ -271,7 +271,7 @@
       '<div class="box"><h2>🎬 ' + t("video") + "</h2>" + videoHTML(tl.video) + "</div>" +
       '<div class="box"><h2>💡 ' + t("whatIs") + "</h2><p style=\"margin:0\">" + esc(L(tl.about)) + "</p></div>" +
       '<div class="box"><h2>🪜 ' + t("howTo") + ' <span class="n">' + steps.length + "</span></h2><ol class=\"steps\">" + steps.map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("") + "</ol></div>" +
-      (tl.prompt ? '<div class="box prompt"><h2>✍️ ' + t("prompt") + '</h2><pre id="ptext">' + esc(tl.prompt) + '</pre><button class="btn dark" id="copyBtn" type="button">' + t("copy") + "</button></div>" : "") +
+      (tl.prompt ? '<div class="box prompt"><h2>✍️ ' + t("prompt") + '</h2><pre id="ptext"' + (tl.promptDir === "rtl" ? ' class="rtl"' : "") + ">" + esc(tl.prompt) + '</pre><button class="btn dark" id="copyBtn" type="button">' + t("copy") + "</button></div>" : "") +
       '<div class="box"><h2>🗂️ ' + t("examples") + (ex.length ? ' <span class="n">' + ex.length + "</span>" : "") + "</h2>" +
         (ex.length ? '<ul class="ex">' + ex.map(function (e) {
           return "<li><a" + ext(e.url) + '><span class="k">' + esc(e.kind) + '</span><span><span class="t">' + esc(L(e.title)) + '</span><span class="d">' + esc(L(e.desc)) + "</span></span></a></li>";
@@ -280,7 +280,7 @@
     var side =
       '<div class="sticky">' +
       '<div class="box opener"><a class="btn dark"' + ext(tl.url) + ">" + esc(openLabel) + " ↗</a>" +
-        (tl.guide ? '<a class="btn soft"' + ext(tl.guide) + ">📘 " + t("guidePage") + "</a>" : "") + "</div>" +
+        (tl.guide ? '<a class="btn soft"' + ext(tl.guide) + ">📘 " + esc(tl.guideLabel ? L(tl.guideLabel) : t("guidePage")) + "</a>" : "") + "</div>" +
       '<div class="box"><h2>🎁 ' + t("youGet") + '</h2><ul class="gets">' + gets.map(function (g) { return "<li>" + esc(g) + "</li>"; }).join("") + "</ul></div>" +
       (shots.length ? '<div class="box"><h2>🖼️ ' + t("shots") + '</h2><div class="shots">' + shots.map(function (s) { return '<img src="' + esc(s) + '" alt="" loading="lazy">'; }).join("") + "</div></div>" : "") +
       '<div class="box" style="background:#fffaf0"><p style="margin:0;font-size:14.5px;color:var(--muted)">🔒 ' + t("remember") + "</p></div>" +
