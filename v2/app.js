@@ -8,6 +8,8 @@
       brand: "ومضات ذكية مع منى مصطفى",
       navTools: "الأدوات", navAbout: "لمحة عني",
       heroSub: "أدوات ذكية للمعلمين ومركّزي التقييم: بناء امتحانات، تقييم بديل، تصحيح، وتحليل مسوحات وخطط تدخّل. لكل أداة شرح وخطوات وفيديو وأمثلة من الميدان.",
+      startH: "من وين نبدأ؟", startP: "اختاروا دوركم، ونقترح عليكم الأدوات الأنسب للبداية.", startAll: "أو تصفّحوا كل الأدوات ↓", startClose: "إخفاء",
+      roles: [["teacher", "👩‍🏫", "معلم/ة", "أوراق عمل، تقييم بديل وتصحيح"], ["subject", "📚", "مركّز/ة موضوع", "امتحانات حسب المهارات وتخطيط مع الطاقم"], ["assess", "🎯", "مركّز/ة تقييم", "فحص امتحانات، مسوحات وخطط تدخّل"], ["lead", "🏫", "إدارة", "نتائج المدرسة، رزنامة وتقييم أصحاب الوظائف"]],
       heroCta: "استكشفوا الأدوات", heroAbout: "تعرّفوا عليّ",
       flow: [["📝", "تعبّئون نموذجًا قصيرًا"], ["✨", "تحصلون على برومبت كامل"], ["🤖", "تلصقونه في Claude"], ["✅", "تراجعون منتجًا جاهزًا"]],
       search: "ابحثوا عن أداة...", all: "الكل",
@@ -32,6 +34,8 @@
       brand: "ברקים חכמים עם מונא מוסטפא",
       navTools: "הכלים", navAbout: "מי אני?",
       heroSub: "כלים חכמים למורים ולרכזי הערכה: בניית מבחנים, הערכה חלופית, בדיקת מבחנים, וניתוח מיפויים ותוכניות התערבות. לכל כלי הסבר, שלבים, סרטון ודוגמאות מהשטח.",
+      startH: "מאיפה מתחילים?", startP: "בחרו את התפקיד שלכם, ונציע את הכלים המתאימים להתחלה.", startAll: "או עיינו בכל הכלים ↓", startClose: "הסתרה",
+      roles: [["teacher", "👩‍🏫", "מורה", "דפי עבודה, הערכה חלופית ובדיקת מבחנים"], ["subject", "📚", "רכז/ת מקצוע", "מבחנים לפי מיומנויות ותכנון עם הצוות"], ["assess", "🎯", "רכז/ת הערכה", "בדיקת מבחנים, מיפויים ותוכניות התערבות"], ["lead", "🏫", "הנהלה", "תוצאות בית הספר, לוח עבודה והערכת בעלי תפקידים"]],
       heroCta: "לכלים", heroAbout: "הכירו אותי",
       flow: [["📝", "ממלאים טופס קצר"], ["✨", "מקבלים פרומפט שלם"], ["🤖", "מדביקים ב-Claude"], ["✅", "בודקים תוצר מוכן"]],
       search: "חפשו כלי...", all: "הכול",
@@ -56,6 +60,8 @@
       brand: "Smart Flashes with Muna Mustafa",
       navTools: "Tools", navAbout: "About me",
       heroSub: "Smart tools for teachers and assessment coordinators: exam building, alternative assessment, grading, mapping analysis and intervention plans. Every tool has an explanation, steps, a video and real examples.",
+      startH: "Where do I start?", startP: "Choose your role and we'll suggest the best tools to begin with.", startAll: "or browse all the tools ↓", startClose: "Hide",
+      roles: [["teacher", "👩‍🏫", "Teacher", "Worksheets, alternative assessment and grading"], ["subject", "📚", "Subject coordinator", "Skill-based exams and planning with the team"], ["assess", "🎯", "Assessment coordinator", "Exam review, mappings and intervention plans"], ["lead", "🏫", "School leadership", "School results, staff calendar and role evaluations"]],
       heroCta: "Explore the tools", heroAbout: "Meet me",
       flow: [["📝", "Fill in a short form"], ["✨", "Get a complete prompt"], ["🤖", "Paste it into Claude"], ["✅", "Review a ready product"]],
       search: "Search for a tool...", all: "All",
@@ -148,7 +154,13 @@
   var lang = "ar";
   var extraTools = []; // أدوات من جدول Google Sheets غير موجودة في tools.js
   var app = document.getElementById("app");
-  var catFilter = "all", query = "";
+  var catFilter = "all", query = "", role = null;
+  var ROLE_TOOLS = {
+    teacher: ["worksheets-skill", "board", "alt-assess", "grading-prompt", "mapping"],
+    subject: ["languages", "science-math", "humanities", "creative", "mapping", "planning"],
+    assess:  ["exam-check", "mapping", "analytics", "planning", "creative"],
+    lead:    ["planning", "seven-arenas", "calendar", "role-form", "class-tracking"]
+  };
 
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function L(o) { if (o == null) return ""; if (typeof o === "string") return o; return o[lang] || o.ar || o.he || o.en || ""; }
@@ -213,9 +225,20 @@
       '<div class="wrap filter" id="tools"><div class="filter-in">' +
         '<label class="search">🔎<input type="search" id="q" placeholder="' + esc(t("search")) + '" value="' + esc(query) + '"></label>' + chips +
       "</div></div>" +
+      '<div class="wrap"><section class="start" id="start"><h2>🧭 ' + esc(t("startH")) + "</h2><p>" + esc(t("startP")) + '</p><div class="roles">' +
+        t("roles").map(function (r) { return '<button type="button" class="role' + (role === r[0] ? " on" : "") + '" data-role="' + r[0] + '"><i>' + r[1] + "</i><b>" + esc(r[2]) + "</b><span>" + esc(r[3]) + "</span></button>"; }).join("") +
+      '</div><div id="roleTools"></div></section></div>' +
       '<div class="wrap" id="cats"></div>' +
       '<div class="wrap"><section class="teaser"><img src="' + PHOTO + '" alt="" loading="lazy" onerror="this.src=\'img/logo.png\'"><div><h2>' + esc(t("teaserH")) + "</h2><p>" + esc(t("teaserP")) + '</p><a class="btn gold" href="#/about">' + t("teaserBtn") + "</a></div></section></div>";
     renderCats();
+    renderRole();
+    app.querySelectorAll(".role").forEach(function (b) {
+      b.addEventListener("click", function () {
+        role = role === b.getAttribute("data-role") ? null : b.getAttribute("data-role");
+        app.querySelectorAll(".role").forEach(function (x) { x.classList.toggle("on", x.getAttribute("data-role") === role); });
+        renderRole();
+      });
+    });
     var q = document.getElementById("q");
     q.addEventListener("input", function () { query = q.value.trim(); renderCats(); });
     app.querySelectorAll(".chip").forEach(function (b) {
@@ -226,6 +249,15 @@
       });
     });
     app.querySelector("[data-scroll]").addEventListener("click", function (e) { e.preventDefault(); document.getElementById("tools").scrollIntoView(); });
+  }
+
+  function renderRole() {
+    var box = document.getElementById("roleTools");
+    if (!box) return;
+    if (!role) { box.innerHTML = ""; return; }
+    var list = ROLE_TOOLS[role].map(tool).filter(Boolean);
+    box.innerHTML = '<div class="grid">' + list.map(cardHTML).join("") + '</div><p class="all"><a href="#tools" id="toAll">' + esc(t("startAll")) + "</a></p>";
+    document.getElementById("toAll").addEventListener("click", function (e) { e.preventDefault(); document.getElementById("cats").scrollIntoView(); });
   }
 
   function renderCats() {
