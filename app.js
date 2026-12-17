@@ -308,7 +308,11 @@
       gal.map(function (g) { return '<figure><img src="' + esc(g.src) + '" alt="" loading="lazy">' + (g.cap ? "<figcaption>" + esc(g.cap) + "</figcaption>" : "") + "</figure>"; }).join("") + "</div></div>";
     else top = "";
     if (!tl.video) shots = [];
-    var ex = tl.examples || [];
+    var ex = (tl.examples || []).map(function (e, i) { return { e: e, i: i }; }).sort(function (x, y) {
+      function rank(e) { return e.lang === lang ? 0 : !e.lang ? 1 : 2; }
+      return rank(x.e) - rank(y.e) || x.i - y.i;
+    }).map(function (x) { return x.e; });
+    var LN = { ar: "عربي", he: "עברית", en: "English" };
     var steps = (tl.steps && (tl.steps[lang] || tl.steps.ar)) || [];
     var gets = (tl.get && (tl.get[lang] || tl.get.ar)) || [];
 
@@ -320,13 +324,13 @@
       (tl.prompt ? '<div class="box prompt"><h2>✍️ ' + t("prompt") + '</h2><pre id="ptext"' + (tl.promptDir === "rtl" ? ' class="rtl"' : "") + ">" + esc(tl.prompt) + '</pre><button class="btn dark" id="copyBtn" type="button">' + t("copy") + "</button></div>" : "") +
       '<div class="box"><h2>🗂️ ' + t("examples") + (ex.length ? ' <span class="n">' + ex.length + "</span>" : "") + "</h2>" +
         (ex.length ? '<ul class="ex">' + ex.map(function (e) {
-          return "<li><a" + ext(e.url) + '><span class="k">' + esc(e.kind) + '</span><span><span class="t">' + esc(L(e.title)) + '</span><span class="d">' + esc(L(e.desc)) + "</span></span></a></li>";
+          return "<li><a" + ext(e.url) + '><span class="k">' + esc(e.kind) + '</span><span><span class="t">' + esc(L(e.title)) + (e.lang ? ' <i class="lg lg-' + e.lang + '">' + LN[e.lang] + "</i>" : "") + '</span><span class="d">' + esc(L(e.desc)) + "</span></span></a></li>";
         }).join("") + "</ul>" : '<p class="soon">' + t("examplesSoon") + "</p>") + "</div>";
 
     var side =
       '<div class="sticky">' +
       '<div class="box opener"><a class="btn dark"' + ext(tl.url) + ">" + esc(openLabel) + " ↗</a>" +
-        (tl.guide ? '<a class="btn soft"' + ext(tl.guide) + ">📘 " + esc(tl.guideLabel ? L(tl.guideLabel) : t("guidePage")) + "</a>" : "") + "</div>" +
+        (tl.guide ? '<a class="btn soft"' + ext(typeof tl.guide === "string" ? tl.guide : L(tl.guide)) + ">📘 " + esc(tl.guideLabel ? L(tl.guideLabel) : t("guidePage")) + "</a>" : "") + "</div>" +
       '<div class="box"><h2>🎁 ' + t("youGet") + '</h2><ul class="gets">' + gets.map(function (g) { return "<li>" + esc(g) + "</li>"; }).join("") + "</ul></div>" +
       (shots.length ? '<div class="box"><h2>🖼️ ' + t("shots") + '</h2><div class="shots">' + shots.map(function (s) { return '<img src="' + esc(s) + '" alt="" loading="lazy">'; }).join("") + "</div></div>" : "") +
       (tl.related ? tl.related.map(tool).filter(Boolean).map(function (r) { return '<a class="box relbox" href="#/tool/' + r.id + '"><small>🔗 ' + t("related") + "</small><b>" + (r.icon || "") + " " + esc(L(r.name)) + "</b><span>" + esc(L(r.short)) + "</span></a>"; }).join("") : "") +

@@ -72,10 +72,10 @@ window.TOOLS = [
            he: ["כתבו את שמכם ובחרו את שפת הממשק ואת שפת המבחן.", "בחרו את סוג הכלי, הכיתה והנושאים שנלמדו.", "העלו טקסט או צילום מהספר אם תרצו, או תנו למנוע לכתוב טקסט חדש.", "בחרו את חלקי המבחן, סוגי השאלות וחלוקת הניקוד.", "העתיקו את הפרומפט והדביקו ב-Claude, וצרפו את הקבצים שהפלטפורמה מזכירה.", "עברו על שני הקבצים לפני שהם יוצאים לכיתה: ההחלטה הסופית שלכם."],
            en: ["Enter your name and choose the interface and exam languages.", "Choose the type of tool, the grade and the topics taught.", "Upload a text or a textbook photo if you like, or let the engine write a new text.", "Choose the exam sections, question types and score split.", "Copy the prompt into Claude and attach the files the platform reminds you of.", "Review both files before they reach the class: the final decision is yours."] },
   examples: [
-    { kind: "PDF", url: "https://drive.google.com/file/d/1wJDK6fTo7u7FeAAgafH49HILKhmnLPvG/view?usp=drive_link",
+    { lang: "en", kind: "PDF", url: "https://drive.google.com/file/d/1wJDK6fTo7u7FeAAgafH49HILKhmnLPvG/view?usp=drive_link",
       title: { ar: "امتحان مسح في الإنجليزية، الصف التاسع", he: "מבחן מיפוי באנגלית, כיתה ט׳", en: "English mapping exam, grade 9" },
       desc:  { ar: "ست مهام حسب مجالات الكفاية", he: "שש משימות לפי תחומי הכשירות", en: "Six tasks by competency domain" } },
-    { kind: "PDF", url: "files/languages-user-guide-he.pdf",
+    { lang: "he", kind: "PDF", url: "files/languages-user-guide-he.pdf",
       title: { ar: "دليل المستخدم بالعبرية", he: "מדריך למשתמש בעברית", en: "User guide (Hebrew)" },
       desc:  { ar: "15 خطوة مع صور من المنصة، ومنها تحسين أداة قائمة واستوديو الاستماع", he: "15 צעדים עם צילומי מסך מהפלטפורמה, כולל שיפור כלי קיים ואולפן השמיעה", en: "15 steps with platform screenshots, including improving a tool and the listening studio" } }
   ]
@@ -104,7 +104,7 @@ window.TOOLS = [
     { kind: "PDF", url: "https://drive.google.com/file/d/1uKnCk0E0wj8JAeFnvyu-R8gWWx0TKI2K/view?usp=drive_link",
       title: { ar: "امتحان رياضيات، الصف السابع", he: "מבחן במתמטיקה, כיתה ז׳", en: "Math exam, grade 7" },
       desc:  { ar: "مبني حسب المهارات: 60% معرفة وفهم، 40% تطبيق وتحليل واستنتاج", he: "בנוי לפי מיומנויות: 60% ידע והבנה, 40% יישום, ניתוח והסקה", en: "Skill-based: 60% knowledge, 40% application, analysis and inference" } },
-    { kind: "PDF", url: "files/science-math-user-guide-he.pdf",
+    { lang: "he", kind: "PDF", url: "files/science-math-user-guide-he.pdf",
       title: { ar: "دليل المستخدم بالعبرية", he: "מדריך למשתמש בעברית", en: "User guide (Hebrew)" },
       desc:  { ar: "13 خطوة مع صور من المنصة، ومنها تحسين أداة قائمة", he: "13 צעדים עם צילומי מסך מהפלטפורמה, כולל שיפור כלי קיים", en: "13 steps with platform screenshots, including improving a tool" } }
   ]
@@ -175,13 +175,13 @@ window.TOOLS = [
            he: ["בחרו מקצוע, כיתה ושפה.", "בחרו מסלול: כללי (ממוחשב) או יצירתי.", "בחרו סוג משימה, רמות בלום ופעילויות, והעלו חומרי לימוד אם תרצו.", "העתיקו את הפרומפט, פתחו את Claude והדביקו.", "נסו את המשימה בעצמכם ואז שתפו את הקישור עם התלמידים."],
            en: ["Choose the subject, grade and language.", "Choose a path: general (computer-based) or creative.", "Pick the task type, Bloom levels and activities, and upload study materials if you wish.", "Copy the prompt, open Claude and paste it.", "Try the task yourself, then share the link with students."] },
   examples: [
-    { kind: "PDF", url: "files/alt-assessment-booklet.pdf",
+    { lang: "ar", kind: "PDF", url: "files/alt-assessment-booklet.pdf",
       title: { ar: "كرّاسة التقييم البديل: دليل المعلم", he: "חוברת הערכה חלופית: מדריך למורה", en: "Alternative assessment booklet: teacher's guide" },
       desc:  { ar: "15 أداة تقييم، مفاتيح تقييم جاهزة لكل أداة، وربط بالفضاءات التعليمية، مع نماذج للطباعة (44 صفحة)", he: "15 כלי הערכה, מחוונים מוכנים לכל כלי, קישור למרחבי הלמידה וטפסים להדפסה (44 עמודים)", en: "15 assessment tools, ready rubrics for each, links to learning spaces, printable forms (44 pages)" } },
-    { kind: "W", url: "https://docs.google.com/document/d/1Ggv8EkGY05TMi7kGVhcWEd7jLZMcMpfI/edit?usp=drive_link",
+    { lang: "en", kind: "W", url: "https://docs.google.com/document/d/1Ggv8EkGY05TMi7kGVhcWEd7jLZMcMpfI/edit?usp=drive_link",
       title: { ar: "مهمة بديلة بالإنجليزية: World Festivals، الصف الثامن", he: "משימה חלופית באנגלית: World Festivals, כיתה ח׳", en: "English alternative task: World Festivals, grade 8" },
       desc:  { ar: "مهمتان يختار الطالب بينهما، بنفس معايير التقييم", he: "שתי משימות לבחירת התלמיד, אותם קריטריונים", en: "Two tasks to choose from, same criteria" } },
-    { kind: "W", url: "https://docs.google.com/document/d/1TQQN3IyqxO-vecJKehzCKBtmOz-2Uyfd/edit?usp=drive_link",
+    { lang: "en", kind: "W", url: "https://docs.google.com/document/d/1TQQN3IyqxO-vecJKehzCKBtmOz-2Uyfd/edit?usp=drive_link",
       title: { ar: "مرشد التصحيح للمهمة بالإنجليزية", he: "המחוון למשימה באנגלית", en: "Rubric for the English task" },
       desc:  { ar: "مرشد واحد للمهمتين", he: "מחוון אחיד לשתי המשימות", en: "One rubric for both tasks" } },
     { kind: "PDF", url: "https://drive.google.com/file/d/1kjpux9feayaLnxfFXgdOIRpZbMwE1zrr/view?usp=sharing",
@@ -190,10 +190,10 @@ window.TOOLS = [
     { kind: "✦", url: "https://claude.ai/artifact/V7t4yVqvrvq5TqgzLiya8G",
       title: { ar: "ورقة عمل تفاعلية: الأعداد الموجّهة، الصف السابع", he: "דף עבודה אינטראקטיבי: מספרים מכוונים, כיתה ז׳", en: "Interactive worksheet: directed numbers, grade 7" },
       desc:  { ar: "صفحة رقمية بُنيت بمساعدة المنصة", he: "דף דיגיטלי שנבנה בעזרת הפלטפורמה", en: "A digital page built with the platform" } },
-    { kind: "✦", url: "https://claude.ai/artifact/X5KRrsCMXJ3EZJgvpPoYSS",
+    { lang: "he", kind: "✦", url: "https://claude.ai/artifact/X5KRrsCMXJ3EZJgvpPoYSS",
       title: { ar: "مهمة تفاعلية بالعبرية: בניין קל، الصف السابع", he: "משימה אינטראקטיבית בעברית: בניין קל, כיתה ז׳", en: "Interactive Hebrew task: binyan kal, grade 7" },
       desc:  { ar: "ماضٍ وحاضر ومستقبل", he: "עבר, הווה ועתיד", en: "Past, present and future" } },
-    { kind: "PDF", url: "files/alt-assess-user-guide-he.pdf",
+    { lang: "he", kind: "PDF", url: "files/alt-assess-user-guide-he.pdf",
       title: { ar: "دليل المستخدم بالعبرية", he: "מדריך למשתמש בעברית", en: "User guide (Hebrew)" },
       desc:  { ar: "8 خطوات مع صور من المنصة: المسار الكمّي والانتقال للمسار الإبداعي", he: "8 צעדים עם צילומי מסך: המסלול הכללי והמעבר למסלול היצירתי", en: "8 steps with screenshots: the general path and the move to the creative path" } }
   ]
@@ -219,13 +219,13 @@ window.TOOLS = [
            he: ["לחצו ״מילוי בדוגמה״ כדי לראות איך נראית משימה שלמה.", "שלבים 1–2: פרטי הצוות והיחידה, והמיומנות שנבדקת.", "שלב 3: בחרו שני סוגי משימה וכתבו את רכיביהן.", "שלב 4: המחוון והיחס בין מיומנות לצורה.", "שלב 5: בדיקה עצמית, ואז הורדת שני קובצי ה-Word."],
            en: ["Click \"fill with an example\" to see a complete task.", "Stages 1–2: team and unit details, and the skill being assessed.", "Stage 3: choose two task types and write their components.", "Stage 4: the rubric and the skill/form ratio.", "Stage 5: self-check, then download the two Word files."] },
   examples: [
-    { kind: "W", url: "files/creative-example-student-plant-needs.docx",
+    { lang: "ar", kind: "W", url: "files/creative-example-student-plant-needs.docx",
       title: { ar: "ملف الطالب: حاجات النبات للنمو، علوم، الصف الثامن", he: "קובץ התלמיד: צורכי הצמח לגדילה, מדעים, כיתה ח׳", en: "Student file: what plants need to grow, science, grade 8" },
       desc:  { ar: "مهمتان للاختيار (فيلم وثائقي أو مجسّم)، 60% للمهارة و40% للشكل", he: "שתי משימות לבחירה (סרט תיעודי או דגם), 60% מיומנות ו-40% צורה", en: "Two tasks to choose (documentary or model), 60% skill, 40% form" } },
-    { kind: "W", url: "files/creative-example-teacher-plant-needs.docx",
+    { lang: "ar", kind: "W", url: "files/creative-example-teacher-plant-needs.docx",
       title: { ar: "مرشد التقييم للمعلم: حاجات النبات للنمو", he: "מחוון למורה: צורכי הצמח לגדילה", en: "Teacher's rubric: what plants need to grow" },
       desc:  { ar: "المهارة، سبب اختيارها، مرشد التصحيح وورقة رصد الدرجات", he: "המיומנות, למה נבחרה, המחוון ודף ריכוז הציונים", en: "The skill, why it was chosen, the rubric and grade sheet" } },
-    { kind: "PDF", url: "files/alt-assessment-booklet.pdf",
+    { lang: "ar", kind: "PDF", url: "files/alt-assessment-booklet.pdf",
       title: { ar: "كرّاسة التقييم البديل: دليل المعلم", he: "חוברת הערכה חלופית: מדריך למורה", en: "Alternative assessment booklet: teacher's guide" },
       desc:  { ar: "15 أداة تقييم، مفاتيح تقييم جاهزة لكل أداة، وربط بالفضاءات التعليمية، مع نماذج للطباعة (44 صفحة)", he: "15 כלי הערכה, מחוונים מוכנים לכל כלי, קישור למרחבי הלמידה וטפסים להדפסה (44 עמודים)", en: "15 assessment tools, ready rubrics for each, links to learning spaces, printable forms (44 pages)" } },
   ]
@@ -262,10 +262,10 @@ window.TOOLS = [
            en: ["Photograph the board in good light, straight on.", "Copy the prompt from this page.", "Open a new Claude chat, attach the photo and paste the prompt.", "Review the three files before use."] },
   prompt: "Attached is a photo of the whiteboard from my lesson. Create 3 files in the language of the board:\n1. A PowerPoint presentation explaining the topic.\n2. A Word worksheet for students.\n3. The same Word worksheet with full solutions (teacher's copy).\n\nReading the board: Read all definitions, rules, drawings and examples, and identify the topic and grade level. If any part is unclear, say so. Don't guess.\n\nPresentation (8–12 slides): title, learning goals, concepts in order (one idea per slide), 2–3 worked examples step by step, a summary, and 2 \"Try it yourself\" questions. Use the same symbols and terms as the board.\n\nWorksheet (6 pages max):\n- Title, plus fields for name, class and date.\n- A \"Remember\" box with the key definitions and rules in brief.\n- 8–10 questions ordered from easy to challenging, in mixed types: multiple choice, true/false with correction, fill in the blank, calculation, and one real-life question.\n- Diagrams or tables where they help, matching the data in each question.\n- Space to write the answer under each question.\n\nTeacher's copy: the identical worksheet, with the full solution under each question in italics or a different color.\n\nFormatting:\n- If the language is Arabic or Hebrew, make all files right-to-left: text, tables and lists.\n- Use a readable font (Arial), with a clean layout that prints well in black and white.\n- Write equations as plain text, each on its own line.\n\nBefore delivering: check all calculations, and open each file once to confirm the text direction is correct and nothing is cut off.",
   examples: [
-    { kind: "📷", url: "https://drive.google.com/file/d/1U-8ElDmbJZx5KEGMeU9KiqJEyHRCtNO8/view?usp=drive_link",
+    { lang: "ar", kind: "📷", url: "https://drive.google.com/file/d/1U-8ElDmbJZx5KEGMeU9KiqJEyHRCtNO8/view?usp=drive_link",
       title: { ar: "قبل: صورة اللوح، حصة فيزياء", he: "לפני: צילום הלוח, שיעור פיזיקה", en: "Before: board photo, physics lesson" },
       desc:  { ar: "الصورة التي رُفعت إلى Claude", he: "התמונה שהועלתה ל-Claude", en: "The photo uploaded to Claude" } },
-    { kind: "W", url: "https://docs.google.com/document/d/1nWPCe912edUH6C8ou8mpRDMYCe7QkGsN/edit?usp=sharing",
+    { lang: "ar", kind: "W", url: "https://docs.google.com/document/d/1nWPCe912edUH6C8ou8mpRDMYCe7QkGsN/edit?usp=sharing",
       title: { ar: "بعد: ورقة عمل «الحركة في خط مستقيم»", he: "אחרי: דף עבודה ״תנועה בקו ישר״", en: "After: worksheet \"Motion in a straight line\"" },
       desc:  { ar: "الموقع، المسافة، الإزاحة وطول المسار، مع تعريفات وجداول وتمارين", he: "מיקום, מרחק, העתק ואורך מסלול, עם הגדרות, טבלאות ותרגילים", en: "Position, distance, displacement and path length, with definitions, tables and exercises" } }
   ]
@@ -294,7 +294,7 @@ window.TOOLS = [
            he: ["הורידו את קובץ המיומנות (smart-sparks-worksheets.zip) מהכפתור, בלי לחלץ אותו.", "פתחו את עמוד המיומנויות ב-Claude: claude.ai/customize/skills, לחצו + ואז Upload a skill ובחרו את הקובץ.", "ודאו שהמתג ליד המיומנות פעיל, ושהאפשרות Code execution and file creation מופעלת בהגדרות.", "פתחו שיחה חדשה וכתבו משפט אחד עם סוג הדף, הנושא והכיתה, למשל: ״צור דף עבודה על מחזור המים לכיתה ו׳״.", "עברו על הדף לפני ההדפסה, ובקשו שינויים במשפט פשוט: ״תעשה קל יותר״, ״תקצר לעמוד אחד״."],
            en: ["Download the skill file (smart-sparks-worksheets.zip) with the button; don't unzip it.", "Open Claude's skills page (claude.ai/customize/skills), click +, then Upload a skill, and choose the file.", "Make sure the skill's toggle is on and Code execution and file creation is enabled in Settings.", "Open a new chat and write one sentence with the type, topic and grade, e.g. \"Make a worksheet on fractions for grade 4\".", "Review before printing, and ask for changes in plain words: \"make it easier\", \"fit it on one page\"."] },
   examples: [
-    { kind: "PDF", url: "files/worksheets-skill-guide.pdf",
+    { lang: "ar", kind: "PDF", url: "files/worksheets-skill-guide.pdf",
       title: { ar: "دليل التركيب والاستعمال للمعلمين", he: "מדריך התקנה ושימוש למורים (ערבית)", en: "Install and use guide for teachers (Arabic)" },
       desc:  { ar: "صفحة واحدة: التركيب، الاستعمال، ونصائح", he: "עמוד אחד: התקנה, שימוש וטיפים", en: "One page: installing, using, tips" } }
   ]
@@ -353,7 +353,7 @@ window.TOOLS = [
   prompt: "أنت معلّم/ة [المادة] ذو خبرة، وتصحّح امتحانات الطلاب بدقّة وإنصاف.\n \nما سأعطيك إيّاه:\n- نموذج الإجابة أو ورقة الامتحان الفارغة (إن وُجدت). إن لم أرفقها، حلّ الامتحان أنت أولًا وابنِ نموذج إجابة قبل التصحيح.\n- ورقة أو أكثر محلولة من الطلاب: صور أو ملف PDF.\n \nخطوات العمل:\n1. اقرأ كل صفحة بعناية، بما فيها خط اليد والشطب والرسوم. إذا لم تستطع قراءة إجابة بثقة، اذكر ذلك ولا تخمّن.\n2. صحّح كل سؤال وكل بند حسب العلامة المكتوبة بجانبه في الورقة:\n- أعطِ العلامة الكاملة للإجابة الصحيحة حتى لو اختلفت صياغتها عن النموذج.\n- في المسائل الحسابية وزّع العلامة على: القانون، التعويض، النتيجة مع الوحدة. أعطِ علامة جزئية على الخطوات الصحيحة حتى لو كانت النتيجة خاطئة.\n- في أسئلة التعليل اخصم إذا كان التعليل ناقصًا أو غير دقيق علميًا، حتى لو كان الجواب النهائي صحيحًا.\n- البند المتروك فارغًا علامته صفر.\n- لا تُعطِ أنصاف علامات إلا إذا كانت العلامة الأصلية تسمح بذلك.\n3. أنشئ ملف PDF مصحّح فوق صور ورقة الطالب نفسها، بقلم أخضر:\n- علامة البند داخل دائرة خضراء بجانب كل سؤال وبند (مثل 3/4)، في مكان فارغ لا يغطّي كتابة الطالب ولا نص السؤال.\n- ✓ بجانب الإجابات الصحيحة و ✗ بجانب الخاطئة.\n- عند كل علامة منقوصة: ملاحظة قصيرة بالأخضر تبيّن الخطأ والإجابة الصحيحة وكم خُصم، مثل (−1).\n- إذا ترك الطالب بندًا فارغًا، اكتب الإجابة الصحيحة في مكانه.\n- في الصفحة الأولى: العلامة النهائية داخل دائرة في خانة \"العلامة النهائية\"، ومربّع \"تقييم المعلّم\" فيه جدول بعلامة كل سؤال، ومجموع كل قسم، والعلامة الكلية، وجملة تشجيع قصيرة مع نصيحة للتحسين.\n4. بعد إنشاء الملف افتح كل صفحة وتأكّد أنه لا يوجد تداخل بين التصحيح وكتابة الطالب، وأن مجموع العلامات صحيح حسابيًا.\n5. اسم الملف: تصحيح_[رقم الامتحان]_[العلامة].pdf. إذا كانت هناك عدّة أوراق طلاب، أنشئ ملفًا لكل رقم امتحان. لا تكتب اسم أي طالب في الملفات أو في ردّك، حتى لو ظهر على الورقة.\n \nفي ردّك في المحادثة اكتب فقط:\n- العلامة النهائية لكل رقم امتحان.\n- قائمة قصيرة بالبنود التي خُصمت منها علامات وسبب الخصم.\n- أي ملاحظة لي كمعلّمة: خطأ في نص الامتحان، أو رسم غير واضح في الطباعة، أو إجابة لم تستطع قراءتها.\n \nاكتب كل الملاحظات بالعربية، وبلغة يفهمها طالب في [الصف].",
   promptDir: "rtl",
   examples: [
-    { kind: "W", url: "files/grading-prompt-guide.docx",
+    { lang: "ar", kind: "W", url: "files/grading-prompt-guide.docx",
       title: { ar: "دليل استخدام برومبت التصحيح", he: "מדריך שימוש בפרומפט הבדיקה (ערבית)", en: "Grading prompt user guide (Arabic)" },
       desc:  { ar: "خطوة بخطوة، حفظ البرومبت في مشروع، ونصائح للتصوير", he: "צעד אחר צעד, שמירת הפרומפט בפרויקט וטיפים לצילום", en: "Step by step, saving it in a Project, and photo tips" } }
   ]
@@ -381,10 +381,10 @@ window.TOOLS = [
            he: ["בחרו מקצוע, שכבה, שמות כיתות וטווחי ציונים.", "העלו את המבחן, העתיקו את הפרומפט ל-Claude והחזירו את התשובה לפלטפורמה.", "הורידו את קובץ ה-Excel והזינו ציונים (קודים במקום שמות בכל קובץ שמשותף).", "העלו את הקובץ המלא כדי לראות ניתוח והשוואות.", "העתיקו את פרומפט הדוח וצרפו את הקובץ ב-Claude."],
            en: ["Choose the subject, grade, class names and grade bands.", "Upload the exam, copy the prompt to Claude and bring the reply back.", "Download the Excel file and enter grades (codes, not names, in anything shared).", "Upload the filled file to see the analysis and comparisons.", "Copy the report prompt and attach the file in Claude."] },
   examples: [
-    { kind: "X", url: "https://docs.google.com/spreadsheets/d/1aAiSRWK_jFgMv41GMmVdfOzGJ337l3IX/edit?usp=drive_link",
+    { lang: "en", kind: "X", url: "https://docs.google.com/spreadsheets/d/1aAiSRWK_jFgMv41GMmVdfOzGJ337l3IX/edit?usp=drive_link",
       title: { ar: "ملف المسح لامتحان الإنجليزية، الصف التاسع", he: "מיצבית למבחן המיפוי באנגלית, כיתה ט׳", en: "Mapping file for the English exam, grade 9" },
       desc:  { ar: "36 سؤالًا، 4 صفوف، تحليل للطبقة وأضعف 3 وأقوى 3 أسئلة", he: "36 שאלות, 4 כיתות, ניתוח שכבתי ו-3 השאלות החלשות והחזקות", en: "36 questions, 4 classes, grade-level analysis, 3 weakest and strongest questions" } },
-    { kind: "PDF", url: "files/mapping-user-guide-he.pdf",
+    { lang: "he", kind: "PDF", url: "files/mapping-user-guide-he.pdf",
       title: { ar: "دليل المستخدم بالعبرية", he: "מדריך למשתמש בעברית", en: "User guide (Hebrew)" },
       desc:  { ar: "16 خطوة مع صور من المنصة، بمعطيات وهمية", he: "16 צעדים עם צילומי מסך מהפלטפורמה, על נתונים בדויים", en: "16 steps with platform screenshots, using made-up data" } }
   ]
@@ -412,7 +412,7 @@ window.TOOLS = [
 {
   id: "planning", cat: "map", icon: "🧭",
   url: "https://munakanaanih-sys.github.io/from-mapping-to-planning/",
-  guide: "https://munakanaanih-sys.github.io/from-mapping-to-planning/guide/",
+  guide: { ar: "https://munakanaanih-sys.github.io/from-mapping-to-planning/guide/", he: "https://munakanaanih-sys.github.io/from-mapping-to-planning/guide/?lang=he" },
   img: { ar: "img/plan_ar.webp", he: "img/plan_he.webp" },
   video: { ar: { mp4: "https://munakanaanih-sys.github.io/from-mapping-to-planning/guide/files/from-mapping-to-planning-video-ar.mp4" },
            he: { mp4: "https://munakanaanih-sys.github.io/from-mapping-to-planning/guide/files/from-mapping-to-planning-video-he.mp4" } },
@@ -431,25 +431,28 @@ window.TOOLS = [
            he: ["העלו את קובץ ה-Excel עם התוצאות ובחרו טווחי ציונים.", "העתיקו את פרומפט הניתוח והדוח והדביקו ב-Claude יחד עם הקובץ.", "מלאו את משאבי בית הספר: שעות, תוכניות וצוות.", "העלו את שבלונת התוכנית אם יש, והעתיקו את פרומפט התוכנית ל-Claude.", "עברו על התוכנית עם הצוות: ההחלטה שלכם."],
            en: ["Upload the results Excel file and choose the grade bands.", "Copy the analysis and report prompt into Claude with the file.", "Fill in the school's resources: hours, programs and staff.", "Upload the plan template if you have one, and copy the plan prompt into Claude.", "Review the plan with the team: the decision is yours."] },
   examples: [
-    { kind: "W", url: "https://munakanaanih-sys.github.io/from-mapping-to-planning/guide/files/template-general-intervention-plan-he.docx",
+    { lang: "he", kind: "W", url: "https://munakanaanih-sys.github.io/from-mapping-to-planning/guide/files/template-general-intervention-plan-he.docx",
       title: { ar: "قالب: خطة تدخّل صفية لتحسين التحصيل (عبري)", he: "שבלונה: תוכנית התערבות כיתתית לשיפור הישגים", en: "Template: class intervention plan (Hebrew)" },
       desc:  { ar: "ملف لكل صف ولكل امتحان: معطيات، خارطة مهارات، تدخّل لكل مهارة، إثراء وتقييم الخطة", he: "קובץ לכל כיתה ולכל מבחן: נתונים, מיפוי מיומנויות, התערבות לכל מיומנות, העשרה והערכת התוכנית", en: "One file per class and exam: data, skills map, intervention per skill, enrichment and review" } },
-    { kind: "W", url: "files/template-english-SMART-intervention-plan.docx",
+    { lang: "en", kind: "W", url: "files/template-english-SMART-intervention-plan.docx",
       title: { ar: "قالب: خطة تدخّل SMART للإنجليزية", he: "שבלונה: תוכנית התערבות SMART באנגלית", en: "Template: SMART intervention plan for English" },
       desc:  { ar: "الإعدادية، مبني على مهام المسح", he: "חטיבת ביניים, בנויה על משימות המיפוי", en: "Middle school, built on the mapping tasks" } },
-    { kind: "PDF", url: "https://munakanaanih-sys.github.io/from-mapping-to-planning/guide/files/user-guide-ar.pdf",
+    { lang: "ar", kind: "PDF", url: "https://munakanaanih-sys.github.io/from-mapping-to-planning/guide/files/user-guide-ar.pdf",
       title: { ar: "دليل المستخدم المصوَّر", he: "מדריך משתמש עם צילומי מסך (ערבית)", en: "Illustrated user guide (Arabic)" },
       desc:  { ar: "13 خطوة بصور حقيقية من المنصة", he: "13 שלבים עם צילומים מהפלטפורמה", en: "13 steps with real screenshots" } },
-    { kind: "X", url: "https://munakanaanih-sys.github.io/from-mapping-to-planning/guide/files/demo-1-results-english-grade7.xlsx",
+    { lang: "he", kind: "PDF", url: "https://munakanaanih-sys.github.io/from-mapping-to-planning/guide/files/user-guide-he.pdf",
+      title: { ar: "دليل المستخدم بالعبرية", he: "מדריך למשתמש בעברית", en: "User guide (Hebrew)" },
+      desc:  { ar: "خطوات المنصة مع صور، بالعبرية", he: "שלבי הפלטפורמה עם צילומי מסך", en: "The platform steps with screenshots, in Hebrew" } },
+    { lang: "en", kind: "X", url: "https://munakanaanih-sys.github.io/from-mapping-to-planning/guide/files/demo-1-results-english-grade7.xlsx",
       title: { ar: "مثال 1: ملف نتائج (بيانات تجريبية)", he: "דוגמה 1: קובץ תוצאות (נתוני דמה)", en: "Sample 1: results file (demo data)" },
       desc:  { ar: "إنجليزية، الصف السابع، 3 صفوف", he: "אנגלית, כיתה ז׳, 3 כיתות", en: "English, grade 7, 3 classes" } },
     { kind: "X", url: "https://munakanaanih-sys.github.io/from-mapping-to-planning/guide/files/demo-2-full-analysis.xlsx",
       title: { ar: "مثال 2: التحليل الكامل", he: "דוגמה 2: הניתוח המלא", en: "Sample 2: full analysis" },
       desc:  { ar: "ما يُنتجه Claude من المرحلة الأولى", he: "מה ש-Claude מפיק בשלב הראשון", en: "What Claude produces in stage one" } },
-    { kind: "W", url: "https://munakanaanih-sys.github.io/from-mapping-to-planning/guide/files/demo-3-summary-report.docx",
+    { lang: "he", kind: "W", url: "https://munakanaanih-sys.github.io/from-mapping-to-planning/guide/files/demo-3-summary-report.docx",
       title: { ar: "مثال 3: التقرير الملخّص", he: "דוגמה 3: הדוח המסכם", en: "Sample 3: summary report" },
       desc:  { ar: "تقرير Word بالرسوم البيانية", he: "דוח Word עם תרשימים", en: "A Word report with charts" } },
-    { kind: "W", url: "https://munakanaanih-sys.github.io/from-mapping-to-planning/guide/files/demo-4-intervention-plan.docx",
+    { lang: "en", kind: "W", url: "https://munakanaanih-sys.github.io/from-mapping-to-planning/guide/files/demo-4-intervention-plan.docx",
       title: { ar: "مثال 4: خطة التدخّل", he: "דוגמה 4: תוכנית ההתערבות", en: "Sample 4: intervention plan" },
       desc:  { ar: "معبّأة في قالب SMART لكل صف", he: "ממולאת בשבלונת SMART לכל כיתה", en: "Filled in a SMART template for each class" } }
   ]
