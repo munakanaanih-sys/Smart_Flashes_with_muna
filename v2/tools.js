@@ -10,6 +10,11 @@
      في قسم «أدوات أخرى» حتى نضيف لها صفحة شرح هنا.
    ===================================================================== */
 
+/* أدوات موجودة في جدول Google Sheets ولا تريدين إظهارها في الموقع */
+window.HIDDEN_URLS = [
+  "https://munakanaanih-sys.github.io/DataGuide/"
+];
+
 window.CATEGORIES = [
   { id: "build",  color: "#2a6f97", icon: "📝",
     name: { ar: "بناء أدوات التقييم", he: "בניית כלי הערכה", en: "Building assessments" },
@@ -38,9 +43,9 @@ window.CATEGORIES = [
             en: "From the class mapping file to analysis, a summary report and an intervention plan." } },
   { id: "lead",   color: "#4a5a7a", icon: "🧭",
     name: { ar: "أدوات للمركّزات والمرشدات", he: "כלים לרכזות ולמדריכות", en: "For coordinators & mentors" },
-    desc: { ar: "توثيق الإرشاد، رزنامة الطاقم، ونماذج تقييم لأصحاب الوظائف.",
-            he: "תיעוד ההדרכה, לוח עבודה לצוות, וטופסי הערכה לבעלי תפקידים.",
-            en: "Mentoring records, a staff calendar, and evaluation forms for role holders." } }
+    desc: { ar: "رزنامة الطاقم، نماذج تقييم لأصحاب الوظائف، تحليل استبيانات المدرسة، ومتابعة الصف.",
+            he: "לוח עבודה לצוות, טופסי הערכה לבעלי תפקידים, ניתוח שאלונים בית ספריים ומעקב כיתתי.",
+            en: "A staff calendar, role-holder evaluation forms, school survey analysis and class tracking." } }
 ];
 
 window.TOOLS = [
@@ -423,27 +428,6 @@ window.TOOLS = [
 },
 
 /* ---------------------------- أدوات للمركّزات والمرشدات ---------------------------- */
-{
-  id: "mentor-log", cat: "lead", icon: "🗂️",
-  url: "https://munakanaanih-sys.github.io/DataGuide/",
-  img: "img/dataguide.webp",
-  video: null,
-  name:  { ar: "منصة توثيق لمرشدة التقييم", he: "פלטפורמת תיעוד למדריכת הערכה", en: "Assessment Mentor Log" },
-  short: { ar: "ملف المدرسة مرة في السنة، وبروتوكول بعد كل لقاء إرشاد، جاهزان للصق في Drive.",
-           he: "תיק בית ספר פעם בשנה, ופרוטוקול אחרי כל מפגש הדרכה, מוכנים להדבקה בדרייב.",
-           en: "A school file once a year and a protocol after each mentoring meeting, ready to paste into Drive." },
-  about: { ar: "للمرشدات: «بطاقة هوية المدرسة» في بداية السنة، ترفعون ملف الهوية (Word أو PDF) أو تعبّئون، فتحصلون على ملف المدرسة كاملًا بالإكسل. و«بروتوكول لقاء» بعد كل لقاء: تكتبون ما فعلتم وما تخطّطون، فتحصلون على جدول بروتوكول مرقّم. الواجهة بالعبرية.",
-           he: "למדריכות: ״תעודת זהות בית ספרית״ בתחילת השנה, מעלים את קובץ הת.ז (Word או PDF) או ממלאים, ומקבלים את תיק בית הספר המלא באקסל. ו״פרוטוקול מפגש״ אחרי כל מפגש: כותבים מה עשינו ומה מתכננים, ומקבלים טבלת פרוטוקול ממוספרת.",
-           en: "For mentors: a school ID file at the start of the year (upload the Word/PDF or fill in) produces the full school file in Excel; a meeting protocol after each meeting turns your notes into a numbered protocol table. The interface is in Hebrew." },
-  who:   { ar: "مرشدات التقييم", he: "מדריכות הערכה", en: "Assessment mentors" },
-  get:   { ar: ["ملف المدرسة بالإكسل", "جدول بروتوكول لكل لقاء", "حفظ المدارس للاستعمال مرة أخرى"],
-           he: ["תיק בית ספר באקסל", "טבלת פרוטוקול לכל מפגש", "שמירת בתי ספר לשימוש חוזר"],
-           en: ["The school file in Excel", "A protocol table for each meeting", "Schools saved for reuse"] },
-  steps: { ar: ["في بداية السنة: «بطاقة هوية مدرسية»، ارفعوا ملف الهوية أو عبّئوا الحقول.", "نزّلوا ملف المدرسة وافتحوه في Google Sheets واحفظوه بصيغته.", "بعد كل لقاء: «بروتوكول لقاء»، اختاروا المدرسة واكتبوا بحرية.", "نزّلوا جدول البروتوكول والصقوه في ملف المدرسة."],
-           he: ["בתחילת השנה: ״תעודת זהות בית ספרית״, העלו את קובץ הת.ז או מלאו את השדות.", "הורידו את תיק בית הספר, פתחו ב-Google Sheets ושמרו בפורמט שלו.", "אחרי כל מפגש: ״פרוטוקול מפגש״, בחרו את בית הספר וכתבו בחופשיות.", "הורידו את טבלת הפרוטוקול והדביקו בתיק בית הספר."],
-           en: ["At the start of the year: \"school ID\", upload the ID file or fill in the fields.", "Download the school file, open it in Google Sheets and save it in that format.", "After each meeting: \"meeting protocol\", choose the school and write freely.", "Download the protocol table and paste it into the school file."] },
-  examples: []
-},
 {
   id: "calendar", cat: "lead", icon: "📅",
   url: "https://munakanaanih-sys.github.io/Bilding_calendar/",

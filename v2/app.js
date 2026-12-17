@@ -370,6 +370,7 @@
       var known = {};
       TOOLS.forEach(function (x) { known[norm(x.url)] = 1; });
       known[norm("https://munakanaanih-sys.github.io/about_me/")] = 1;
+      (window.HIDDEN_URLS || []).forEach(function (u) { known[norm(u)] = 1; });
       var rows = json.table.rows.slice(1);
       rows.forEach(function (row, i) {
         var g = function (k) { var c = row.c && row.c[k]; return c && c.v != null ? String(c.v).trim() : ""; };
