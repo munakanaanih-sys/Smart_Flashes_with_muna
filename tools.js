@@ -85,7 +85,7 @@ window.TOOLS = [
   url: "https://munakanaanih-sys.github.io/sience_math_exams/",
   img: { ar: "img/sm_struct_ar.webp", he: "img/sm_struct_he.webp" },
   img2: { ar: "img/sm_prompt_ar.webp", he: "img/sm_prompt_he.webp" },
-  video: { drive: "15HHlZlPh6LqEmVhiWRFESjgCUkX5__8A" },
+  video: { ar: { drive: "15HHlZlPh6LqEmVhiWRFESjgCUkX5__8A" }, he: { mp4: "files/science-math-video-he.mp4" } },
   name:  { ar: "بناء امتحانات العلوم والرياضيات", he: "בניית מבחנים במדעים ובמתמטיקה", en: "Science & Math Exam Builder" },
   short: { ar: "امتحانات وأدوات تقييم في الفيزياء والكيمياء والأحياء والرياضيات، مع مفتاح إجابات وعلامات جزئية.",
            he: "מבחנים וכלי הערכה בפיזיקה, כימיה, ביולוגיה ומתמטיקה, עם מחוון וניקוד חלקי.",
@@ -103,7 +103,10 @@ window.TOOLS = [
   examples: [
     { kind: "PDF", url: "https://drive.google.com/file/d/1uKnCk0E0wj8JAeFnvyu-R8gWWx0TKI2K/view?usp=drive_link",
       title: { ar: "امتحان رياضيات، الصف السابع", he: "מבחן במתמטיקה, כיתה ז׳", en: "Math exam, grade 7" },
-      desc:  { ar: "مبني حسب المهارات: 60% معرفة وفهم، 40% تطبيق وتحليل واستنتاج", he: "בנוי לפי מיומנויות: 60% ידע והבנה, 40% יישום, ניתוח והסקה", en: "Skill-based: 60% knowledge, 40% application, analysis and inference" } }
+      desc:  { ar: "مبني حسب المهارات: 60% معرفة وفهم، 40% تطبيق وتحليل واستنتاج", he: "בנוי לפי מיומנויות: 60% ידע והבנה, 40% יישום, ניתוח והסקה", en: "Skill-based: 60% knowledge, 40% application, analysis and inference" } },
+    { kind: "PDF", url: "files/science-math-user-guide-he.pdf",
+      title: { ar: "دليل المستخدم بالعبرية", he: "מדריך למשתמש בעברית", en: "User guide (Hebrew)" },
+      desc:  { ar: "13 خطوة مع صور من المنصة، ومنها تحسين أداة قائمة", he: "13 צעדים עם צילומי מסך מהפלטפורמה, כולל שיפור כלי קיים", en: "13 steps with platform screenshots, including improving a tool" } }
   ]
 },
 {
