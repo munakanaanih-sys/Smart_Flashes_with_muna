@@ -159,7 +159,7 @@ window.TOOLS = [
   url: "https://munakanaanih-sys.github.io/Muna-assess-mate/",
   img: { ar: "img/general_ar.webp", he: "img/general_he.webp" },
   img2: { ar: "img/tasks_ar.webp", he: "img/tasks_he.webp" },
-  video: { drive: "1RwRdoNRZ228Sb9JTA9wTBbXYqVrgG_ze" },
+  video: { ar: { drive: "1RwRdoNRZ228Sb9JTA9wTBbXYqVrgG_ze" }, he: { mp4: "files/alt-assess-video-he.mp4" } },
   name:  { ar: "المنصة الذكية للتقييم البديل", he: "פלטפורמה ליצירת כלי הערכה חלופיים", en: "Alternative Assessment Platform" },
   short: { ar: "مساران: مهمة محوسبة بعلامة (ورقة عمل، تجربة، بحث)، أو مهمة إبداعية يختار الطالب بينها.",
            he: "שני מסלולים: משימה ממוחשבת עם ציון (דף עבודה, ניסוי, מחקר), או משימה יצירתית שהתלמיד בוחר בה.",
@@ -192,7 +192,10 @@ window.TOOLS = [
       desc:  { ar: "صفحة رقمية بُنيت بمساعدة المنصة", he: "דף דיגיטלי שנבנה בעזרת הפלטפורמה", en: "A digital page built with the platform" } },
     { kind: "✦", url: "https://claude.ai/artifact/X5KRrsCMXJ3EZJgvpPoYSS",
       title: { ar: "مهمة تفاعلية بالعبرية: בניין קל، الصف السابع", he: "משימה אינטראקטיבית בעברית: בניין קל, כיתה ז׳", en: "Interactive Hebrew task: binyan kal, grade 7" },
-      desc:  { ar: "ماضٍ وحاضر ومستقبل", he: "עבר, הווה ועתיד", en: "Past, present and future" } }
+      desc:  { ar: "ماضٍ وحاضر ومستقبل", he: "עבר, הווה ועתיד", en: "Past, present and future" } },
+    { kind: "PDF", url: "files/alt-assess-user-guide-he.pdf",
+      title: { ar: "دليل المستخدم بالعبرية", he: "מדריך למשתמש בעברית", en: "User guide (Hebrew)" },
+      desc:  { ar: "8 خطوات مع صور من المنصة: المسار الكمّي والانتقال للمسار الإبداعي", he: "8 צעדים עם צילומי מסך: המסלול הכללי והמעבר למסלול היצירתי", en: "8 steps with screenshots: the general path and the move to the creative path" } }
   ]
 },
 {
