@@ -189,3 +189,23 @@ html[dir=ltr] .flow .ar{transform:scaleX(-1)}
 #roleTools .grid{margin-top:18px}
 #roleTools .all{margin:14px 0 0;text-align:center}
 #roleTools .all a{color:var(--navy);font-weight:700}
+/* ---------- QR ---------- */
+.qrbox{text-align:center}
+.qrbox h2{justify-content:center}
+.qrbox img{display:block;margin:0 auto 8px;border-radius:10px;border:1px solid var(--line)}
+.qrbox p{margin:0 0 10px;color:var(--muted);font-size:14px}
+.qrbox .lnk{display:block;margin-top:10px;font-size:14px;font-weight:700;color:var(--navy)}
+.qrpage{padding-top:30px}
+.qr-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+.qr-head h1{margin:0 0 6px;font-size:clamp(24px,3.5vw,34px)}
+.qr-head p{margin:0;color:var(--muted);max-width:720px}
+.qrgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px;margin:24px 0 40px}
+.qrcard{background:#fff;border-radius:16px;box-shadow:var(--shadow);border-top:5px solid var(--c);padding:16px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px;break-inside:avoid}
+.qrcard b{font-size:15.5px;line-height:1.35}
+.qrcard a{font-size:13px;color:var(--muted)}
+@media print{
+  .topbar,.foot,#printBtn,.qrcard a{display:none!important}
+  body{background:#fff}
+  .qrgrid{grid-template-columns:repeat(3,1fr);gap:12px}
+  .qrcard{box-shadow:none;border:1px solid #ccc;border-top:5px solid var(--c);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
