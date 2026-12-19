@@ -598,6 +598,7 @@ window.TOOLS = [
   url: "files/class-tracking-file-he.xlsx",
   urlLabel: { ar: "نزّلوا الملف", he: "הורדת הקובץ", en: "Download the file" },
   video: null,
+  guide: { ar: "files/class-tracking-user-guide-ar.pdf", he: "files/class-tracking-user-guide-he.pdf" },
   name:  { ar: "ملف متابعة تربوية وسلوكية واجتماعية للصف", he: "קובץ מעקב פדגוגי, התנהגותי וחברתי לכיתה", en: "Class Pedagogical & Behavioral Tracking File" },
   short: { ar: "ملف واحد في Drive يشاركه المربي مع معلمي الصف: كل معلم يعبّئ ورقته، والملف يجمع بطاقة لكل طالب وتوزيع العلامات تلقائيًا.",
            he: "קובץ אחד ב-Drive שהמחנך משתף עם מורי הכיתה: כל מורה ממלא את הלשונית שלו, והקובץ מרכז כרטיס תלמיד והתפלגות ציונים אוטומטית.",
@@ -612,6 +613,10 @@ window.TOOLS = [
   steps: { ar: ["المربي: ارفعوا الملف إلى Google Drive واحفظوه بصيغة Google Sheets.", "عبّئوا «ملف الصف» و«قائمة الطلاب».", "شاركوا الملف مع معلمي الصف بصلاحية تحرير.", "كل معلم: يفتح ورقة موضوعه ويعبّئ الخلايا الصفراء فقط (10–15 دقيقة). Google يحفظ تلقائيًا.", "المربي: يتابع الورقة الملخّصة وبطاقات الطلاب قبل اجتماع التقييم."],
            he: ["המחנך: העלו את הקובץ ל-Google Drive ושמרו אותו כ-Google Sheets.", "מלאו את ״פרופיל כיתה״ ואת ״רשימת תלמידים״.", "שתפו את הקובץ עם מורי הכיתה בהרשאת עריכה.", "כל מורה: פותח את לשונית המקצוע שלו וממלא רק את התאים הצהובים (10–15 דקות). Google שומר אוטומטית.", "המחנך: עובר על הגיליון המסכם ועל כרטיסי התלמידים לפני ישיבת ההערכה."],
            en: ["Homeroom teacher: upload the file to Google Drive and save it as Google Sheets.", "Fill in the class profile and student list.", "Share it with the class's teachers as editors.", "Each teacher opens their subject tab and fills only the yellow cells (10–15 minutes); Google saves automatically.", "Homeroom teacher: review the summary sheet and student cards before the assessment meeting."] },
-  examples: []
+  examples: [
+    { lang: "he", kind: "X", url: "files/class-tracking-demo-he.xlsx",
+      title: { ar: "مثال: الملف بعد التعبئة", he: "דוגמה: הקובץ אחרי מילוי", en: "Example: the file after filling" },
+      desc:  { ar: "صف تجريبي من 24 طالبًا بأسماء رمزية ومعطيات مختلَقة: ملخّص، بطاقة طالب وتوزيع علامات", he: "כיתת דוגמה של 24 תלמידים בשמות קוד ובנתונים בדויים: גליון מסכם, כרטיס תלמיד והתפלגות ציונים", en: "A sample class of 24 students with code names and made-up data: summary, student card and grade distribution" } }
+  ]
 }
 ];
