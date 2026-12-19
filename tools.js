@@ -111,6 +111,8 @@ window.TOOLS = [
 },
 {
   id: "humanities", cat: "build", icon: "🏛️",
+  guide: { ar: "files/humanities-user-guide-ar.pdf", he: "files/humanities-user-guide-he.pdf" },
+  guideLabel: { ar: "دليل المستخدم (PDF)", he: "מדריך למשתמש (PDF)", en: "User guide (PDF)" },
   url: "https://munakanaanih-sys.github.io/humanities_exams/",
   img: { ar: "img/hu_struct_ar.webp", he: "img/hu_struct_he.webp" },
   img2: { ar: "img/hu_prompt_ar.webp", he: "img/hu_prompt_he.webp" },
@@ -129,7 +131,14 @@ window.TOOLS = [
   steps: { ar: ["اختاروا المادة والصف ونوع الأداة.", "اكتبوا المواضيع، والصقوا المصادر أو أرفقوا صورها.", "اختاروا فصول الامتحان وتوزيع المهارات.", "انسخوا البرومبت والصقوه في Claude مع المرفقات.", "راجعوا الأداة والمفتاح قبل التمرير."],
            he: ["בחרו מקצוע, כיתה וסוג כלי.", "כתבו את הנושאים, והדביקו את המקורות או צרפו את צילומיהם.", "בחרו את פרקי המבחן ואת חלוקת המיומנויות.", "העתיקו את הפרומפט והדביקו ב-Claude יחד עם הקבצים המצורפים.", "עברו על הכלי ועל המחוון לפני שהם יוצאים לכיתה."],
            en: ["Choose the subject, grade and type of tool.", "Write the topics, and paste the sources or attach photos of them.", "Choose the exam chapters and the skill split.", "Copy the prompt into Claude with the attachments.", "Review the tool and key before use."] },
-  examples: []
+  examples: [
+    { lang: "ar", kind: "PDF", url: "files/humanities-user-guide-ar.pdf",
+      title: { ar: "دليل المستخدم مع مثال من التاريخ", he: "מדריך למשתמש בערבית", en: "User guide (Arabic)" },
+      desc:  { ar: "9 خطوات مع صور، حتى الأمر الذكي", he: "9 צעדים עם צילומי מסך", en: "9 steps with screenshots" } },
+    { lang: "he", kind: "PDF", url: "files/humanities-user-guide-he.pdf",
+      title: { ar: "دليل المستخدم بالعبرية", he: "מדריך למשתמש עם דוגמה מהיסטוריה", en: "User guide (Hebrew)" },
+      desc:  { ar: "الخطوات كلها مع صور الشاشة، بالعبرية", he: "9 צעדים עם צילומי מסך, עד הפקודה החכמה", en: "All steps with screenshots, in Hebrew" } }
+  ]
 },
 {
   id: "exam-check", cat: "build", icon: "🔍",
