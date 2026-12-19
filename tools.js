@@ -562,6 +562,7 @@ window.TOOLS = [
   url: "https://claude.ai/new",
   urlLabel: { ar: "افتحوا Claude", he: "פתחו את Claude", en: "Open Claude" },
   video: null,
+  guide: { ar: "files/seven-arenas-user-guide-ar.pdf", he: "files/seven-arenas-user-guide-he.pdf" },
   name:  { ar: "تحليل مسح «السبع ساحات» (שבע הזירות)", he: "ניתוח מיפוי שבע הזירות", en: "Seven Arenas Survey Analysis" },
   short: { ar: "من ملف إجابات المعلمين على استبيان السبع ساحات إلى ملف Excel وتقرير Word وعرض PowerPoint، بنفس الأرقام في الثلاثة.",
            he: "מקובץ תשובות המורים לשאלון שבע הזירות לקובץ Excel, לדוח Word ולמצגת PowerPoint, עם אותם מספרים בשלושתם.",
