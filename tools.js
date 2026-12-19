@@ -234,6 +234,8 @@ window.TOOLS = [
 /* ---------------------------- متابعة التعلّم في الحصة ---------------------------- */
 {
   id: "board", cat: "lesson", icon: "📷",
+  guide: { ar: "files/board-user-guide-ar.pdf", he: "files/board-user-guide-he.pdf" },
+  guideLabel: { ar: "دليل المستخدم (PDF)", he: "מדריך למשתמש (PDF)", en: "User guide (PDF)" },
   url: "https://claude.ai/new",
   urlLabel: { ar: "افتحوا Claude", he: "פתחו את Claude", en: "Open Claude" },
   gallery: [
@@ -267,7 +269,13 @@ window.TOOLS = [
       desc:  { ar: "الصورة التي رُفعت إلى Claude", he: "התמונה שהועלתה ל-Claude", en: "The photo uploaded to Claude" } },
     { lang: "ar", kind: "W", url: "https://docs.google.com/document/d/1nWPCe912edUH6C8ou8mpRDMYCe7QkGsN/edit?usp=sharing",
       title: { ar: "بعد: ورقة عمل «الحركة في خط مستقيم»", he: "אחרי: דף עבודה ״תנועה בקו ישר״", en: "After: worksheet \"Motion in a straight line\"" },
-      desc:  { ar: "الموقع، المسافة، الإزاحة وطول المسار، مع تعريفات وجداول وتمارين", he: "מיקום, מרחק, העתק ואורך מסלול, עם הגדרות, טבלאות ותרגילים", en: "Position, distance, displacement and path length, with definitions, tables and exercises" } }
+      desc:  { ar: "الموقع، المسافة، الإزاحة وطول المسار، مع تعريفات وجداول وتمارين", he: "מיקום, מרחק, העתק ואורך מסלול, עם הגדרות, טבלאות ותרגילים", en: "Position, distance, displacement and path length, with definitions, tables and exercises" } },
+    { lang: "ar", kind: "PDF", url: "files/board-user-guide-ar.pdf",
+      title: { ar: "دليل المستخدم مع مثال قبل وبعد", he: "מדריך למשתמש בערבית", en: "User guide (Arabic)" },
+      desc:  { ar: "4 خطوات، نصائح، والبرومبت الجاهز للنسخ", he: "4 צעדים, טיפים והפרומפט", en: "4 steps, tips and the prompt" } },
+    { lang: "he", kind: "PDF", url: "files/board-user-guide-he.pdf",
+      title: { ar: "دليل المستخدم بالعبرية", he: "מדריך למשתמש עם דוגמת לפני ואחרי", en: "User guide (Hebrew)" },
+      desc:  { ar: "الخطوات والنصائح والبرومبت، بالعبرية", he: "4 צעדים, טיפים והפרומפט המוכן להעתקה", en: "Steps, tips and the prompt, in Hebrew" } }
   ]
 },
 
