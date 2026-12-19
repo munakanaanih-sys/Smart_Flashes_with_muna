@@ -321,7 +321,7 @@
       '<div class="box"><h2>💡 ' + t("whatIs") + (!tl.video && !gal.length ? ' <span class="soonpill">' + t("vidSoonPill") + "</span>" : "") + "</h2><p style=\"margin:0\">" + esc(L(tl.about)) + "</p></div>" +
       '<div class="box"><h2>🪜 ' + t("howTo") + ' <span class="n">' + steps.length + "</span></h2><ol class=\"steps\">" + steps.map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("") + "</ol></div>" +
       (tips.length ? '<div class="box"><h2>💡 ' + t("tips") + '</h2><ul class="gets">' + tips.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></div>" : "") +
-      (tl.prompt ? '<div class="box prompt"><h2>✍️ ' + t("prompt") + '</h2><pre id="ptext"' + (tl.promptDir === "rtl" ? ' class="rtl"' : "") + ">" + esc(tl.prompt) + '</pre><button class="btn dark" id="copyBtn" type="button">' + t("copy") + "</button></div>" : "") +
+      (tl.prompt ? '<div class="box prompt"><h2>✍️ ' + t("prompt") + '</h2><pre id="ptext"' + (tl.promptDir === "rtl" ? ' class="rtl"' : "") + ">" + esc(L(tl.prompt)) + '</pre><button class="btn dark" id="copyBtn" type="button">' + t("copy") + "</button></div>" : "") +
       '<div class="box"><h2>🗂️ ' + t("examples") + (ex.length ? ' <span class="n">' + ex.length + "</span>" : "") + "</h2>" +
         (ex.length ? '<ul class="ex">' + ex.map(function (e) {
           return "<li><a" + ext(e.url) + '><span class="k">' + esc(e.kind) + '</span><span><span class="t">' + esc(L(e.title)) + (e.lang ? ' <i class="lg lg-' + e.lang + '">' + LN[e.lang] + "</i>" : "") + '</span><span class="d">' + esc(L(e.desc)) + "</span></span></a></li>";
