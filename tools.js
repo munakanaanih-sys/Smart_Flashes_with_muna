@@ -445,7 +445,7 @@ window.TOOLS = [
   guide: { ar: "files/analytics-user-guide-ar.pdf", he: "files/analytics-user-guide-he.pdf" },
   guideLabel: { ar: "دليل المستخدم (PDF)", he: "מדריך למשתמש (PDF)", en: "User guide (PDF)" },
   url: "https://munakanaanih-sys.github.io/MappingAnalytics/",
-  video: { ar: { mp4: "files/analytics-video-ar.mp4" } },
+  video: { ar: { mp4: "files/analytics-video-ar.mp4" }, he: { mp4: "files/analytics-video-he.mp4" } },
   name:  { ar: "منصة تحليل المسوحات الصفية", he: "פלטפורמה לניתוח מיפויים כיתתיים", en: "Class Mapping Analytics" },
   short: { ar: "ارفعوا ملف Excel بنتائج أي مسح، واحصلوا على ملف تحليل مفصّل وتقرير Word بالرسوم البيانية.",
            he: "העלו קובץ Excel עם תוצאות מיפוי כלשהו, וקבלו קובץ ניתוח מפורט ודוח Word עם תרשימים.",
