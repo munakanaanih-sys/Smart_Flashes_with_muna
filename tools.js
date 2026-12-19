@@ -313,7 +313,7 @@ window.TOOLS = [
   guide: { ar: "files/worksheets-skill-guide.pdf", he: "files/worksheets-skill-guide-he.pdf" },
   guideLabel: { ar: "دليل التركيب والاستعمال (PDF)", he: "מדריך התקנה ושימוש (PDF)", en: "Install & use guide (PDF, Arabic/Hebrew)" },
   img: "img/worksheets_guide.webp",
-  video: null,
+  video: { ar: { mp4: "files/worksheets-skill-video-ar.mp4" } },
   name:  { ar: "مهارة أوراق العمل والملخصات لـ Claude", he: "מיומנות דפי עבודה וסיכומים ל-Claude", en: "Worksheets & Summaries Skill for Claude" },
   short: { ar: "تُضاف إلى Claude مرة واحدة، وبعدها جملة واحدة تكفي: ورقة عمل، ورقة محلولة، ملخص أو بطاقة خروج لأي موضوع وأي صف.",
            he: "מוסיפים אותה ל-Claude פעם אחת, ואחר כך מספיק משפט אחד: דף עבודה, דף פתור, סיכום או כרטיס יציאה לכל נושא ולכל כיתה.",
