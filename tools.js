@@ -147,7 +147,7 @@ window.TOOLS = [
   guideLabel: { ar: "دليل المستخدم (PDF)", he: "מדריך למשתמש (PDF)", en: "User guide (PDF)" },
   url: "https://munakanaanih-sys.github.io/examw_with_muna/",
   img: { ar: "img/examcheck_ar.webp", he: "img/examcheck_he.webp" },
-  video: null,
+  video: { ar: { mp4: "files/exam-check-video-ar.mp4" } },
   name:  { ar: "فحص مبنى الامتحانات", he: "בדיקת מבנה מבחנים", en: "Exam Structure Check" },
   short: { ar: "رفيق مركّزات التقييم في متابعة امتحانات المعلمين: تنويع الأسئلة، توزيع المهارات والعلامات، والملاءمة لأنواع الصفوف.",
            he: "מלווה רכזות הערכה בבדיקת מבחני המורים: גיוון שאלות, חלוקת מיומנויות וניקוד, והתאמה לסוגי כיתות.",
