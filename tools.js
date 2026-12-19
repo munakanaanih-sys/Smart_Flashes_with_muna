@@ -351,7 +351,7 @@ window.TOOLS = [
     { img: { ar: "img/grading_s3_ar.webp", he: "img/grading_s3_he.webp" }, cap: { ar: "المرحلة 3: قائمة فحص قبل المسح الضوئي، بدون أسماء طلاب", he: "שלב 3: רשימת בדיקה לפני הסריקה, בלי שמות תלמידים", en: "Stage 3: a checklist before scanning, with no student names" } }
   ],
   related: ["grading-prompt"],
-  video: null,
+  video: { ar: { mp4: "files/grading-video-ar.mp4" } },
   name:  { ar: "مرافق تصحيح الامتحانات", he: "מלווה בדיקת מבחנים", en: "Exam Grading Companion" },
   short: { ar: "تصحيح الامتحانات بالذكاء الاصطناعي في كل المواضيع، مع الحفاظ على الخصوصية: أرقام امتحانات بدل أسماء الطلاب.",
            he: "בדיקת מבחנים בעזרת בינה מלאכותית בכל המקצועות, תוך שמירה על פרטיות: מספרי מבחן במקום שמות תלמידים.",
