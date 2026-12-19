@@ -117,7 +117,7 @@ window.TOOLS = [
   url: "https://munakanaanih-sys.github.io/humanities_exams/",
   img: { ar: "img/hu_struct_ar.webp", he: "img/hu_struct_he.webp" },
   img2: { ar: "img/hu_prompt_ar.webp", he: "img/hu_prompt_he.webp" },
-  video: null,
+  video: { ar: { mp4: "files/humanities-video-ar.mp4" } },
   name:  { ar: "بناء امتحانات المواد الإنسانية", he: "בניית מבחנים במקצועות מח״ר", en: "Humanities Exam Builder" },
   short: { ar: "الدين والتاريخ والجغرافيا والمدنيات والتربية المالية: امتحان أو مهمة بروح البجروت للمرحلة الإعدادية.",
            he: "דת, היסטוריה, גאוגרפיה, אזרחות וחינוך פיננסי: מבחן או משימה ברוח הבגרות לחטיבת הביניים.",
