@@ -306,6 +306,8 @@ window.TOOLS = [
 /* ---------------------------- التصحيح ---------------------------- */
 {
   id: "grading", cat: "grade", icon: "🖍️",
+  guide: { ar: "files/grading-user-guide-ar.pdf", he: "files/grading-user-guide-he.pdf" },
+  guideLabel: { ar: "دليل المستخدم (PDF)", he: "מדריך למשתמש (PDF)", en: "User guide (PDF)" },
   url: "https://munakanaanih-sys.github.io/Exam-Grading-Platform/",
   img: "img/grading.webp",
   gallery: [
@@ -329,7 +331,14 @@ window.TOOLS = [
   steps: { ar: ["تأكّدوا من المصادقة على استعمال Claude في المدرسة، وأعطوا كل طالب رقم امتحان.", "ابنوا مفتاح التصحيح مع Claude وراجعوه جيدًا: أي خطأ فيه يتكرر على كل الطلاب.", "امسحوا الامتحانات بدون أسماء، في ملف PDF واحد مرتب.", "صحّحوا ثلاثة امتحانات تجريبيًا وقارنوها بتصحيحكم، ثم صحّحوا على دفعات.", "راجعوا الحالات المعلَّمة «للمراجعة»، ثم ارفعوا وأرسلوا."],
            he: ["ודאו שיש אישור לשימוש ב-Claude בבית הספר, ותנו לכל תלמיד מספר מבחן.", "בנו את המחוון עם Claude ובדקו אותו היטב: כל טעות בו חוזרת אצל כל התלמידים.", "סרקו את המבחנים בלי שמות, בקובץ PDF אחד מסודר.", "בדקו שלושה מבחנים לניסיון והשוו לבדיקה שלכם, ואז בדקו במנות.", "עברו על המקרים שסומנו ״לבדיקה״, ואז העלו ושלחו."],
            en: ["Make sure Claude is approved at your school, and give each student an exam number.", "Build the key with Claude and review it carefully: any mistake repeats for every student.", "Scan the exams without names into one ordered PDF.", "Pilot-grade three exams against your own grading, then grade in batches.", "Resolve the cases flagged for review, then upload and send."] },
-  examples: []
+  examples: [
+    { lang: "ar", kind: "PDF", url: "files/grading-user-guide-ar.pdf",
+      title: { ar: "دليل المستخدم: 11 مرحلة مع صور", he: "מדריך למשתמש בערבית", en: "User guide (Arabic)" },
+      desc:  { ar: "من الامتحان الفارغ حتى الإرسال، بمعطيات وهمية", he: "מהמבחן הריק ועד השליחה, עם נתונים לדוגמה", en: "From the blank exam to sending, with sample data" } },
+    { lang: "he", kind: "PDF", url: "files/grading-user-guide-he.pdf",
+      title: { ar: "دليل المستخدم بالعبرية", he: "מדריך למשתמש: 11 שלבים עם צילומי מסך", en: "User guide (Hebrew)" },
+      desc:  { ar: "المراحل كلها مع صور الشاشة، بالعبرية", he: "מהמבחן הריק ועד השליחה, עם נתונים לדוגמה", en: "All stages with screenshots, in Hebrew" } }
+  ]
 },
 
 {
