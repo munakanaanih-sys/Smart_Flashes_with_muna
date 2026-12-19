@@ -520,6 +520,8 @@ window.TOOLS = [
 /* ---------------------------- أدوات للمركّزات والمرشدات ---------------------------- */
 {
   id: "calendar", cat: "lead", icon: "📅",
+  guide: { ar: "files/calendar-user-guide-ar.pdf", he: "files/calendar-user-guide-he.pdf" },
+  guideLabel: { ar: "دليل المستخدم (PDF)", he: "מדריך למשתמש (PDF)", en: "User guide (PDF)" },
   url: "https://munakanaanih-sys.github.io/Bilding_calendar/",
   img: { ar: "img/calendar_ar.webp", he: "img/calendar_he.webp" },
   video: null,
@@ -537,7 +539,20 @@ window.TOOLS = [
   steps: { ar: ["عبّئوا بيانات المدرسة والعام الدراسي ولغة الرزنامة.", "الصقوا روابط أوراق الجانت من Google Sheets (مشارك للعرض) أو ارفعوا ملف Excel.", "اضغطوا «قراءة الجدول» وتأكّدوا في المعاينة.", "نزّلوا ملف الرزنامة وانشروه، ثم أرسلوا الرابط للطاقم."],
            he: ["מלאו את פרטי בית הספר, שנת הלימודים ושפת הלוח.", "הדביקו את קישורי גיליונות הגאנט מ-Google Sheets (משותפים לצפייה) או העלו קובץ Excel.", "לחצו ״קריאת הטבלה״ ובדקו בתצוגה המקדימה.", "הורידו את קובץ הלוח ופרסמו אותו, ואז שלחו את הקישור לצוות."],
            en: ["Fill in the school details, school year and calendar language.", "Paste the Gantt sheet links from Google Sheets (shared for viewing) or upload an Excel file.", "Click \"read the table\" and check the preview.", "Download and publish the calendar file, then send the link to staff."] },
-  examples: []
+  examples: [
+    { lang: "ar", kind: "PDF", url: "files/calendar-user-guide-ar.pdf",
+      title: { ar: "دليل المستخدم مع مثال", he: "מדריך למשתמש בערבית", en: "User guide (Arabic)" },
+      desc:  { ar: "6 خطوات مع صور، حتى الرزنامة على الهاتف", he: "6 צעדים עם צילומי מסך", en: "6 steps with screenshots" } },
+    { lang: "he", kind: "PDF", url: "files/calendar-user-guide-he.pdf",
+      title: { ar: "دليل المستخدم بالعبرية", he: "מדריך למשתמש עם דוגמה", en: "User guide (Hebrew)" },
+      desc:  { ar: "الخطوات كلها مع صور الشاشة، بالعبرية", he: "6 צעדים עם צילומי מסך, עד הלוח בטלפון", en: "All steps with screenshots, in Hebrew" } },
+    { lang: "ar", kind: "X", url: "files/calendar-demo-gantt-ar.xlsx",
+      title: { ar: "لوح جانت نموذجي للتجربة", he: "לוח גאנט לדוגמה בערבית", en: "Sample Gantt (Arabic)" },
+      desc:  { ar: "4 أشهر وأسابيعها، ارفعوه في المنصة لتجربة الرزنامة", he: "4 חודשים לפי שבועות, להתנסות בפלטפורמה", en: "4 months by week, to try the platform" } },
+    { lang: "he", kind: "X", url: "files/calendar-demo-gantt-he.xlsx",
+      title: { ar: "لوح جانت نموذجي بالعبرية", he: "לוח גאנט לדוגמה להתנסות", en: "Sample Gantt (Hebrew)" },
+      desc:  { ar: "نفس المثال بالعبرية", he: "4 חודשים לפי שבועות, העלו אותו לפלטפורמה כדי לנסות", en: "Same sample in Hebrew" } }
+  ]
 },
 {
   id: "role-form", cat: "lead", icon: "📋",
