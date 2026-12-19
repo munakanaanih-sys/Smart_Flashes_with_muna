@@ -224,7 +224,7 @@ window.TOOLS = [
   url: "https://munakanaanih-sys.github.io/reative-alternative-assessment/",
   img: { ar: "img/creative_ar.webp", he: "img/creative_he.webp" },
   img2: { ar: "img/rubric_ar.webp", he: "img/rubric_he.webp" },
-  video: { ar: { mp4: "files/creative-video-ar.mp4" } },
+  video: { ar: { mp4: "files/creative-video-ar.mp4" }, he: { mp4: "files/creative-video-he.mp4" } },
   name:  { ar: "مخطِّط التقييم البديل الإبداعي", he: "תכנון הערכה חלופית יצירתית", en: "Creative Assessment Planner" },
   short: { ar: "يرافق طاقم الموضوع خطوة بخطوة: من المهارة إلى مهمتين إبداعيتين يختار الطالب إحداهما، ثم مرشد تصحيح موحّد.",
            he: "מלווה את צוות המקצוע צעד אחר צעד: מהמיומנות, לשתי משימות יצירתיות שהתלמיד בוחר ביניהן, ועד מחוון אחיד.",
