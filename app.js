@@ -322,6 +322,7 @@
       '<div class="box"><h2>🪜 ' + t("howTo") + ' <span class="n">' + steps.length + "</span></h2><ol class=\"steps\">" + steps.map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("") + "</ol></div>" +
       (tips.length ? '<div class="box"><h2>💡 ' + t("tips") + '</h2><ul class="gets">' + tips.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></div>" : "") +
       (tl.prompt ? '<div class="box prompt"><h2>✍️ ' + t("prompt") + '</h2><pre id="ptext"' + (tl.promptDir === "rtl" ? ' class="rtl"' : "") + ">" + esc(L(tl.prompt)) + '</pre><button class="btn dark" id="copyBtn" type="button">' + t("copy") + "</button></div>" : "") +
+      (tl.prompt2 ? '<div class="box prompt"><h2>✍️ ' + esc(L(tl.prompt2.title)) + '</h2>' + (tl.prompt2.intro ? '<p>' + esc(L(tl.prompt2.intro)) + '</p>' : '') + '<pre id="ptext2" class="rtl">' + esc(L(tl.prompt2.text)) + '</pre><button class="btn dark" id="copyBtn2" type="button">' + t("copy") + "</button></div>" : "") +
       '<div class="box"><h2>🗂️ ' + t("examples") + (ex.length ? ' <span class="n">' + ex.length + "</span>" : "") + "</h2>" +
         (ex.length ? '<ul class="ex">' + ex.map(function (e) {
           return "<li><a" + ext(e.url) + '><span class="k">' + esc(e.kind) + '</span><span><span class="t">' + esc(L(e.title)) + (e.lang ? ' <i class="lg lg-' + e.lang + '">' + LN[e.lang] + "</i>" : "") + '</span><span class="d">' + esc(L(e.desc)) + "</span></span></a></li>";
@@ -350,12 +351,14 @@
       '<div class="wrap"><div class="tp-body"><div>' + main + "</div><aside>" + side + "</aside></div>" +
       '<nav class="pn"><a href="#/tool/' + prev.id + '"><small>' + t("prev") + "</small><b>" + esc(L(prev.name)) + '</b></a><a class="nx" href="#/tool/' + next.id + '"><small>' + t("next") + "</small><b>" + esc(L(next.name)) + "</b></a></nav></div></div>";
 
-    var cb = document.getElementById("copyBtn");
+    [["copyBtn", "ptext"], ["copyBtn2", "ptext2"]].forEach(function (pr) {
+    var cb = document.getElementById(pr[0]);
     if (cb) cb.addEventListener("click", function () {
-      var txt = document.getElementById("ptext").textContent;
+      var txt = document.getElementById(pr[1]).textContent;
       var ok = function () { cb.textContent = t("copied"); setTimeout(function () { cb.textContent = t("copy"); }, 1800); };
       var fail = function () { cb.textContent = t("copyFail"); };
       try { navigator.clipboard.writeText(txt).then(ok, fail); } catch (e) { fail(); }
+    });
     });
     app.querySelectorAll(".shots img, .gallery img").forEach(function (im) {
       im.addEventListener("click", function () {
