@@ -441,6 +441,8 @@ window.TOOLS = [
 {
   id: "analytics", cat: "map", icon: "📈",
   img: { ar: "img/analytics_ar.webp", he: "img/analytics_he.webp" },
+  guide: { ar: "files/analytics-user-guide-ar.pdf", he: "files/analytics-user-guide-he.pdf" },
+  guideLabel: { ar: "دليل المستخدم (PDF)", he: "מדריך למשתמש (PDF)", en: "User guide (PDF)" },
   url: "https://munakanaanih-sys.github.io/MappingAnalytics/",
   video: null,
   name:  { ar: "منصة تحليل المسوحات الصفية", he: "פלטפורמה לניתוח מיפויים כיתתיים", en: "Class Mapping Analytics" },
@@ -457,7 +459,14 @@ window.TOOLS = [
   steps: { ar: ["جهّزوا الملف: رمز لكل طالب (مثل A1)، ورقة لكل صف، وصفّا المهارة والعلامة القصوى.", "اختاروا الطبقة ومجالات العلامات وحدود المهارات الضعيفة والقوية.", "ارفعوا الملف واضغطوا «تحليل وإنشاء الملفات».", "نزّلوا ملف Excel وتقرير Word وراجعوهما."],
            he: ["הכינו את הקובץ: קוד לכל תלמיד (למשל A1), גיליון לכל כיתה, ושורות המיומנות והניקוד המרבי.", "בחרו שכבה, טווחי ציונים וגבולות למיומנות חלשה וחזקה.", "העלו את הקובץ ולחצו ״ניתוח ויצירת הקבצים״.", "הורידו את קובץ ה-Excel ואת דוח ה-Word ועברו עליהם."],
            en: ["Prepare the file: a code per student (e.g. A1), one sheet per class, and the skill and max-score rows.", "Choose the grade, grade bands and thresholds for weak and strong skills.", "Upload the file and click \"analyze and create files\".", "Download the Excel file and Word report and review them."] },
-  examples: []
+  examples: [
+    { lang: "ar", kind: "PDF", url: "files/analytics-user-guide-ar.pdf",
+      title: { ar: "دليل المستخدم مع ملف نموذجي", he: "מדריך למשתמש בערבית", en: "User guide (Arabic)" },
+      desc:  { ar: "8 خطوات مع صور، حتى صفحات تقرير Word", he: "8 צעדים עם צילומי מסך", en: "8 steps with screenshots" } },
+    { lang: "he", kind: "PDF", url: "files/analytics-user-guide-he.pdf",
+      title: { ar: "دليل المستخدم بالعبرية", he: "מדריך למשתמש עם קובץ לדוגמה", en: "User guide (Hebrew)" },
+      desc:  { ar: "الخطوات كلها مع صور الشاشة، بالعبرية", he: "8 צעדים עם צילומי מסך, עד עמודי דוח ה־Word", en: "All steps with screenshots, in Hebrew" } }
+  ]
 },
 {
   id: "planning", cat: "map", icon: "🧭",
