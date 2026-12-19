@@ -12,6 +12,7 @@
 
 /* أدوات موجودة في جدول Google Sheets ولا تريدين إظهارها في الموقع */
 window.HIDDEN_URLS = [
+  "https://claude.ai/artifact/Nj9Vrx3MNjqaSusaVvtc1g",
   "https://munakanaanih-sys.github.io/DataGuide/"
 ];
 
@@ -553,26 +554,6 @@ window.TOOLS = [
       title: { ar: "لوح جانت نموذجي بالعبرية", he: "לוח גאנט לדוגמה להתנסות", en: "Sample Gantt (Hebrew)" },
       desc:  { ar: "نفس المثال بالعبرية", he: "4 חודשים לפי שבועות, העלו אותו לפלטפורמה כדי לנסות", en: "Same sample in Hebrew" } }
   ]
-},
-{
-  id: "role-form", cat: "lead", icon: "📋",
-  url: "https://claude.ai/artifact/Nj9Vrx3MNjqaSusaVvtc1g",
-  video: null,
-  name:  { ar: "نموذج تقييم أصحاب الوظائف", he: "טופס הערכה לבעלי תפקידים", en: "Role Holder Evaluation Form" },
-  short: { ar: "استمارة تقييم أداء لصاحب وظيفة، مبنية مباشرة على تعريف الدور في تعميم المدير العام.",
-           he: "טופס הערכת ביצוע לבעל תפקיד, שנבנה ישירות מהגדרת התפקיד בחוזר מנכ״ל.",
-           en: "A performance evaluation form for a role holder, built directly from the role definition in the DG circular." },
-  about: { ar: "للمدير ونائبه ولكل صاحب دور إداري: تكتبون المسمّى الوظيفي وتلصقون نص تعريف الدور كما في التعميم، فتُبنى استمارة كاملة من هذا النص فقط: مؤشرات أداء كمية (40%)، سلّم تقييم مرتكز على السلوك (40%)، جدارات عامة وشراكات (20%)، قسم نوعي لنقاط القوة ومجالات النمو، وخطة عمل للفترة القادمة. الاستمارة تحسب النتيجة الكلية وتنزَّل كملف للطباعة.",
-           he: "למנהל, לסגן ולכל בעל תפקיד ניהולי: כותבים את שם התפקיד ומדביקים את טקסט הגדרת התפקיד כפי שהוא בחוזר, ונבנה טופס שלם מהטקסט הזה בלבד: מדדי ביצוע כמותיים (40%), סולם הערכה מבוסס התנהגות (40%), מיומנויות כלליות ושותפויות (20%), חלק איכותני לחוזקות ולתחומי צמיחה, ותוכנית עבודה לתקופה הבאה. הטופס מחשב ציון כולל ויורד כקובץ להדפסה.",
-           en: "For principals, deputies and any administrative role: enter the job title and paste the role definition from the circular, and a full form is built from that text only: quantitative KPIs (40%), a behaviour-anchored rating scale (40%), general competencies and partnerships (20%), a qualitative section on strengths and growth, and an action plan. The form calculates the total score and downloads for printing." },
-  who:   { ar: "الإدارات وأصحاب الأدوار الإدارية", he: "הנהלות ובעלי תפקידים ניהוליים", en: "School leaders and administrative role holders" },
-  get:   { ar: ["استمارة تقييم مبنية على تعريف الدور", "حساب تلقائي للنتيجة والتصنيف", "خطة عمل للفترة القادمة", "ملف للتنزيل والطباعة"],
-           he: ["טופס הערכה שמבוסס על הגדרת התפקיד", "חישוב אוטומטי של ציון וסיווג", "תוכנית עבודה לתקופה הבאה", "קובץ להורדה ולהדפסה"],
-           en: ["An evaluation form based on the role definition", "Automatic total score and rating", "An action plan for the next period", "A downloadable, printable file"] },
-  steps: { ar: ["اختاروا لغة الواجهة ولغة الاستمارة.", "اكتبوا المسمّى الوظيفي والصقوا نص تعريف الدور من التعميم.", "اضغطوا «إنشاء استمارة التقييم».", "راجعوا البنود، ثم نزّلوا الاستمارة واطبعوها أو احفظوها PDF."],
-           he: ["בחרו את שפת הממשק ואת שפת הטופס.", "כתבו את שם התפקיד והדביקו את טקסט הגדרת התפקיד מהחוזר.", "לחצו ״יצירת טופס הערכה״.", "עברו על הסעיפים, ואז הורידו את הטופס והדפיסו או שמרו כ-PDF."],
-           en: ["Choose the interface and form languages.", "Enter the job title and paste the role definition text from the circular.", "Click \"Generate evaluation form\".", "Review the items, then download the form and print it or save it as PDF."] },
-  examples: []
 },
 {
   id: "seven-arenas", cat: "lead", icon: "🧮",

@@ -162,7 +162,7 @@
     teacher: ["worksheets-skill", "board", "alt-assess", "grading-prompt", "mapping"],
     subject: ["languages", "science-math", "humanities", "creative", "mapping", "planning"],
     assess:  ["exam-check", "mapping", "analytics", "planning", "creative"],
-    lead:    ["planning", "seven-arenas", "calendar", "role-form", "class-tracking"]
+    lead:    ["planning", "seven-arenas", "calendar", "class-tracking"]
   };
 
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
