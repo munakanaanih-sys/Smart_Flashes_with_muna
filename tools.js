@@ -525,7 +525,7 @@ window.TOOLS = [
   guideLabel: { ar: "دليل المستخدم (PDF)", he: "מדריך למשתמש (PDF)", en: "User guide (PDF)" },
   url: "https://munakanaanih-sys.github.io/Bilding_calendar/",
   img: { ar: "img/calendar_ar.webp", he: "img/calendar_he.webp" },
-  video: { ar: { mp4: "files/calendar-video-ar.mp4" } },
+  video: { ar: { mp4: "files/calendar-video-ar.mp4" }, he: { mp4: "files/calendar-video-he.mp4" } },
   name:  { ar: "منشئ رزنامة الطاقم", he: "מחולל לוח עבודה לצוות", en: "Staff Calendar Builder" },
   short: { ar: "حوّلوا لوح الجانت المدرسي إلى رزنامة رقمية تفاعلية للطاقم، برابط واحد يُفتح من أي هاتف أو حاسوب.",
            he: "הפכו את לוח הגאנט של בית הספר ללוח עבודה דיגיטלי לצוות, עם קישור אחד שנפתח מכל טלפון או מחשב.",
