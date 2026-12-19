@@ -85,7 +85,7 @@ window.TOOLS = [
   url: "https://munakanaanih-sys.github.io/sience_math_exams/",
   img: { ar: "img/sm_struct_ar.webp", he: "img/sm_struct_he.webp" },
   img2: { ar: "img/sm_prompt_ar.webp", he: "img/sm_prompt_he.webp" },
-  video: { ar: { drive: "15HHlZlPh6LqEmVhiWRFESjgCUkX5__8A" }, he: { mp4: "files/science-math-video-he.mp4" } },
+  video: { ar: { mp4: "files/science-math-quick-video-he.mp4" }, he: { mp4: "files/science-math-video-he.mp4" } },
   name:  { ar: "بناء امتحانات العلوم والرياضيات", he: "בניית מבחנים במדעים ובמתמטיקה", en: "Science & Math Exam Builder" },
   short: { ar: "امتحانات وأدوات تقييم في الفيزياء والكيمياء والأحياء والرياضيات، مع مفتاح إجابات وعلامات جزئية.",
            he: "מבחנים וכלי הערכה בפיזיקה, כימיה, ביולוגיה ומתמטיקה, עם מחוון וניקוד חלקי.",
