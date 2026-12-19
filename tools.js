@@ -200,6 +200,8 @@ window.TOOLS = [
 },
 {
   id: "creative", cat: "alt", icon: "💡",
+  guide: { ar: "files/creative-user-guide-ar.pdf", he: "files/creative-user-guide-he.pdf" },
+  guideLabel: { ar: "دليل المستخدم (PDF)", he: "מדריך למשתמש (PDF)", en: "User guide (PDF)" },
   url: "https://munakanaanih-sys.github.io/reative-alternative-assessment/",
   img: { ar: "img/creative_ar.webp", he: "img/creative_he.webp" },
   img2: { ar: "img/rubric_ar.webp", he: "img/rubric_he.webp" },
@@ -227,7 +229,13 @@ window.TOOLS = [
       desc:  { ar: "المهارة، سبب اختيارها، مرشد التصحيح وورقة رصد الدرجات", he: "המיומנות, למה נבחרה, המחוון ודף ריכוז הציונים", en: "The skill, why it was chosen, the rubric and grade sheet" } },
     { lang: "ar", kind: "PDF", url: "files/alt-assessment-booklet.pdf",
       title: { ar: "كرّاسة التقييم البديل: دليل المعلم", he: "חוברת הערכה חלופית: מדריך למורה", en: "Alternative assessment booklet: teacher's guide" },
-      desc:  { ar: "15 أداة تقييم، مفاتيح تقييم جاهزة لكل أداة، وربط بالفضاءات التعليمية، مع نماذج للطباعة (44 صفحة)", he: "15 כלי הערכה, מחוונים מוכנים לכל כלי, קישור למרחבי הלמידה וטפסים להדפסה (44 עמודים)", en: "15 assessment tools, ready rubrics for each, links to learning spaces, printable forms (44 pages)" } },
+      desc:  { ar: "15 أداة تقييم، مفاتيح تقييم جاهزة لكل أداة، وربط بالفضاءات التعليمية، مع نماذج للطباعة (44 صفحة)", he: "15 כלי הערכה, מחוונים מוכנים לכל כלי, קישור למרחבי הלמידה וטפסים להדפסה (44 עמודים)", en: "15 assessment tools, ready rubrics for each, links to learning spaces, printable forms (44 pages)" } },,
+    { lang: "ar", kind: "PDF", url: "files/creative-user-guide-ar.pdf",
+      title: { ar: "دليل المستخدم: 5 مراحل مع صور", he: "מדריך למשתמש בערבית", en: "User guide (Arabic)" },
+      desc:  { ar: "من اختيار الوحدة حتى تنزيل ملفي Word", he: "מבחירת היחידה ועד הורדת קובצי Word", en: "From choosing the unit to downloading the Word files" } },
+    { lang: "he", kind: "PDF", url: "files/creative-user-guide-he.pdf",
+      title: { ar: "دليل المستخدم بالعبرية", he: "מדריך למשתמש: 5 שלבים עם צילומי מסך", en: "User guide (Hebrew)" },
+      desc:  { ar: "المراحل كلها مع صور الشاشة، بالعبرية", he: "מבחירת היחידה ועד הורדת קובצי Word", en: "All stages with screenshots, in Hebrew" } }
   ]
 },
 
