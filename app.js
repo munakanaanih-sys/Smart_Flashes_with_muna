@@ -303,10 +303,10 @@
     var gal = tl.gallery ? tl.gallery.map(function (g) { return { src: img(g.img), cap: L(g.cap) }; }) : shots.map(function (x) { return { src: x, cap: "" }; });
     var tips = (tl.tips && (tl.tips[lang] || tl.tips.ar)) || [];
     var top;
-    if (tl.video) top = '<div class="box"><h2>🎬 ' + t("video") + "</h2>" + videoHTML(tl.video) + "</div>";
-    else if (gal.length) top = '<div class="box"><h2>👀 ' + t("see") + ' <span class="soonpill">' + t("vidSoonPill") + '</span></h2><div class="gallery' + (gal.length === 1 ? " one" : "") + '">' +
-      gal.map(function (g) { return '<figure><img src="' + esc(g.src) + '" alt="" loading="lazy">' + (g.cap ? "<figcaption>" + esc(g.cap) + "</figcaption>" : "") + "</figure>"; }).join("") + "</div></div>";
-    else top = "";
+    var galBox = gal.length ? '<div class="box"><h2>👀 ' + t("see") + (tl.video ? "" : ' <span class="soonpill">' + t("vidSoonPill") + '</span>') + '</h2><div class="gallery' + (gal.length === 1 ? " one" : "") + '">' +
+      gal.map(function (g) { return '<figure><img src="' + esc(g.src) + '" alt="" loading="lazy">' + (g.cap ? "<figcaption>" + esc(g.cap) + "</figcaption>" : "") + "</figure>"; }).join("") + "</div></div>" : "";
+    if (tl.video) top = '<div class="box"><h2>🎬 ' + t("video") + "</h2>" + videoHTML(tl.video) + "</div>" + (tl.gallery ? galBox : "");
+    else top = galBox;
     if (!tl.video) shots = [];
     var ex = (tl.examples || []).map(function (e, i) { return { e: e, i: i }; }).sort(function (x, y) {
       function rank(e) { return e.lang === lang ? 0 : !e.lang ? 1 : 2; }

@@ -274,7 +274,7 @@ window.TOOLS = [
           he: ["צלמו את כל הלוח מלפנים, בלי השתקפות אור. אם הלוח רחב, צלמו שתי תמונות וצרפו את שתיהן.", "כתבו את הכיתה בהודעה אם היא לא ברורה מהלוח.", "אם Claude לא הצליח לקרוא חלק מהלוח הוא יגיד זאת: תקנו אותו באותה שיחה.", "לבקשת שינוי: ״תעשה קל יותר״, ״תוסיף שתי שאלות אתגר״, ״תקצר לשני עמודים״."],
           en: ["Photograph the whole board straight on, without glare. For a wide board, take two photos and attach both.", "Mention the grade in your message if it isn't clear from the board.", "If Claude can't read part of the board it will say so: correct it in the same chat.", "To change something: \"make it easier\", \"add two challenge questions\", \"shorten to two pages\"."] },
   related: ["worksheets-skill"],
-  video: null,
+  video: { ar: { mp4: "files/board-video-ar.mp4" } },
   name:  { ar: "من اللوح إلى ورقة عمل", he: "מהלוח לדף עבודה", en: "From Board to Worksheet" },
   short: { ar: "صوّروا اللوح في نهاية الحصة واحصلوا على عارضة شرح، ورقة عمل للطلاب، ونسخة محلولة للمعلم.",
            he: "צלמו את הלוח בסוף השיעור וקבלו מצגת הסבר, דף עבודה לתלמידים ודף פתרונות למורה.",
