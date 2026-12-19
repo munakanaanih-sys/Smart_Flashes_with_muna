@@ -133,6 +133,8 @@ window.TOOLS = [
 },
 {
   id: "exam-check", cat: "build", icon: "🔍",
+  guide: { ar: "files/exam-check-user-guide-ar.pdf", he: "files/exam-check-user-guide-he.pdf" },
+  guideLabel: { ar: "دليل المستخدم (PDF)", he: "מדריך למשתמש (PDF)", en: "User guide (PDF)" },
   url: "https://munakanaanih-sys.github.io/examw_with_muna/",
   img: { ar: "img/examcheck_ar.webp", he: "img/examcheck_he.webp" },
   video: null,
@@ -150,7 +152,14 @@ window.TOOLS = [
   steps: { ar: ["ارفعوا ملف الامتحان أو الصقوا نصه.", "حدّدوا الصف والمسار والمواضيع، والتوزيع المقصود بين المهارات.", "الصقوا جدول المواصفات من منصة البناء إن وُجد.", "انسخوا البرومبت والصقوه في Claude، وأرفقوا الامتحان إن كان فيه رسوم.", "للنسخة المعدّلة: الصقوا برومبت المرحلة الأخيرة في نفس المحادثة مع ملف Word."],
            he: ["העלו את קובץ המבחן או הדביקו את הטקסט שלו.", "בחרו כיתה, מסלול ונושאים, ואת החלוקה הרצויה בין המיומנויות.", "הדביקו את טבלת המפרט מפלטפורמת הבנייה אם יש.", "העתיקו את הפרומפט והדביקו ב-Claude, וצרפו את המבחן אם יש בו איורים.", "לגרסה מתוקנת: הדביקו את פרומפט השלב האחרון באותה שיחה עם קובץ ה-Word."],
            en: ["Upload the exam file or paste its text.", "Set the class, track and topics, and the intended skill split.", "Paste the specification table from the builder platform if you have one.", "Copy the prompt into Claude, attaching the exam if it has diagrams.", "For a revised version: paste the last-stage prompt in the same chat with the Word file."] },
-  examples: []
+  examples: [
+    { lang: "ar", kind: "PDF", url: "files/exam-check-user-guide-ar.pdf",
+      title: { ar: "دليل المستخدم مع امتحان علوم للتجربة", he: "מדריך למשתמש בערבית", en: "User guide (Arabic)" },
+      desc:  { ar: "6 خطوات مع صور، من المعطيات حتى الامتحان المعدّل", he: "6 צעדים עם צילומי מסך", en: "6 steps with screenshots" } },
+    { lang: "he", kind: "PDF", url: "files/exam-check-user-guide-he.pdf",
+      title: { ar: "دليل المستخدم بالعبرية", he: "מדריך למשתמש עם מבחן מדעים לדוגמה", en: "User guide (Hebrew)" },
+      desc:  { ar: "الخطوات كلها مع صور الشاشة، بالعبرية", he: "6 צעדים עם צילומי מסך, מהנתונים ועד המבחן המתוקן", en: "All steps with screenshots, in Hebrew" } }
+  ]
 },
 
 /* ---------------------------- التقييم البديل ---------------------------- */
