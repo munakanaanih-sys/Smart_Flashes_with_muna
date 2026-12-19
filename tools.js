@@ -561,7 +561,7 @@ window.TOOLS = [
   img2: "img/sevenarenas_chart.webp",
   url: "https://claude.ai/new",
   urlLabel: { ar: "افتحوا Claude", he: "פתחו את Claude", en: "Open Claude" },
-  video: { ar: { mp4: "files/seven-arenas-video-ar.mp4" } },
+  video: { ar: { mp4: "files/seven-arenas-video-ar.mp4" }, he: { mp4: "files/seven-arenas-video-he.mp4" } },
   guide: { ar: "files/seven-arenas-user-guide-ar.pdf", he: "files/seven-arenas-user-guide-he.pdf" },
   name:  { ar: "تحليل مسح «السبع ساحات» (שבע הזירות)", he: "ניתוח מיפוי שבע הזירות", en: "Seven Arenas Survey Analysis" },
   short: { ar: "من ملف إجابات المعلمين على استبيان السبع ساحات إلى ملف Excel وتقرير Word وعرض PowerPoint، بنفس الأرقام في الثلاثة.",
