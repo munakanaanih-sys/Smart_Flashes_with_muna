@@ -134,7 +134,7 @@ window.TOOLS = [
 {
   id: "exam-check", cat: "build", icon: "🔍",
   url: "https://munakanaanih-sys.github.io/examw_with_muna/",
-  img: "img/examcheck.webp",
+  img: { ar: "img/examcheck_ar.webp", he: "img/examcheck_he.webp" },
   video: null,
   name:  { ar: "فحص مبنى الامتحانات", he: "בדיקת מבנה מבחנים", en: "Exam Structure Check" },
   short: { ar: "رفيق مركّزات التقييم في متابعة امتحانات المعلمين: تنويع الأسئلة، توزيع المهارات والعلامات، والملاءمة لأنواع الصفوف.",
@@ -201,7 +201,7 @@ window.TOOLS = [
 {
   id: "creative", cat: "alt", icon: "💡",
   url: "https://munakanaanih-sys.github.io/reative-alternative-assessment/",
-  img: "img/creative.webp",
+  img: { ar: "img/creative_ar.webp", he: "img/creative_he.webp" },
   img2: { ar: "img/rubric_ar.webp", he: "img/rubric_he.webp" },
   video: null,
   name:  { ar: "مخطِّط التقييم البديل الإبداعي", he: "תכנון הערכה חלופית יצירתית", en: "Creative Assessment Planner" },
@@ -391,6 +391,7 @@ window.TOOLS = [
 },
 {
   id: "analytics", cat: "map", icon: "📈",
+  img: { ar: "img/analytics_ar.webp", he: "img/analytics_he.webp" },
   url: "https://munakanaanih-sys.github.io/MappingAnalytics/",
   video: null,
   name:  { ar: "منصة تحليل المسوحات الصفية", he: "פלטפורמה לניתוח מיפויים כיתתיים", en: "Class Mapping Analytics" },
@@ -462,7 +463,7 @@ window.TOOLS = [
 {
   id: "calendar", cat: "lead", icon: "📅",
   url: "https://munakanaanih-sys.github.io/Bilding_calendar/",
-  img: "img/calendar.webp",
+  img: { ar: "img/calendar_ar.webp", he: "img/calendar_he.webp" },
   video: null,
   name:  { ar: "منشئ رزنامة الطاقم", he: "מחולל לוח עבודה לצוות", en: "Staff Calendar Builder" },
   short: { ar: "حوّلوا لوح الجانت المدرسي إلى رزنامة رقمية تفاعلية للطاقم، برابط واحد يُفتح من أي هاتف أو حاسوب.",
