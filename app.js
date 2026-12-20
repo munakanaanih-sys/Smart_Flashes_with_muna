@@ -88,7 +88,7 @@
   };
 
   // ---------- محتوى «لمحة عني» ----------
-  var PHOTO = "https://i.postimg.cc/QdsFnGkv/Whats-App-Image-2026-06-18-at-17-39-40.jpg";
+  var PHOTO = "img/muna.webp";
   var CONTACT = {
     wa: "https://wa.me/972547955755",
     mail: "mailto:Munakanaanih@gmail.com",
