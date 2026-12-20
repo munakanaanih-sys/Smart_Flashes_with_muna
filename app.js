@@ -92,7 +92,7 @@
   var CONTACT = {
     wa: "https://wa.me/972547955755",
     mail: "mailto:Munakanaanih@gmail.com",
-    ig: "https://www.instagram.com/invites/contact/?igsh=1f1kn2se14d4g&utm_content=3d8dgkv",
+    ig: "https://www.instagram.com/muna_kanaanih_mustafa/",
     fb: "https://www.facebook.com/share/1XHc7SCeq1/"
   };
   var ABOUT = {
