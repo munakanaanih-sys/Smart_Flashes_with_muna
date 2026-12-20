@@ -381,7 +381,7 @@ window.TOOLS = [
   url: "https://claude.ai/new",
   urlLabel: { ar: "افتحوا Claude", he: "פתחו את Claude", en: "Open Claude" },
   guide: { ar: "files/grading-prompt-user-guide-ar.pdf", he: "files/grading-prompt-user-guide-he.pdf" },
-  video: null,
+  video: { ar: { mp4: "files/grading-prompt-video-ar.mp4" } },
   name:  { ar: "برومبت التصحيح السريع بالقلم الأخضر", he: "פרומפט בדיקה מהירה בעט ירוק", en: "Quick Green-Pen Grading Prompt" },
   short: { ar: "برومبت واحد: ترفقون أوراق الطلاب، فيعيد Claude ملف PDF مصحّحًا بالأخضر فيه علامة كل سؤال وملاحظات وعلامة نهائية.",
            he: "פרומפט אחד: מצרפים את דפי התלמידים, ו-Claude מחזיר PDF בדוק בירוק עם ציון לכל שאלה, הערות וציון סופי.",
