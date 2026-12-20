@@ -597,7 +597,7 @@ window.TOOLS = [
   id: "class-tracking", cat: "lead", icon: "🗒️",
   url: "files/class-tracking-file-he.xlsx",
   urlLabel: { ar: "نزّلوا الملف", he: "הורדת הקובץ", en: "Download the file" },
-  video: { ar: { mp4: "files/class-tracking-video-ar.mp4" } },
+  video: { ar: { mp4: "files/class-tracking-video-ar.mp4" }, he: { mp4: "files/class-tracking-video-he.mp4" } },
   guide: { ar: "files/class-tracking-user-guide-ar.pdf", he: "files/class-tracking-user-guide-he.pdf" },
   name:  { ar: "ملف متابعة تربوية وسلوكية واجتماعية للصف", he: "קובץ מעקב פדגוגי, התנהגותי וחברתי לכיתה", en: "Class Pedagogical & Behavioral Tracking File" },
   short: { ar: "ملف واحد في Drive يشاركه المربي مع معلمي الصف: كل معلم يعبّئ ورقته، والملف يجمع بطاقة لكل طالب وتوزيع العلامات تلقائيًا.",
