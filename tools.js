@@ -184,7 +184,7 @@ window.TOOLS = [
   url: "https://munakanaanih-sys.github.io/Muna-assess-mate/",
   img: { ar: "img/general_ar.webp", he: "img/general_he.webp" },
   img2: { ar: "img/tasks_ar.webp", he: "img/tasks_he.webp" },
-  video: { ar: { drive: "1RwRdoNRZ228Sb9JTA9wTBbXYqVrgG_ze" }, he: { mp4: "files/alt-assess-video-he.mp4" } },
+  video: { ar: { mp4: "files/alt-assess-video-ar.mp4" }, he: { mp4: "files/alt-assess-video-he.mp4" } },
   name:  { ar: "المنصة الذكية للتقييم البديل", he: "פלטפורמה ליצירת כלי הערכה חלופיים", en: "Alternative Assessment Platform" },
   short: { ar: "مساران: مهمة محوسبة بعلامة (ورقة عمل، تجربة، بحث)، أو مهمة إبداعية يختار الطالب بينها.",
            he: "שני מסלולים: משימה ממוחשבת עם ציון (דף עבודה, ניסוי, מחקר), או משימה יצירתית שהתלמיד בוחר בה.",
