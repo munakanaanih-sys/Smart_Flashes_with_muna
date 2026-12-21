@@ -57,7 +57,7 @@ window.TOOLS = [
   url: "https://munakanaanih-sys.github.io/Assessment_Tools/",
   img: { ar: "img/la_form_ar.webp", he: "img/la_form_he.webp" },
   img2: { ar: "img/la_prompt_ar.webp", he: "img/la_prompt_he.webp" },
-  video: { ar: { drive: "1uLH0bs_YUbLfuxDCT1lXenytZ2W5OIuM" }, he: { mp4: "files/languages-video-he.mp4" } },
+  video: { ar: { mp4: "files/languages-video-ar.mp4" }, he: { mp4: "files/languages-video-he.mp4" } },
   name:  { ar: "بناء امتحانات اللغات", he: "בניית מבחנים בשפות", en: "Language Exam Builder" },
   short: { ar: "امتحان أو اختبار قصير أو مهمة أو ورقة عمل في العربية والعبرية والإنجليزية، مع مفتاح تصحيح.",
            he: "מבחן, בוחן, משימה או דף עבודה בערבית, בעברית ובאנגלית, עם מחוון.",
