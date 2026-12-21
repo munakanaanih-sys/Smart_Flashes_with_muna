@@ -52,5 +52,22 @@
 
 <script src="tools.js"></script>
 <script src="app.js"></script>
+<script>/* ومضات ذكية: عدّ كل صفحة في الموقع (الصفحات تعمل بالـ #) */
+(function(){function p(){var h=location.hash.replace(/^#\/?/,"");return location.pathname.replace(/\/(index\.html)?$/,"")+"/"+(h&&h!="count"?h:"");}
+var last="";function c(){var x=p();if(x==last||!window.goatcounter||!window.goatcounter.count)return;last=x;window.goatcounter.count({path:x});}
+window.addEventListener("hashchange",c);window.addEventListener("load",function(){var i=0,t=setInterval(function(){c();if(last||++i>20)clearInterval(t);},250);});})();</script>
+<script data-goatcounter="https://wamadat.goatcounter.com/count" data-goatcounter-settings='{"no_onload":true}' async src="//gc.zgo.at/count.js"></script>
+<script>/* ومضات ذكية: عداد زيارات عام */
+(function(){var MIN=100,show=location.hash=="#count"||/[?&]count\b/.test(location.search);
+fetch("https://wamadat.goatcounter.com/counter/TOTAL.json").then(function(r){return r.ok?r.json():null}).then(function(d){
+if(!d)return;var n=parseInt(String(d.count).replace(/[^0-9]/g,""),10)||0;if(n<MIN&&!show)return;
+var r=n>=MIN?Math.floor(n/10)*10:n,el=document.createElement("div");el.id="wm-visits";
+el.style.cssText="background:#12324a;color:#fff;text-align:center;padding:7px 12px;font-weight:600;font-size:15px;line-height:1.4;font-family:inherit;position:relative;z-index:50";
+function t(){var l=(document.documentElement.lang||"ar").slice(0,2),f=r.toLocaleString("en-US"),m=n>=MIN,b="<b style='color:#f2a541'>"+f+"</b>";
+el.dir=l=="en"?"ltr":"rtl";
+el.innerHTML="✨ "+(l=="he"?(m?"יותר מ־":"")+b+" כניסות לפלטפורמות הבזקים חכמים":l=="en"?(m?"Over ":"")+b+" visits to Smart Flashes platforms":(m?"أكثر من ":"")+b+" زيارة لمنصات ومضات ذكية");}
+t();document.body.insertBefore(el,document.body.firstChild);
+new MutationObserver(t).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
+}).catch(function(){});})();</script>
 </body>
 </html>
