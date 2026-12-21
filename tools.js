@@ -218,6 +218,9 @@ window.TOOLS = [
     { lang: "he", kind: "✦", url: "https://claude.ai/artifact/X5KRrsCMXJ3EZJgvpPoYSS",
       title: { ar: "مهمة تفاعلية بالعبرية: בניין קל، الصف السابع", he: "משימה אינטראקטיבית בעברית: בניין קל, כיתה ז׳", en: "Interactive Hebrew task: binyan kal, grade 7" },
       desc:  { ar: "ماضٍ وحاضر ومستقبل", he: "עבר, הווה ועתיד", en: "Past, present and future" } },
+    { lang: "ar", kind: "PDF", url: "files/alt-assess-user-guide-ar.pdf",
+      title: { ar: "دليل المستخدم بالعربية", he: "מדריך למשתמש בערבית", en: "User guide (Arabic)" },
+      desc:  { ar: "8 خطوات مع صور من المنصة بالواجهة العربية: المسار العام والانتقال للمسار الإبداعي", he: "8 צעדים עם צילומי מסך מהממשק בערבית: המסלול הכללי והמעבר למסלול היצירתי", en: "8 steps with Arabic-interface screenshots: the general path and the move to the creative path" } },
     { lang: "he", kind: "PDF", url: "files/alt-assess-user-guide-he.pdf",
       title: { ar: "دليل المستخدم بالعبرية", he: "מדריך למשתמש בעברית", en: "User guide (Hebrew)" },
       desc:  { ar: "8 خطوات مع صور من المنصة: المسار الكمّي والانتقال للمسار الإبداعي", he: "8 צעדים עם צילומי מסך: המסלול הכללי והמעבר למסלול היצירתי", en: "8 steps with screenshots: the general path and the move to the creative path" } }
