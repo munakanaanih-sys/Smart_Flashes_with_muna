@@ -102,6 +102,7 @@
       role: "معلمة علوم، مركّزة تقييم، ومرشدة تقييم لمدارس ابتدائية وإعدادية · ابنة عرابة البطوف",
       intro: "أهلًا بكم زملائي وزميلاتي. على مدار عشرين عامًا علّمت العلوم والرياضيات لكل أنواع الصفوف، من صفوف التمكين (תל״ם، מנ״ע) حتى صفوف التميّز (מופת، עתודה מדעית). من هذا التنوّع تعلّمت أن لكل طالب طريقًا، وأن المعلم يحتاج أدوات توفّر وقته ليعطيه لطلابه.",
       stats: [["20", "عامًا في التدريس"], ["{n}", "أداة في الموقع"], ["3", "لغات: عربية، عبرية، إنجليزية"]],
+      videoH: "🎥 منى تحدّثكم", videoP: "دقيقة عن الطريق الذي أوصلني إلى ومضات ذكية: ما تعلّمته من أبي وأمي، وسنوات العمل، ولماذا يبقى المعلم هو البوصلة.",
       storyH: "💻 كيف بدأت ومضات ذكية",
       story: ["رافقني منذ طفولتي شغف بالحاسوب والألعاب الرقمية وكل أداة تكنولوجية. ومع طفرة الذكاء الاصطناعي قرّرت أن أجمع هذا الشغف بخبرتي التعليمية، فطوّرت مهاراتي البرمجية بنفسي لأبني صفحات تفاعلية تخدم غرف التدريس.", "«ومضات ذكية» وُلدت من قلب الصف ومن معرفتي بالأعباء التي يحملها المعلم اليوم: مساعد ذكي يختصر الوقت، يساعد في بناء أدوات تقييم تراعي الفروق الفردية، ويُبقي القرار المهني بيد المعلم."],
       eduH: "🎓 الخلفية الأكاديمية والمهنية",
@@ -120,6 +121,7 @@
       role: "מורה למדעים, רכזת הערכה ומדריכת הערכה לבתי ספר יסודיים וחטיבות ביניים · מעראבה",
       intro: "שלום לכולם, עמיתים ועמיתות. במשך עשרים שנה לימדתי מדעים ומתמטיקה בכל סוגי הכיתות, מכיתות תל״ם ומנ״ע ועד כיתות מופת ועתודה מדעית. מהגיוון הזה למדתי שלכל תלמיד יש דרך, ושהמורה צריך כלים שחוסכים לו זמן כדי שיוכל לתת אותו לתלמידים.",
       stats: [["20", "שנות הוראה"], ["{n}", "כלים באתר"], ["3", "שפות: ערבית, עברית, אנגלית"]],
+      videoH: "🎥 מונא מספרת", videoP: "דקה על הדרך שהובילה אותי להבזקים חכמים: מה למדתי מאבי ומאמי, שנים של עבודה, ולמה המורה נשאר המצפן. הסרטון בערבית.",
       storyH: "💻 איך התחילו הבזקים חכמים",
       story: ["מילדות ליוותה אותי תשוקה למחשבים, למשחקים דיגיטליים ולכל כלי טכנולוגי. עם פריצת הבינה המלאכותית החלטתי לחבר את התשוקה הזאת לניסיון החינוכי שלי, ופיתחתי בעצמי כישורי תכנות כדי לבנות דפים אינטראקטיביים שמשרתים את הכיתה.", "״הבזקים חכמים״ נולדו מתוך הכיתה ומההיכרות שלי עם העומס שהמורה נושא היום: עוזר חכם שחוסך זמן, עוזר לבנות כלי הערכה שמתאימים לשונות בין התלמידים, ומשאיר את ההחלטה המקצועית בידי המורה."],
       eduH: "🎓 רקע אקדמי ומקצועי",
@@ -138,6 +140,7 @@
       role: "Science teacher, assessment coordinator and assessment mentor for primary and middle schools · from Arraba",
       intro: "Hello, colleagues. For twenty years I have taught science and math to every kind of class, from support classes to excellence and science-track classes. That variety taught me that every student has a path, and that teachers need tools that save time they can give back to their students.",
       stats: [["20", "years of teaching"], ["{n}", "tools on the site"], ["3", "languages: Arabic, Hebrew, English"]],
+      videoH: "🎥 Muna in her own words", videoP: "A minute on the road to Smart Flashes: what I learned from my father and mother, years of work, and why the teacher stays the compass. The video is in Arabic.",
       storyH: "💻 How Smart Flashes began",
       story: ["Since childhood I have loved computers, digital games and every kind of technology. With the rise of AI I decided to combine that passion with my teaching experience, and taught myself to code so I could build interactive pages for the classroom.", "Smart Flashes was born in the classroom, from knowing the load teachers carry today: a smart assistant that saves time, helps build assessments that respect differences between students, and leaves the professional decision with the teacher."],
       eduH: "🎓 Academic and professional background",
@@ -382,6 +385,8 @@
       "</div></section>" +
       '<div class="wrap">' +
         '<div class="stats">' + A.stats.map(function (s) { return '<div class="stat"><b>' + esc(s[0].replace("{n}", n)) + "</b><span>" + esc(s[1]) + "</span></div>"; }).join("") + "</div>" +
+        '<section class="ab-video"><div class="v"><video controls playsinline preload="metadata" poster="img/about-video-poster.jpg" src="files/about-video.mp4"></video></div>' +
+          '<div class="tx"><h2>' + esc(A.videoH) + "</h2><p>" + esc(A.videoP) + "</p></div></section>" +
         '<div class="ab-grid">' +
           '<div class="box"><h2>' + esc(A.storyH) + "</h2>" + A.story.map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") + "</div>" +
           '<div class="box"><h2>' + esc(A.eduH) + '</h2><ul class="tl">' + A.edu.map(function (e) { return "<li><b>" + esc(e[0]) + "</b><span>" + esc(e[1]) + "</span></li>"; }).join("") + "</ul>" +
