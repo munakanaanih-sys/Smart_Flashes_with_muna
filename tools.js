@@ -442,6 +442,9 @@ window.TOOLS = [
     { lang: "en", kind: "X", url: "https://docs.google.com/spreadsheets/d/1aAiSRWK_jFgMv41GMmVdfOzGJ337l3IX/edit?usp=drive_link",
       title: { ar: "ملف المسح لامتحان الإنجليزية، الصف التاسع", he: "מיצבית למבחן המיפוי באנגלית, כיתה ט׳", en: "Mapping file for the English exam, grade 9" },
       desc:  { ar: "36 سؤالًا، 4 صفوف، تحليل للطبقة وأضعف 3 وأقوى 3 أسئلة", he: "36 שאלות, 4 כיתות, ניתוח שכבתי ו-3 השאלות החלשות והחזקות", en: "36 questions, 4 classes, grade-level analysis, 3 weakest and strongest questions" } },
+    { lang: "ar", kind: "PDF", url: "files/mapping-user-guide-ar.pdf",
+      title: { ar: "دليل المستخدم بالعربية", he: "מדריך למשתמש בערבית", en: "User guide (Arabic)" },
+      desc:  { ar: "16 خطوة مع صور من المنصة بالواجهة العربية، بمعطيات وهمية", he: "16 צעדים עם צילומי מסך מהממשק בערבית, על נתונים בדויים", en: "16 steps with Arabic-interface screenshots, using made-up data" } },
     { lang: "he", kind: "PDF", url: "files/mapping-user-guide-he.pdf",
       title: { ar: "دليل المستخدم بالعبرية", he: "מדריך למשתמש בעברית", en: "User guide (Hebrew)" },
       desc:  { ar: "16 خطوة مع صور من المنصة، بمعطيات وهمية", he: "16 צעדים עם צילומי מסך מהפלטפורמה, על נתונים בדויים", en: "16 steps with platform screenshots, using made-up data" } }
