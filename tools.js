@@ -423,7 +423,7 @@ window.TOOLS = [
   url: "https://munakanaanih-sys.github.io/mapping_with_muna/",
   img: { ar: "img/analysis_ar.webp", he: "img/analysis_he.webp" },
   img2: { ar: "img/compass_ar.webp", he: "img/compass_he.webp" },
-  video: { ar: { drive: "1MQzmmSDEb37HlITSmyzx0oSiqrX4lQ79" }, he: { mp4: "files/mapping-video-he.mp4" } },
+  video: { ar: { mp4: "files/mapping-video-ar.mp4" }, he: { mp4: "files/mapping-video-he.mp4" } },
   name:  { ar: "منصة المرافق للمسح الصفي", he: "פלטפורמה לבניית וניתוח מיפוי כיתתי", en: "Class Mapping Companion" },
   short: { ar: "من الامتحان إلى ملف Excel جاهز لرصد العلامات، مع تحليل حسب السؤال ومهارة بلوم والموضوع والصف.",
            he: "מהמבחן לקובץ Excel מוכן להזנת ציונים, עם ניתוח לפי שאלה, מיומנות לפי בלום, נושא וכיתה.",
