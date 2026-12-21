@@ -121,7 +121,7 @@
       role: "מורה למדעים, רכזת הערכה ומדריכת הערכה לבתי ספר יסודיים וחטיבות ביניים · מעראבה",
       intro: "שלום לכולם, עמיתים ועמיתות. במשך עשרים שנה לימדתי מדעים ומתמטיקה בכל סוגי הכיתות, מכיתות תל״ם ומנ״ע ועד כיתות מופת ועתודה מדעית. מהגיוון הזה למדתי שלכל תלמיד יש דרך, ושהמורה צריך כלים שחוסכים לו זמן כדי שיוכל לתת אותו לתלמידים.",
       stats: [["20", "שנות הוראה"], ["{n}", "כלים באתר"], ["3", "שפות: ערבית, עברית, אנגלית"]],
-      videoH: "🎥 מונא מספרת", videoP: "דקה על הדרך שהובילה אותי להבזקים חכמים: מה למדתי מאבי ומאמי, שנים של עבודה, ולמה המורה נשאר המצפן. הסרטון בערבית.",
+      videoH: "🎥 מונא מספרת", videoP: "דקה על הדרך שהובילה אותי להבזקים חכמים: מה למדתי מאבי ומאמי, שנים של עבודה, ולמה המורה נשאר המצפן. הסרטון בערבית, עם כתוביות בעברית.",
       storyH: "💻 איך התחילו הבזקים חכמים",
       story: ["מילדות ליוותה אותי תשוקה למחשבים, למשחקים דיגיטליים ולכל כלי טכנולוגי. עם פריצת הבינה המלאכותית החלטתי לחבר את התשוקה הזאת לניסיון החינוכי שלי, ופיתחתי בעצמי כישורי תכנות כדי לבנות דפים אינטראקטיביים שמשרתים את הכיתה.", "״הבזקים חכמים״ נולדו מתוך הכיתה ומההיכרות שלי עם העומס שהמורה נושא היום: עוזר חכם שחוסך זמן, עוזר לבנות כלי הערכה שמתאימים לשונות בין התלמידים, ומשאיר את ההחלטה המקצועית בידי המורה."],
       eduH: "🎓 רקע אקדמי ומקצועי",
@@ -385,7 +385,7 @@
       "</div></section>" +
       '<div class="wrap">' +
         '<div class="stats">' + A.stats.map(function (s) { return '<div class="stat"><b>' + esc(s[0].replace("{n}", n)) + "</b><span>" + esc(s[1]) + "</span></div>"; }).join("") + "</div>" +
-        '<section class="ab-video"><div class="v"><video controls playsinline preload="metadata" poster="img/about-video-poster.jpg" src="files/about-video.mp4"></video></div>' +
+        '<section class="ab-video"><div class="v"><video controls playsinline preload="metadata" poster="img/about-video-poster.jpg" src="files/about-video.mp4">' + (lang === "he" ? '<track kind="subtitles" srclang="he" label="עברית" src="files/about-video-he.vtt" default>' : "") + '</video></div>' +
           '<div class="tx"><h2>' + esc(A.videoH) + "</h2><p>" + esc(A.videoP) + "</p></div></section>" +
         '<div class="ab-grid">' +
           '<div class="box"><h2>' + esc(A.storyH) + "</h2>" + A.story.map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") + "</div>" +
