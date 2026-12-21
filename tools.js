@@ -76,6 +76,9 @@ window.TOOLS = [
     { lang: "en", kind: "PDF", url: "https://drive.google.com/file/d/1wJDK6fTo7u7FeAAgafH49HILKhmnLPvG/view?usp=drive_link",
       title: { ar: "امتحان مسح في الإنجليزية، الصف التاسع", he: "מבחן מיפוי באנגלית, כיתה ט׳", en: "English mapping exam, grade 9" },
       desc:  { ar: "ست مهام حسب مجالات الكفاية", he: "שש משימות לפי תחומי הכשירות", en: "Six tasks by competency domain" } },
+    { lang: "ar", kind: "PDF", url: "files/languages-user-guide-ar.pdf",
+      title: { ar: "دليل المستخدم بالعربية", he: "מדריך למשתמש בערבית", en: "User guide (Arabic)" },
+      desc:  { ar: "خطوة بخطوة مع صور من المنصة بالواجهة العربية", he: "צעד אחר צעד עם צילומי מסך מהממשק בערבית", en: "Step by step with Arabic-interface screenshots" } },
     { lang: "he", kind: "PDF", url: "files/languages-user-guide-he.pdf",
       title: { ar: "دليل المستخدم بالعبرية", he: "מדריך למשתמש בעברית", en: "User guide (Hebrew)" },
       desc:  { ar: "15 خطوة مع صور من المنصة، ومنها تحسين أداة قائمة واستوديو الاستماع", he: "15 צעדים עם צילומי מסך מהפלטפורמה, כולל שיפור כלי קיים ואולפן השמיעה", en: "15 steps with platform screenshots, including improving a tool and the listening studio" } }
@@ -105,6 +108,9 @@ window.TOOLS = [
     { kind: "PDF", url: "https://drive.google.com/file/d/1uKnCk0E0wj8JAeFnvyu-R8gWWx0TKI2K/view?usp=drive_link",
       title: { ar: "امتحان رياضيات، الصف السابع", he: "מבחן במתמטיקה, כיתה ז׳", en: "Math exam, grade 7" },
       desc:  { ar: "مبني حسب المهارات: 60% معرفة وفهم، 40% تطبيق وتحليل واستنتاج", he: "בנוי לפי מיומנויות: 60% ידע והבנה, 40% יישום, ניתוח והסקה", en: "Skill-based: 60% knowledge, 40% application, analysis and inference" } },
+    { lang: "ar", kind: "PDF", url: "files/science-math-user-guide-ar.pdf",
+      title: { ar: "دليل المستخدم بالعربية", he: "מדריך למשתמש בערבית", en: "User guide (Arabic)" },
+      desc:  { ar: "13 خطوة مع صور من المنصة بالواجهة العربية، ومنها تحسين أداة قائمة", he: "13 צעדים עם צילומי מסך מהממשק בערבית, כולל שיפור כלי קיים", en: "13 steps with Arabic-interface screenshots, including improving a tool" } },
     { lang: "he", kind: "PDF", url: "files/science-math-user-guide-he.pdf",
       title: { ar: "دليل المستخدم بالعبرية", he: "מדריך למשתמש בעברית", en: "User guide (Hebrew)" },
       desc:  { ar: "13 خطوة مع صور من المنصة، ومنها تحسين أداة قائمة", he: "13 צעדים עם צילומי מסך מהפלטפורמה, כולל שיפור כלי קיים", en: "13 steps with platform screenshots, including improving a tool" } }
