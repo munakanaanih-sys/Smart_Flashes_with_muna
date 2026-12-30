@@ -21,6 +21,7 @@
       teaserP: "منى مصطفى - كناعنة، معلمة علوم ومركّزة تقييم ومرشدة تقييم، تبني أدوات تنطلق من غرفة الصف وتوفّر على المعلم وقته.",
       teaserBtn: "لمحة عني",
       footLine: "أدوات للمعلمين ومركّزي التقييم · القرار دائمًا للمعلم",
+      rights: "© 2026 منى مصطفى · جميع الحقوق محفوظة", termsLink: "شروط الاستخدام",
       home: "الرئيسية",
       whatIs: "ما هذه الأداة؟", forWho: "لمن؟", youGet: "ماذا تحصلون؟", howTo: "خطوات الاستعمال",
       video: "فيديو إرشادي", videoSoon: "الفيديو الإرشادي قريبًا", videoSoon2: "إلى أن يجهز، اتبعوا الخطوات وشاهدوا الصور.",
@@ -48,6 +49,7 @@
       teaserP: "מונא מוסטפא-כנענה, מורה למדעים, רכזת הערכה ומדריכת הערכה, בונה כלים שיוצאים מהכיתה וחוסכים למורה זמן.",
       teaserBtn: "מי אני?",
       footLine: "כלים למורים ולרכזי הערכה · ההחלטה תמיד של המורה",
+      rights: "© 2026 מונא מוסטפא · כל הזכויות שמורות", termsLink: "תנאי שימוש",
       home: "דף הבית",
       whatIs: "מה הכלי עושה?", forWho: "למי?", youGet: "מה מקבלים?", howTo: "שלבי העבודה",
       video: "סרטון הדרכה", videoSoon: "סרטון ההדרכה בקרוב", videoSoon2: "עד שיהיה מוכן, עקבו אחרי השלבים והתמונות.",
@@ -75,6 +77,7 @@
       teaserP: "Muna Mustafa-Kanaana: science teacher, assessment coordinator and assessment mentor, building tools that start in the classroom and save teachers time.",
       teaserBtn: "About me",
       footLine: "Tools for teachers and assessment coordinators · the teacher always decides",
+      rights: "© 2026 Muna Mustafa · All rights reserved", termsLink: "Terms of use",
       home: "Home",
       whatIs: "What does it do?", forWho: "For whom?", youGet: "What you get", howTo: "How to use it",
       video: "Training video", videoSoon: "Training video coming soon", videoSoon2: "Until then, follow the steps and screenshots.",
@@ -413,6 +416,40 @@
     document.getElementById("printBtn").addEventListener("click", function () { window.print(); });
   }
 
+  // ---------- شروط الاستخدام ----------
+  var TERMS = {
+    ar: { h: "شروط الاستخدام", up: "آخر تحديث: 30.12.2026",
+      intro: "بُنيت أدوات «ومضات ذكية» لتخدم المعلمين والطواقم. استخدموها بحرية في عملكم، واحفظوا حق من بناها.",
+      s: [["ما هو محمي", "نصوص الموقع والمنصات، والأوامر الجاهزة، والتصميم، والأدلة، والفيديوهات، والبرمجة، واسم «ومضات ذكية» وشعارها: جميعها من عمل منى مصطفى، وجميع الحقوق محفوظة. المواد التي مصدرها جهات أخرى تبقى حقوقها لأصحابها."],
+          ["المسموح", "استخدام الأدوات في عملكم التربوي، ومشاركة رابط الموقع أو رابط أي أداة مع الزملاء، وعرض الأدوات في جلسات الطاقم مع ذكر المصدر."],
+          ["ما تُعدّونه بالأدوات", "الامتحانات والمهام والخطط والتقارير التي تُعدّونها هي لكم: عدّلوها واطبعوها واستخدموها مع طلابكم وطواقمكم. نرجو إبقاء سطر «ومضات ذكية» حيث يظهر."],
+          ["الممنوع دون إذن خطي مسبق", "نسخ الموقع أو أي منصة أو جزء منهما، أو بناء نسخة عنهما بأي وسيلة، ومنها أدوات الذكاء الاصطناعي؛ إعادة نشر الأوامر الجاهزة أو الأدلة أو الفيديوهات؛ بيعها أو استخدامها تجاريًا؛ حذف الاسم أو الشعار، أو نسب العمل إلى جهة أخرى."],
+          ["المسؤولية المهنية", "الأدوات تساعد على التفكير والتحضير ولا تحلّ محلّ المعلم. راجعوا كل ناتج قبل استخدامه، ولا تُدخلوا أسماء طلاب أو معلومات شخصية إلى أدوات الذكاء الاصطناعي."]],
+      cH: "للإذن أو للاستفسار", cP: "تريدون استخدامًا غير مذكور هنا، أو رأيتم نسخة من العمل دون إذن؟ تواصلوا مع منى مصطفى.", wa: "واتساب", mail: "بريد إلكتروني" },
+    he: { h: "תנאי שימוש", up: "עודכן לאחרונה: 30.12.2026",
+      intro: "הכלים של «הבזקים חכמים» נבנו כדי לשרת מורים וצוותים. השתמשו בהם בחופשיות בעבודתכם, וכבדו את זכויותיה של מי שבנתה אותם.",
+      s: [["מה מוגן", "הטקסטים באתר ובפלטפורמות, הפרומפטים המוכנים, העיצוב, המדריכים, הסרטונים, הקוד, והשם והלוגו של «הבזקים חכמים»: כולם פרי עבודתה של מונא מוסטפא, וכל הזכויות שמורות. הזכויות בחומרים שמקורם בגורמים אחרים נשארות של בעליהם."],
+          ["מה מותר", "להשתמש בכלים בעבודתכם החינוכית, לשתף עם עמיתים את הקישור לאתר או לכל כלי, ולהציג את הכלים בישיבות צוות תוך ציון המקור."],
+          ["מה שאתם מכינים בעזרת הכלים", "המבחנים, המשימות, התוכניות והדוחות שאתם מכינים הם שלכם: ערכו, הדפיסו והשתמשו בהם עם התלמידים והצוותים. נבקש להשאיר את שורת «הבזקים חכמים» במקום שבו היא מופיעה."],
+          ["מה אסור ללא אישור מראש ובכתב", "להעתיק את האתר, פלטפורמה כלשהי או חלק מהם, או לבנות להם עותק בכל אמצעי, כולל כלי בינה מלאכותית; לפרסם מחדש את הפרומפטים, המדריכים או הסרטונים; למכור אותם או להשתמש בהם מסחרית; להסיר את השם או הלוגו, או לייחס את העבודה לגורם אחר."],
+          ["אחריות מקצועית", "הכלים מסייעים בחשיבה ובהכנה ואינם מחליפים את המורה. בדקו כל תוצר לפני השימוש, ואל תזינו שמות תלמידים או מידע אישי לכלי בינה מלאכותית."]],
+      cH: "לאישור או לשאלה", cP: "מעוניינים בשימוש שלא מופיע כאן, או ראיתם עותק של העבודה ללא אישור? פנו למונא מוסטפא.", wa: "וואטסאפ", mail: "דוא״ל" },
+    en: { h: "Terms of use", up: "Last updated: 30 December 2026",
+      intro: "The Smart Flashes tools were built to serve teachers and school teams. Use them freely in your work, and respect the rights of the person who built them.",
+      s: [["What is protected", "The texts of the site and platforms, the ready-made prompts, the design, guides, videos and code, and the Smart Flashes name and logo are all the work of Muna Mustafa. All rights reserved. Materials that come from others remain the property of their owners."],
+          ["What you may do", "Use the tools in your educational work, share the link to the site or to any tool with colleagues, and present the tools in staff meetings with credit."],
+          ["What you make with the tools", "The exams, tasks, plans and reports you prepare are yours: edit them, print them and use them with your students and teams. Please keep the Smart Flashes line where it appears."],
+          ["Not allowed without prior written permission", "Copying the site, any platform or any part of them, or building a copy by any means, including AI tools; republishing the prompts, guides or videos; selling them or using them commercially; removing the name or logo, or presenting the work as someone else's."],
+          ["Professional responsibility", "The tools support thinking and preparation and do not replace the teacher. Review every result before using it, and never enter student names or personal details into AI tools."]],
+      cH: "Permissions and questions", cP: "Need a use that is not listed here, or seen a copy of this work without permission? Contact Muna Mustafa.", wa: "WhatsApp", mail: "Email" }
+  };
+  function renderTerms() {
+    var R = TERMS[lang];
+    app.innerHTML = '<div class="wrap" style="max-width:820px;padding-top:34px"><h1 style="margin:0 0 4px">' + esc(R.h) + '</h1><p style="margin:0 0 14px;color:var(--muted);font-size:14px">' + esc(R.up) + "</p><p>" + esc(R.intro) + "</p>" +
+      R.s.map(function (x) { return '<h2 style="font-size:20px;margin:26px 0 6px">' + esc(x[0]) + '</h2><p style="margin:0">' + esc(x[1]) + "</p>"; }).join("") +
+      '<section class="contact"><h2>' + esc(R.cH) + "</h2><p>" + esc(R.cP) + '</p><div class="row"><a class="btn gold"' + ext(CONTACT.wa) + ">💬 " + esc(R.wa) + '</a><a class="btn line" href="' + CONTACT.mail + '">✉️ ' + esc(R.mail) + "</a></div></section></div>";
+  }
+
   function renderNotFound() {
     app.innerHTML = '<div class="wrap" style="text-align:center;padding:80px 20px"><h1>' + t("notFound") + '</h1><a class="btn dark" href="#/">' + t("back") + "</a></div>";
   }
@@ -424,13 +461,14 @@
     document.querySelectorAll(".nav a").forEach(function (a) { a.classList.toggle("on", a.getAttribute("href") === (h.indexOf("#/about") === 0 ? "#/about" : "#/")); });
     if ((m = h.match(/^#\/tool\/([\w-]+)/))) { renderTool(m[1]); window.scrollTo(0, 0); }
     else if (h.indexOf("#/qr") === 0) { renderQR(); window.scrollTo(0, 0); }
+    else if (h.indexOf("#/terms") === 0) { renderTerms(); window.scrollTo(0, 0); }
     else if (h.indexOf("#/about") === 0) { renderAbout(); window.scrollTo(0, 0); }
     else if (h === "#/" || h === "#" || h === "" || h === "#tools") {
       renderHome();
       if (catFilter !== "all" || h === "#tools") { var el = document.getElementById("tools"); if (el) el.scrollIntoView(); }
     } else renderNotFound();
     var tl = (m && tool(m[1])) || null;
-    document.title = tl ? L(tl.name) + " | " + t("brand") : t("brand");
+    document.title = tl ? L(tl.name) + " | " + t("brand") : h.indexOf("#/terms") === 0 ? t("termsLink") + " | " + t("brand") : t("brand");
   }
 
   // ---------- أدوات جديدة من جدول Google Sheets ----------
