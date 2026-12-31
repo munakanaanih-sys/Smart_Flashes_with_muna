@@ -337,6 +337,7 @@
     var side =
       '<div class="sticky">' +
       '<div class="box opener"><a class="btn dark"' + ext(tl.url) + ">" + esc(openLabel) + " ↗</a>" +
+        (tl.links || []).map(function (k) { return '<a class="btn ' + (k.style || "soft") + '"' + ext(L(k.url)) + ">" + (k.icon || "") + " " + esc(L(k.label)) + "</a>"; }).join("") +
         (tl.guide ? '<a class="btn soft"' + ext(typeof tl.guide === "string" ? tl.guide : L(tl.guide)) + ">📘 " + esc(tl.guideLabel ? L(tl.guideLabel) : t("guidePage")) + "</a>" : "") + "</div>" +
       '<div class="box"><h2>🎁 ' + t("youGet") + '</h2><ul class="gets">' + gets.map(function (g) { return "<li>" + esc(g) + "</li>"; }).join("") + "</ul></div>" +
       (shots.length ? '<div class="box"><h2>🖼️ ' + t("shots") + '</h2><div class="shots">' + shots.map(function (s) { return '<img src="' + esc(s) + '" alt="" loading="lazy">'; }).join("") + "</div></div>" : "") +
