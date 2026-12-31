@@ -536,7 +536,7 @@ window.TOOLS = [
   guideLabel: { ar: "دليل المستخدم (PDF)", he: "מדריך למשתמש (PDF)", en: "User guide (PDF)" },
   url: "https://munakanaanih-sys.github.io/Bilding_calendar/",
   links: [
-    { style: "gold", icon: "📋", url: { ar: "https://docs.google.com/spreadsheets/d/1NUQfdWz5nIo1VwqxRwjePldznjneotfdyc_8jYkUB38/copy", he: "https://docs.google.com/spreadsheets/d/16VYJWdXt_pleCtgLLYdkLSoqyvgIKPdiHpE-AcAN3S8/copy" },
+    { style: "gold", icon: "📋", url: { ar: "https://docs.google.com/spreadsheets/d/1hDoV7MR-TEG-GvTQiE1JQHi_eYWUzU88dOXP2OQmPHc/copy", he: "https://docs.google.com/spreadsheets/d/1LDiVnKPlnTaulbV7ykUpmpNTlr0oH9oGGAA0_F-XVVY/copy" },
       label: { ar: "نسخة خاصة بمدرستكم من الجدول", he: "עותק של הטבלה לבית הספר שלכם", en: "Copy the sheet for your school" } },
     { icon: "🪜", url: { ar: "files/calendar-create-guide-ar.pdf", he: "files/calendar-create-guide-he.pdf" },
       label: { ar: "دليل إنشاء الرزنامة: كل المراحل", he: "מדריך ליצירת הלוח: כל השלבים", en: "Setup guide: every step (Arabic)" } }
