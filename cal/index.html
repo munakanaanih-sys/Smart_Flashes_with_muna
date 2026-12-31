@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>رزنامة الطاقم · לוח עבודה לצוות</title>
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta property="og:title" content="رزنامة الطاقم · לוח עבודה לצוות">
+<meta property="og:description" content="مهام الطاقم شهرًا بشهر · משימות הצוות חודש אחר חודש">
+<meta property="og:image" content="https://smartflashes-muna.com/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Rubik:wght@500;600;700&family=IBM+Plex+Sans+Hebrew:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500&display=swap">
+<style>
+/* Layout: one column; month buttons as a grid, tasks grouped by school week below */
+:root{
+  --bg:#f3f4f8; --surface:#ffffff; --ink:#1b2340; --muted:#5d6480; --line:#dde0ea;
+  --board:#1f3a8a; --board-ink:#f1f3fb; --accent:#c9962e; --accent-soft:#f8efdb; --done:#3f8a5c;
+  --display:"Rubik","IBM Plex Sans Hebrew",system-ui,sans-serif;
+  --body:"IBM Plex Sans Hebrew","IBM Plex Sans Arabic",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#11141f; --surface:#1a1f30; --ink:#e6e9f3; --muted:#9aa1bb; --line:#2c3350;
+  --board:#22397a; --board-ink:#f1f3fb; --accent:#e0b04f; --accent-soft:#332a17; --done:#6cc08d; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#11141f; --surface:#1a1f30; --ink:#e6e9f3; --muted:#9aa1bb; --line:#2c3350;
+  --board:#22397a; --board-ink:#f1f3fb; --accent:#e0b04f; --accent-soft:#332a17; --done:#6cc08d; color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.6;padding:0 16px}
+.wrap{max-width:760px;margin:0 auto;padding-block:28px 48px;display:flex;flex-direction:column;gap:22px}
+header{background:var(--board);color:var(--board-ink);border-radius:14px;padding:18px;display:flex;align-items:center;gap:18px;border-bottom:4px solid var(--accent)}
+.logo{flex:none;background:#fff;border-radius:12px;padding:6px;width:120px}
+.logo img{display:block;width:100%;height:auto}
+.head-text{display:flex;flex-direction:column;gap:6px;min-width:0}
+header h1{font-family:var(--display);font-weight:700;font-size:1.5rem;margin:0;text-wrap:balance;line-height:1.35}
+header p{margin:0;opacity:.85;font-size:.92rem}
+.year{display:inline-block;font-size:.78rem;letter-spacing:.04em;background:rgba(255,255,255,.14);padding:2px 10px;border-radius:999px;align-self:flex-start}
+@media (max-width:520px){header{flex-direction:column;text-align:center}.head-text{align-items:center}.year{align-self:center}}
+.months{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.months button{font:inherit;font-family:var(--display);font-size:.98rem;cursor:pointer;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:10px;padding:10px 4px 8px;display:flex;flex-direction:column;align-items:center;gap:2px;transition:background .15s,border-color .15s}
+.months button small{font-family:var(--body);font-size:.74rem;color:var(--muted)}
+.months button:hover{border-color:var(--accent)}
+.months button[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:#2a1e08}
+.months button[aria-selected="true"] small{color:#4a3714}
+.months button:focus-visible,.task input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.now-dot{width:6px;height:6px;border-radius:50%;background:var(--done)}
+@media (max-width:620px){.months{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:420px){.months{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.summary{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.summary h2{font-family:var(--display);font-size:1.4rem;margin:0}
+.summary span{color:var(--muted);font-size:.9rem;font-variant-numeric:tabular-nums}
+.weeks{display:flex;flex-direction:column;gap:18px;margin-top:14px}
+.week{display:flex;flex-direction:column;gap:8px}
+.week-head{display:flex;align-items:center;gap:10px;font-weight:600;font-size:.9rem;color:var(--muted)}
+.week-head::after{content:"";flex:1;height:1px;background:var(--line)}
+.pill{font-size:.72rem;font-weight:600;padding:1px 9px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}
+.week.current .week-head{color:var(--ink)}
+.week.past{opacity:.6}
+.task{display:flex;gap:12px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;cursor:pointer}
+.week.current .task{border-color:var(--accent)}
+.task input{width:20px;height:20px;margin-top:3px;accent-color:var(--done);flex:none;cursor:pointer}
+.task p{margin:0;min-width:0;font-family:"IBM Plex Sans Hebrew","IBM Plex Sans Arabic",system-ui,sans-serif}
+.task.is-done p{text-decoration:line-through;color:var(--muted)}
+.empty{background:var(--surface);border:1px dashed var(--line);border-radius:10px;padding:22px;text-align:center;color:var(--muted);margin-top:14px}
+footer{color:var(--muted);font-size:.82rem}
+.again{display:inline-block;margin-top:14px;font:inherit;font-weight:600;text-decoration:none;border:0;border-radius:10px;padding:10px 18px;background:var(--board);color:var(--board-ink);cursor:pointer}
+.note{margin:0;color:var(--muted);font-size:.85rem}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+:root[lang="ar"]{--display:"Reem Kufi","IBM Plex Sans Arabic",system-ui,sans-serif;--body:"IBM Plex Sans Arabic","IBM Plex Sans Hebrew",system-ui,sans-serif}
+:root[lang="en"]{--display:"Rubik",system-ui,sans-serif;--body:"Rubik",system-ui,sans-serif}
+.task p{font-family:var(--body)!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="head-text">
+      <span class="year"><span data-c="year"></span> <span id="yr"></span></span>
+      <h1><span data-c="title"></span><br><span id="sch"></span></h1>
+      <p data-c="intro"></p>
+    </div>
+  </header>
+  <nav class="months" role="tablist" aria-label="" id="months"></nav>
+  <p id="note" class="note" aria-live="polite" hidden></p>
+  <section id="panel" role="tabpanel" aria-live="polite"></section>
+  <footer><span data-c="footer"></span><br><span data-c="brand"></span></footer>
+</div>
+<script>
+/* رابط واحد لكل مدرسة: s=الجدول، n=الاسم، y=السنة، l=اللغة. لا تُخزَّن بيانات المدارس هنا. */
+var CONFIG = (function(){
+  var p=new URLSearchParams(location.search), l=p.get("l"), y=parseInt(p.get("y"),10), n="";
+  if(!/^(ar|he|en)$/.test(l||"")) l="ar";
+  if(!(y>=2020&&y<=2100)){ var d=new Date(); y=d.getMonth()>=6?d.getFullYear():d.getFullYear()-1; }
+  try{ n=decodeURIComponent(escape(atob((p.get("n")||"").replace(/-/g,"+").replace(/_/g,"/")))).slice(0,120); }catch(e){ n=""; }
+  var src=(p.get("s")||"").split(",").map(function(x){ var m=x.match(/^([a-zA-Z0-9_-]{20,})(?:\.(\d+))?$/); return m?{id:m[1],gid:m[2]||""}:null; }).filter(Boolean).slice(0,12);
+  return {lang:l, school:n, startYear:y, sources:src, data:[], store:"staff-done-"+(src[0]?src[0].id:"none"), cache:"staff-cache-"+(p.get("s")||"")+"-"+y};
+})();
+document.documentElement.lang=CONFIG.lang; document.documentElement.dir=CONFIG.lang==="en"?"ltr":"rtl";
+/* ---- قراءة لوح الجانت (مشترك بين المولّد والرزنامة) ---- */
+var MONTH_DEFS = [
+  [1,"ינואר",["ינואר","كانون الثاني","يناير"]],
+  [2,"פברואר",["פברואר","شباط","فبراير"]],
+  [3,"מרץ",["מרץ","מרס","آذار","مارس"]],
+  [4,"אפריל",["אפריל","نيسان","أبريل","ابريل"]],
+  [5,"מאי",["מאי","أيار","مايو"]],
+  [6,"יוני",["יוני","حزيران","يونيو"]],
+  [7,"יולי",["יולי","تموز","يوليو"]],
+  [8,"אוגוסט",["אוגוסט","آب","أغسطس","اغسطس"]],
+  [9,"ספטמבר",["ספטמבר","أيلول","سبتمبر"]],
+  [10,"אוקטובר",["אוקטובר","تشرين الأول","أكتوبر","اكتوبر"]],
+  [11,"נובמבר",["נובמבר","تشرين الثاني","نوفمبر"]],
+  [12,"דצמבר",["דצמבר","كانون الأول","ديسمبر"]]
+];
+var WEEK_ORD = {"ראשון":1,"שני":2,"שלישי":3,"רביעי":4,"חמישי":5,
+  "الاول":1,"اول":1,"الثاني":2,"ثاني":2,"الثالث":3,"ثالث":3,"الرابع":4,"رابع":4,"الخامس":5,"خامس":5};
+var WEEK_NAMES = {0:"משימות החודש",1:"שבוע ראשון",2:"שבוע שני",3:"שבוע שלישי",4:"שבוע רביעי",5:"שבוע חמישי"};
+
+function normText(s){
+  return String(s == null ? "" : s)
+    .replace(/[ً-ْ]/g,"").replace(/[أإآ]/g,"ا")
+    .replace(/['"׳״.\-–]/g," ").replace(/\d+/g," ").replace(/\s+/g," ").trim();
+}
+function matchMonth(name){
+  var n = normText(name).replace(/ /g,"");
+  if (n.length < 3 && n !== 'اب') return null;
+  for (var i=0;i<MONTH_DEFS.length;i++){
+    var d = MONTH_DEFS[i];
+    for (var j=0;j<d[2].length;j++){
+      var x = normText(d[2][j]).replace(/ /g,"");
+      if (x === n) return {num:d[0], ar:d[1]};
+      if (/[֐-׿]/.test(n) && x.indexOf(n) === 0) return {num:d[0], ar:d[1]};
+    }
+  }
+  return null;
+}
+function matchWeek(label){
+  var raw = String(label == null ? "" : label).trim();
+  if (raw.length > 30) return 0;
+  var n = normText(raw);
+  if (!/^(שבוע|الاسبوع|اسبوع)/.test(n)) return 0;
+  var dg = raw.match(/\d/);
+  if (dg) return Math.min(5, Math.max(1, +dg[0]));
+  var rest = n.replace("שבוע","").replace("الاسبوع","").replace("اسبوع","").trim().split(" ")[0];
+  return WEEK_ORD[rest] || 0;
+}
+function dateWeek(t){
+  var d = String(t).match(/^\s*(\d{1,2})\s*[\/.]\s*\d{1,2}/);
+  if (!d) return 0;
+  var n = +d[1];
+  return (n >= 1 && n <= 31) ? Math.min(5, Math.ceil(n / 7)) : 0;
+}
+function parseCSV(text){
+  var rows=[], row=[], cell="", q=false;
+  for (var i=0;i<text.length;i++){
+    var ch=text[i];
+    if (q){ if (ch==='"'){ if (text[i+1]==='"'){cell+='"';i++;} else q=false; } else cell+=ch; }
+    else if (ch==='"') q=true;
+    else if (ch===','){ row.push(cell); cell=""; }
+    else if (ch==='\n'){ row.push(cell); rows.push(row); row=[]; cell=""; }
+    else if (ch!=='\r') cell+=ch;
+  }
+  if (cell!=="" || row.length){ row.push(cell); rows.push(row); }
+  return rows;
+}
+function monthsFromRows(v, startYear){
+  var hr=-1, r, c;
+  for (r=0;r<Math.min(v.length,20);r++){
+    var n=0; for (c=0;c<(v[r]||[]).length;c++) if (matchMonth(v[r][c])) n++;
+    if (n>=2){ hr=r; break; }
+  }
+  if (hr<0) return [];
+  var wc=-1;
+  for (c=0;c<v[hr].length && wc<0;c++){
+    if (matchMonth(v[hr][c])) continue;
+    var wn=0; for (r=hr+1;r<v.length;r++){ if (matchWeek((v[r]||[])[c])) wn++; }
+    if (wn>=2) wc=c;
+  }
+  var out=[], h=v[hr];
+  for (c=0;c<h.length;c++){
+    if (c===wc) continue;
+    var info=matchMonth(h[c]); if (!info) continue;
+    var m={he:String(h[c]).trim(), ar:info.ar, num:info.num, year: info.num>=8 ? startYear : startYear+1, weeks:{}};
+    var w=0;
+    for (r=hr+1;r<v.length;r++){
+      var row=v[r]||[];
+      if (wc>=0){ var x=matchWeek(row[wc]); if (x) w=x; }
+      var t=String(row[c]==null?"":row[c]).trim();
+      if (t && (wc<0 || w)){ var k=wc<0?dateWeek(t):w; (m.weeks[k]=m.weeks[k]||[]).push(t); }
+    }
+    out.push(m);
+  }
+  return out;
+}
+function mergeMonths(list){
+  var map={}, out=[];
+  list.forEach(function(m){
+    var k=m.year+"-"+m.num;
+    if (!map[k]){ map[k]={he:m.he, ar:m.ar, num:m.num, year:m.year, weeks:{}}; out.push(map[k]); }
+    Object.keys(m.weeks).forEach(function(w){ map[k].weeks[w]=(map[k].weeks[w]||[]).concat(m.weeks[w]); });
+  });
+  return out.sort(function(a,b){ return (a.year*12+a.num)-(b.year*12+b.num); });
+}
+function gvizUrl(src){
+  return "https://docs.google.com/spreadsheets/d/"+src.id+"/gviz/tq?tqx=out:csv&headers=1"+(src.gid?"&gid="+encodeURIComponent(src.gid):"")+"&t="+Date.now();
+}
+
+(function(){
+  var T={
+    he:{title:"לוח העבודה של הצוות החינוכי",year:"שנת הלימודים",intro:"בחרו חודש כדי לראות מה צריך להגיש בו. סמנו כל משימה לאחר שהושלמה.",
+      footer:"הסימונים נשמרים במכשיר שלך בלבד, ושאר הצוות לא רואה אותם.",brand:"© הבזקים חכמים עם מונא מוסטפא",nav:"חודשים",
+      months:["ינואר","פברואר","מרץ","אפריל","מאי","יוני","יולי","אוגוסט","ספטמבר","אוקטובר","נובמבר","דצמבר"],
+      weeks:["משימות החודש","שבוע ראשון","שבוע שני","שבוע שלישי","שבוע רביעי","שבוע חמישי"],
+      n:function(n){return n>1?n+" משימות":(n===1?"משימה אחת":"אין משימות");},done:function(a,b){return "הושלמו "+a+" מתוך "+b;},
+      none:"אין משימות לחודש זה.",noMonths:"אין עדיין חודשים בלוח.",thisWeek:"השבוע",current:"החודש הנוכחי",
+      stale:"לא ניתן לטעון את העדכון האחרון מהגיליון. מוצג עותק שמור."},
+    ar:{title:"رزنامة عمل الطاقم التربوي",year:"العام الدراسي",intro:"اختر الشهر لترى ما المطلوب تقديمه فيه. علّم على المهمة بعد إنجازها.",
+      footer:"علامات الإنجاز محفوظة على جهازك فقط، ولا يراها باقي الطاقم.",brand:"© ومضات ذكية مع منى مصطفى",nav:"الأشهر",
+      months:["كانون الثاني","شباط","آذار","نيسان","أيار","حزيران","تموز","آب","أيلول","تشرين الأول","تشرين الثاني","كانون الأول"],
+      weeks:["مهام الشهر","الأسبوع الأول","الأسبوع الثاني","الأسبوع الثالث","الأسبوع الرابع","الأسبوع الخامس"],
+      n:function(n){return n>2&&n<11?n+" مهام":(n===1?"مهمة واحدة":(n===2?"مهمتان":(n===0?"لا مهام":n+" مهمة")));},done:function(a,b){return "أُنجز "+a+" من "+b;},
+      none:"لا توجد مهام مطلوبة في هذا الشهر.",noMonths:"لا توجد أشهر في الرزنامة بعد.",thisWeek:"هذا الأسبوع",current:"الشهر الحالي",
+      stale:"تعذّر تحميل آخر تحديث من الجدول، تظهر الآن نسخة محفوظة."},
+    en:{title:"Staff work calendar",year:"School year",intro:"Choose a month to see what is due. Tick each task when it is done.",
+      footer:"Your ticks are saved on this device only; other staff don't see them.",brand:"© Smart Flashes with Muna Mustafa",nav:"Months",
+      months:["January","February","March","April","May","June","July","August","September","October","November","December"],
+      weeks:["This month's tasks","Week 1","Week 2","Week 3","Week 4","Week 5"],
+      n:function(n){return n===1?"1 task":(n===0?"No tasks":n+" tasks");},done:function(a,b){return a+" of "+b+" done";},
+      none:"No tasks this month.",noMonths:"No months in the calendar yet.",thisWeek:"This week",current:"Current month",
+      stale:"Couldn't load the latest update from the sheet; showing a saved copy."}
+  };
+  var t=T[CONFIG.lang]||T.he;
+  Array.prototype.forEach.call(document.querySelectorAll("[data-c]"),function(el){ el.textContent=t[el.getAttribute("data-c")]; });
+  document.getElementById("months").setAttribute("aria-label",t.nav);
+  var today=new Date();
+  var todayOrd=today.getFullYear()*12+(today.getMonth()+1);
+  var curWeek=Math.min(5,Math.ceil(today.getDate()/7));
+  function ord(m){ return m.year*12+m.num; }
+  function keyOf(m){ return m.year+"-"+m.num; }
+  var MONTHS=[], shown="", done={};
+  try{ done=JSON.parse(localStorage.getItem(CONFIG.store)||"{}"); }catch(e){ done={}; }
+  function save(){ try{ localStorage.setItem(CONFIG.store,JSON.stringify(done)); }catch(e){} }
+  function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];}); }
+  function count(m){ return Object.keys(m.weeks).reduce(function(n,w){return n+m.weeks[w].length;},0); }
+  var monthsEl=document.getElementById("months"), panel=document.getElementById("panel"), note=document.getElementById("note");
+
+  function render(months, selected){
+    MONTHS=mergeMonths(months);
+    monthsEl.innerHTML="";
+    MONTHS.forEach(function(m){
+      var b=document.createElement("button");
+      b.type="button"; b.id="tab-"+keyOf(m); b.setAttribute("role","tab");
+      var n=count(m);
+      b.innerHTML="<span>"+esc(t.months[m.num-1])+"</span><small>"+t.n(n)+"</small>"+(ord(m)===todayOrd?'<span class="now-dot" title="'+esc(t.current)+'"></span>':"");
+      b.addEventListener("click",function(){ show(keyOf(m)); });
+      monthsEl.appendChild(b);
+    });
+    var cur=MONTHS.filter(function(m){return ord(m)===todayOrd;})[0];
+    var has=MONTHS.some(function(m){return keyOf(m)===selected;});
+    show(has?selected:(cur?keyOf(cur):(MONTHS[0]?keyOf(MONTHS[0]):"")));
+  }
+  function show(key){
+    var m=MONTHS.filter(function(x){return keyOf(x)===key;})[0]||MONTHS[0];
+    if(!m){ panel.innerHTML='<div class="empty">'+t.noMonths+'</div>'; return; }
+    var k=keyOf(m); shown=k;
+    Array.prototype.forEach.call(monthsEl.querySelectorAll("button"),function(b){ b.setAttribute("aria-selected", b.id==="tab-"+k); });
+    var total=count(m);
+    var weeks=Object.keys(m.weeks).map(Number).sort(function(a,b){return a-b;});
+    var finished=weeks.reduce(function(n,w){ return n+m.weeks[w].filter(function(t){return done[k+"|"+t];}).length; },0);
+    var sub='';
+    var html='<div class="summary"><h2>'+esc(t.months[m.num-1])+sub+'</h2><span>'+(total?t.done(finished,total):'')+'</span></div>';
+    if(!weeks.length){ html+='<div class="empty">'+t.none+'</div>'; }
+    else{
+      html+='<div class="weeks">';
+      weeks.forEach(function(w){
+        var cls="week";
+        if(w>0){
+          if(ord(m)===todayOrd){ if(w===curWeek) cls+=" current"; else if(w<curWeek) cls+=" past"; }
+          else if(ord(m)<todayOrd) cls+=" past";
+        } else if(ord(m)<todayOrd) cls+=" past";
+        html+='<div class="'+cls+'"><div class="week-head">'+t.weeks[w]+(cls.indexOf("current")>-1?' <span class="pill">'+t.thisWeek+'</span>':'')+'</div>';
+        m.weeks[w].forEach(function(t,i){
+          var id=k+"|"+t;
+          html+='<label class="task'+(done[id]?' is-done':'')+'"><input type="checkbox" id="t-'+k+'-'+w+'-'+i+'" data-id="'+esc(id)+'"'+(done[id]?' checked':'')+'><p dir="auto">'+esc(t)+'</p></label>';
+        });
+        html+='</div>';
+      });
+      html+='</div>';
+    }
+    panel.innerHTML=html;
+    Array.prototype.forEach.call(panel.querySelectorAll("input[type=checkbox]"),function(cb){
+      cb.addEventListener("change",function(){ if(cb.checked) done[cb.dataset.id]=true; else delete done[cb.dataset.id]; save(); show(k); });
+    });
+  }
+
+  var M={
+    he:{load:"טוען את הלוח…",bad:"הקישור אינו שלם. בקשו ממי ששלח אותו להעתיק אותו שוב.",make:"יצירת לוח לבית הספר",
+      fail:"לא ניתן לפתוח את טבלת המשימות. בדקו את החיבור לאינטרנט ונסו שוב. אם זה נמשך, על בעל/ת הטבלה לוודא שהיא משותפת: «כל מי שיש לו את הקישור – צפייה».",retry:"ניסיון נוסף",doc:"לוח משימות – "},
+    ar:{load:"جارٍ تحميل الرزنامة…",bad:"الرابط غير مكتمل. اطلبوا ممن أرسله أن ينسخه من جديد.",make:"إنشاء رزنامة لمدرسة",
+      fail:"تعذّر فتح جدول المهام. تحققوا من الإنترنت وحاولوا مجددًا. إن استمر ذلك، على صاحب الجدول التأكد أنه مشارك: «أي شخص لديه الرابط – مُشاهد».",retry:"محاولة أخرى",doc:"رزنامة مهام – "},
+    en:{load:"Loading the calendar…",bad:"This link is incomplete. Ask whoever sent it to copy it again.",make:"Create a school calendar",
+      fail:"The task sheet could not be opened. Check your connection and try again. If it continues, the sheet's owner should check it is shared: \"Anyone with the link – Viewer\".",retry:"Try again",doc:"Staff calendar – "}
+  }[CONFIG.lang];
+  document.getElementById("yr").textContent=CONFIG.startYear+"-"+(CONFIG.startYear+1);
+  document.getElementById("sch").textContent=CONFIG.school;
+  if(CONFIG.school) document.title=M.doc+CONFIG.school;
+  function message(txt,btn){ monthsEl.innerHTML=""; panel.innerHTML='<div class="empty">'+esc(txt)+(btn||"")+'</div>'; }
+  function load(){
+    var saved=null; try{ saved=JSON.parse(localStorage.getItem(CONFIG.cache)||"null"); }catch(e){}
+    if(saved&&saved.length) render(saved,shown); else message(M.load);
+    Promise.all(CONFIG.sources.map(function(src){
+      return fetch(gvizUrl(src),{cache:"no-store"}).then(function(r){ if(!r.ok) throw new Error(r.status); return r.text(); })
+        .then(function(txt){ return monthsFromRows(parseCSV(txt), CONFIG.startYear); });
+    })).then(function(lists){
+      var all=[].concat.apply([],lists);
+      if(!all.length) throw new Error("empty");
+      render(all, shown); note.hidden=true;
+      try{ localStorage.setItem(CONFIG.cache,JSON.stringify(all)); }catch(e){}
+    }).catch(function(){
+      if(saved&&saved.length){ note.textContent=t.stale; note.hidden=false; return; }
+      message(M.fail,'<br><button type="button" id="again" class="again">'+esc(M.retry)+'</button>');
+      document.getElementById("again").addEventListener("click",load);
+    });
+  }
+  if(CONFIG.sources.length) load();
+  else message(M.bad,'<br><a class="again" href="https://munakanaanih-sys.github.io/Bilding_calendar/?lang='+CONFIG.lang+'">'+esc(M.make)+'</a>');
+})();
+</script>
+</body>
+</html>

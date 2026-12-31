@@ -201,8 +201,8 @@
     if (tl.guide) badges += '<span class="bd g">📘 ' + t("hasGuide") + "</span>";
     if (nEx) badges += '<span class="bd e">' + nEx + " " + t("examplesN") + "</span>";
     var acts = tl.extra
-      ? '<a class="btn main"' + ext(tl.url) + ">" + t("open") + "</a>"
-      : '<a class="btn main" href="#/tool/' + tl.id + '">' + t("explain") + '</a><a class="btn soft"' + ext(tl.url) + ">" + (tl.urlLabel ? esc(L(tl.urlLabel)) + " ↗" : t("open")) + "</a>";
+      ? '<a class="btn main"' + ext(openUrl(tl)) + ">" + t("open") + "</a>"
+      : '<a class="btn main" href="#/tool/' + tl.id + '">' + t("explain") + '</a><a class="btn soft"' + ext(openUrl(tl)) + ">" + (tl.urlLabel ? esc(L(tl.urlLabel)) + " ↗" : t("open")) + "</a>";
     return '<article class="card" style="--c:' + c.color + '">' +
       '<div class="card-h"><div class="ti">' + (tl.icon || "✨") + "</div><h3>" + esc(L(tl.name)) + "</h3></div>" +
       "<p>" + esc(L(tl.short)) + "</p>" +
@@ -298,6 +298,7 @@
     return "";
   }
 
+  function openUrl(tl) { return tl.urlLang ? tl.url + "?lang=" + lang : tl.url; }
   function renderTool(id) {
     var tl = tool(id);
     if (!tl) return renderNotFound();
@@ -336,7 +337,7 @@
 
     var side =
       '<div class="sticky">' +
-      '<div class="box opener"><a class="btn dark"' + ext(tl.url) + ">" + esc(openLabel) + " ↗</a>" +
+      '<div class="box opener"><a class="btn dark"' + ext(openUrl(tl)) + ">" + esc(openLabel) + " ↗</a>" +
         (tl.links || []).map(function (k) { return '<a class="btn ' + (k.style || "soft") + '"' + ext(L(k.url)) + ">" + (k.icon || "") + " " + esc(L(k.label)) + "</a>"; }).join("") +
         (tl.guide ? '<a class="btn soft"' + ext(typeof tl.guide === "string" ? tl.guide : L(tl.guide)) + ">📘 " + esc(tl.guideLabel ? L(tl.guideLabel) : t("guidePage")) + "</a>" : "") + "</div>" +
       '<div class="box"><h2>🎁 ' + t("youGet") + '</h2><ul class="gets">' + gets.map(function (g) { return "<li>" + esc(g) + "</li>"; }).join("") + "</ul></div>" +
@@ -353,7 +354,7 @@
         '<div class="tp-title"><div class="ti">' + (tl.icon || "✨") + "</div><h1>" + esc(L(tl.name)) + "</h1></div>" +
         '<p class="lead">' + esc(L(tl.short)) + "</p>" +
         '<span class="who">👥 ' + t("forWho") + " " + esc(L(tl.who)) + "</span>" +
-        '<div><a class="btn gold"' + ext(tl.url) + ">" + esc(openLabel) + " ↗</a></div>" +
+        '<div><a class="btn gold"' + ext(openUrl(tl)) + ">" + esc(openLabel) + " ↗</a></div>" +
       "</div></section>" +
       '<div class="wrap"><div class="tp-body"><div>' + main + "</div><aside>" + side + "</aside></div>" +
       '<nav class="pn"><a href="#/tool/' + prev.id + '"><small>' + t("prev") + "</small><b>" + esc(L(prev.name)) + '</b></a><a class="nx" href="#/tool/' + next.id + '"><small>' + t("next") + "</small><b>" + esc(L(next.name)) + "</b></a></nav></div></div>";
