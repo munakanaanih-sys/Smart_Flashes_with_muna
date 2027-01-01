@@ -6,6 +6,7 @@
   var T = {
     ar: {
       brand: "ومضات ذكية مع منى مصطفى",
+      homeTitle: "أدوات تقييم للمعلمين",
       navTools: "الأدوات", navAbout: "لمحة عني",
       heroSub: "أدوات ذكية للمعلمين ومركّزي التقييم: بناء امتحانات، تقييم بديل، تصحيح، وتحليل مسوحات وخطط تدخّل. لكل أداة شرح وخطوات وفيديو وأمثلة من الميدان.",
       startH: "من وين نبدأ؟", startP: "اختاروا دوركم، ونقترح عليكم الأدوات الأنسب للبداية.", startAll: "أو تصفّحوا كل الأدوات ↓", startClose: "إخفاء",
@@ -34,6 +35,7 @@
     },
     he: {
       brand: "הבזקים חכמים עם מונא מוסטפא",
+      homeTitle: "כלי הערכה למורים",
       navTools: "הכלים", navAbout: "מי אני?",
       heroSub: "כלים חכמים למורים ולרכזי הערכה: בניית מבחנים, הערכה חלופית, בדיקת מבחנים, וניתוח מיפויים ותוכניות התערבות. לכל כלי הסבר, שלבים, סרטון ודוגמאות מהשטח.",
       startH: "מאיפה מתחילים?", startP: "בחרו את התפקיד שלכם, ונציע את הכלים המתאימים להתחלה.", startAll: "או עיינו בכל הכלים ↓", startClose: "הסתרה",
@@ -62,6 +64,7 @@
     },
     en: {
       brand: "Smart Flashes with Muna Mustafa",
+      homeTitle: "Assessment tools for teachers",
       navTools: "Tools", navAbout: "About me",
       heroSub: "Smart tools for teachers and assessment coordinators: exam building, alternative assessment, grading, mapping analysis and intervention plans. Every tool has an explanation, steps, a video and real examples.",
       startH: "Where do I start?", startP: "Choose your role and we'll suggest the best tools to begin with.", startAll: "or browse all the tools ↓", startClose: "Hide",
@@ -180,6 +183,19 @@
   function ext(href) { return ' href="' + esc(href) + '" target="_blank" rel="noopener noreferrer"'; }
   var t = function (k) { return T[lang][k]; };
 
+  // ---------- العناوين ----------
+  // لكل صفحة عنوان ثابت يقرأه جوجل: tool/<id>/ بالعربية، he/tool/<id>/ بالعبرية، en/tool/<id>/ بالإنجليزية.
+  // الملفات الثابتة يبنيها build/build.js. الروابط القديمة (#/tool/<id>) والباركودات المطبوعة تبقى تعمل من الصفحة الرئيسية.
+  var ROOT = new URL(".", document.baseURI).pathname;
+  var PATH = location.pathname.indexOf(ROOT) === 0 ? location.pathname.slice(ROOT.length).replace(/(^|\/)index\.html$/, "$1") : "";
+  var pathLang = PATH ? (PATH.match(/^(he|en)(\/|$)/) || [])[1] || "ar" : null;
+  function url(r, l) { l = l || lang; return (l === "ar" ? "" : l + "/") + r || "./"; }
+  function current() { // الصفحة الحالية: "" أو "about/" أو "tool/<id>/"
+    var h = location.hash;
+    var r = !PATH && h.indexOf("#/") === 0 ? h.slice(2).replace(/[?&].*$/, "") : PATH.replace(/^(he|en)(\/|$)/, "");
+    return r && r.slice(-1) !== "/" ? r + "/" : r;
+  }
+
   // ---------- اللغة ----------
   function setLang(l, silent) {
     if (!T[l]) l = "ar";
@@ -188,6 +204,7 @@
     var h = document.documentElement;
     h.lang = l; h.dir = l === "en" ? "ltr" : "rtl";
     document.querySelectorAll("[data-t]").forEach(function (el) { el.textContent = t(el.getAttribute("data-t")); });
+    document.querySelectorAll("a[data-r]").forEach(function (a) { a.setAttribute("href", url(a.getAttribute("data-r"))); });
     document.querySelectorAll(".lang button").forEach(function (b) { b.classList.toggle("on", b.getAttribute("data-lang") === l); });
     if (!silent) route();
   }
@@ -202,7 +219,7 @@
     if (nEx) badges += '<span class="bd e">' + nEx + " " + t("examplesN") + "</span>";
     var acts = tl.extra
       ? '<a class="btn main"' + ext(openUrl(tl)) + ">" + t("open") + "</a>"
-      : '<a class="btn main" href="#/tool/' + tl.id + '">' + t("explain") + '</a><a class="btn soft"' + ext(openUrl(tl)) + ">" + (tl.urlLabel ? esc(L(tl.urlLabel)) + " ↗" : t("open")) + "</a>";
+      : '<a class="btn main" href="' + url("tool/" + tl.id + "/") + '">' + t("explain") + '</a><a class="btn soft"' + ext(openUrl(tl)) + ">" + (tl.urlLabel ? esc(L(tl.urlLabel)) + " ↗" : t("open")) + "</a>";
     return '<article class="card" style="--c:' + c.color + '">' +
       '<div class="card-h"><div class="ti">' + (tl.icon || "✨") + "</div><h3>" + esc(L(tl.name)) + "</h3></div>" +
       "<p>" + esc(L(tl.short)) + "</p>" +
@@ -228,7 +245,7 @@
         '<img class="logo" src="img/logo.png" alt="" width="132" height="132">' +
         "<h1>" + esc(t("brand")) + "</h1>" +
         '<p class="sub">' + esc(t("heroSub")) + "</p>" +
-        '<div class="cta"><a class="btn gold" href="#tools" data-scroll="tools">' + t("heroCta") + ' ↓</a><a class="btn line" href="#/about">' + t("heroAbout") + "</a></div>" +
+        '<div class="cta"><a class="btn gold" href="#tools" data-scroll="tools">' + t("heroCta") + ' ↓</a><a class="btn line" href="' + url("about/") + '">' + t("heroAbout") + "</a></div>" +
         '<div class="flow">' + flow + "</div>" +
       "</div></section>" +
       '<div class="wrap filter" id="tools"><div class="filter-in">' +
@@ -238,7 +255,7 @@
         t("roles").map(function (r) { return '<button type="button" class="role' + (role === r[0] ? " on" : "") + '" data-role="' + r[0] + '"><i>' + r[1] + "</i><b>" + esc(r[2]) + "</b><span>" + esc(r[3]) + "</span></button>"; }).join("") +
       '</div><div id="roleTools"></div></section></div>' +
       '<div class="wrap" id="cats"></div>' +
-      '<div class="wrap"><section class="teaser"><img src="' + PHOTO + '" alt="" loading="lazy" onerror="this.src=\'img/logo.png\'"><div><h2>' + esc(t("teaserH")) + "</h2><p>" + esc(t("teaserP")) + '</p><a class="btn gold" href="#/about">' + t("teaserBtn") + "</a></div></section></div>";
+      '<div class="wrap"><section class="teaser"><img src="' + PHOTO + '" alt="" loading="lazy" onerror="this.src=\'img/logo.png\'"><div><h2>' + esc(t("teaserH")) + "</h2><p>" + esc(t("teaserP")) + '</p><a class="btn gold" href="' + url("about/") + '">' + t("teaserBtn") + "</a></div></section></div>";
     renderCats();
     renderRole();
     app.querySelectorAll(".role").forEach(function (b) {
@@ -311,7 +328,7 @@
     var tips = (tl.tips && (tl.tips[lang] || tl.tips.ar)) || [];
     var top;
     var galBox = gal.length ? '<div class="box"><h2>👀 ' + t("see") + (tl.video ? "" : ' <span class="soonpill">' + t("vidSoonPill") + '</span>') + '</h2><div class="gallery' + (gal.length === 1 ? " one" : "") + '">' +
-      gal.map(function (g) { return '<figure><img src="' + esc(g.src) + '" alt="" loading="lazy">' + (g.cap ? "<figcaption>" + esc(g.cap) + "</figcaption>" : "") + "</figure>"; }).join("") + "</div></div>" : "";
+      gal.map(function (g) { return '<figure><img src="' + esc(g.src) + '" alt="' + esc(g.cap || L(tl.name)) + '" loading="lazy">' + (g.cap ? "<figcaption>" + esc(g.cap) + "</figcaption>" : "") + "</figure>"; }).join("") + "</div></div>" : "";
     if (tl.video) top = '<div class="box"><h2>🎬 ' + t("video") + "</h2>" + videoHTML(tl.video) + "</div>" + (tl.gallery ? galBox : "");
     else top = galBox;
     if (!tl.video) shots = [];
@@ -341,23 +358,23 @@
         (tl.links || []).map(function (k) { return '<a class="btn ' + (k.style || "soft") + '"' + ext(L(k.url)) + ">" + (k.icon || "") + " " + esc(L(k.label)) + "</a>"; }).join("") +
         (tl.guide ? '<a class="btn soft"' + ext(typeof tl.guide === "string" ? tl.guide : L(tl.guide)) + ">📘 " + esc(tl.guideLabel ? L(tl.guideLabel) : t("guidePage")) + "</a>" : "") + "</div>" +
       '<div class="box"><h2>🎁 ' + t("youGet") + '</h2><ul class="gets">' + gets.map(function (g) { return "<li>" + esc(g) + "</li>"; }).join("") + "</ul></div>" +
-      (shots.length ? '<div class="box"><h2>🖼️ ' + t("shots") + '</h2><div class="shots">' + shots.map(function (s) { return '<img src="' + esc(s) + '" alt="" loading="lazy">'; }).join("") + "</div></div>" : "") +
-      (tl.related ? tl.related.map(tool).filter(Boolean).map(function (r) { return '<a class="box relbox" href="#/tool/' + r.id + '"><small>🔗 ' + t("related") + "</small><b>" + (r.icon || "") + " " + esc(L(r.name)) + "</b><span>" + esc(L(r.short)) + "</span></a>"; }).join("") : "") +
-      '<div class="box qrbox"><h2>📱 ' + t("qrH") + '</h2><img src="img/qr/' + tl.id + '.svg" alt="QR" width="180" height="180" onerror="this.parentNode.remove()"><p>' + t("qrP") + '</p><a class="btn soft" href="img/qr/' + tl.id + '.png" download="qr-' + tl.id + '.png">⬇ ' + t("qrDl") + '</a><a class="lnk" href="#/qr">' + t("qrAll") + "</a></div>" +
+      (shots.length ? '<div class="box"><h2>🖼️ ' + t("shots") + '</h2><div class="shots">' + shots.map(function (s) { return '<img src="' + esc(s) + '" alt="' + esc(L(tl.name)) + '" loading="lazy">'; }).join("") + "</div></div>" : "") +
+      (tl.related ? tl.related.map(tool).filter(Boolean).map(function (r) { return '<a class="box relbox" href="' + url("tool/" + r.id + "/") + '"><small>🔗 ' + t("related") + "</small><b>" + (r.icon || "") + " " + esc(L(r.name)) + "</b><span>" + esc(L(r.short)) + "</span></a>"; }).join("") : "") +
+      '<div class="box qrbox"><h2>📱 ' + t("qrH") + '</h2><img src="img/qr/' + tl.id + '.svg" alt="QR" width="180" height="180" onerror="this.parentNode.remove()"><p>' + t("qrP") + '</p><a class="btn soft" href="img/qr/' + tl.id + '.png" download="qr-' + tl.id + '.png">⬇ ' + t("qrDl") + '</a><a class="lnk" href="' + url("qr/") + '">' + t("qrAll") + "</a></div>" +
       '<div class="box" style="background:#fffaf0"><p style="margin:0;font-size:14.5px;color:var(--muted)">🔒 ' + t("remember") + "</p></div>" +
       "</div>";
 
     app.innerHTML =
       '<div class="tool-page" style="--c:' + c.color + '">' +
       '<section class="tp-head"><div class="wrap">' +
-        '<div class="crumb"><a href="#/">' + t("home") + "</a><span>›</span><a href=\"#/\" data-cat=\"" + c.id + '">' + esc(L(c.name)) + "</a></div>" +
+        '<div class="crumb"><a href="' + url("") + '">' + t("home") + "</a><span>›</span><a href=\"" + url("") + "#cat-" + c.id + '">' + esc(L(c.name)) + "</a></div>" +
         '<div class="tp-title"><div class="ti">' + (tl.icon || "✨") + "</div><h1>" + esc(L(tl.name)) + "</h1></div>" +
         '<p class="lead">' + esc(L(tl.short)) + "</p>" +
         '<span class="who">👥 ' + t("forWho") + " " + esc(L(tl.who)) + "</span>" +
         '<div><a class="btn gold"' + ext(openUrl(tl)) + ">" + esc(openLabel) + " ↗</a></div>" +
       "</div></section>" +
       '<div class="wrap"><div class="tp-body"><div>' + main + "</div><aside>" + side + "</aside></div>" +
-      '<nav class="pn"><a href="#/tool/' + prev.id + '"><small>' + t("prev") + "</small><b>" + esc(L(prev.name)) + '</b></a><a class="nx" href="#/tool/' + next.id + '"><small>' + t("next") + "</small><b>" + esc(L(next.name)) + "</b></a></nav></div></div>";
+      '<nav class="pn"><a href="' + url("tool/" + prev.id + "/") + '"><small>' + t("prev") + "</small><b>" + esc(L(prev.name)) + '</b></a><a class="nx" href="' + url("tool/" + next.id + "/") + '"><small>' + t("next") + "</small><b>" + esc(L(next.name)) + "</b></a></nav></div></div>";
 
     [["copyBtn", "ptext"], ["copyBtn2", "ptext2"]].forEach(function (pr) {
     var cb = document.getElementById(pr[0]);
@@ -374,8 +391,6 @@
         d.addEventListener("click", function () { d.remove(); }); document.body.appendChild(d);
       });
     });
-    var cr = app.querySelector(".crumb [data-cat]");
-    cr.addEventListener("click", function () { catFilter = cr.getAttribute("data-cat"); });
   }
 
   // ---------- لمحة عني ----------
@@ -384,9 +399,9 @@
     var n = TOOLS.length + extraTools.length;
     app.innerHTML =
       '<div class="ab-page">' +
-      '<section class="ab-hero"><div class="wrap"><img class="ph" src="' + PHOTO + '" alt="" onerror="this.src=\'img/logo.png\'">' +
+      '<section class="ab-hero"><div class="wrap"><img class="ph" src="' + PHOTO + '" alt="' + esc(A.name) + '" onerror="this.src=\'img/logo.png\'">' +
         '<div class="tx"><div class="k">' + esc(A.kicker) + "</div><h1>" + esc(A.name) + '</h1><p style="color:var(--gold2);font-weight:600;margin-bottom:10px">' + esc(A.role) + "</p><p>" + esc(A.intro) + "</p>" +
-        '<div class="cta" style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn gold"' + ext(CONTACT.wa) + ">💬 " + esc(A.wa) + '</a><a class="btn line" href="#/">' + esc(A.toTools) + "</a></div></div>" +
+        '<div class="cta" style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn gold"' + ext(CONTACT.wa) + ">💬 " + esc(A.wa) + '</a><a class="btn line" href="' + url("") + '">' + esc(A.toTools) + "</a></div></div>" +
       "</div></section>" +
       '<div class="wrap">' +
         '<div class="stats">' + A.stats.map(function (s) { return '<div class="stat"><b>' + esc(s[0].replace("{n}", n)) + "</b><span>" + esc(s[1]) + "</span></div>"; }).join("") + "</div>" +
@@ -453,24 +468,26 @@
   }
 
   function renderNotFound() {
-    app.innerHTML = '<div class="wrap" style="text-align:center;padding:80px 20px"><h1>' + t("notFound") + '</h1><a class="btn dark" href="#/">' + t("back") + "</a></div>";
+    app.innerHTML = '<div class="wrap" style="text-align:center;padding:80px 20px"><h1>' + t("notFound") + '</h1><a class="btn dark" href="' + url("") + '">' + t("back") + "</a></div>";
   }
 
   // ---------- التوجيه ----------
   function route() {
-    var h = location.hash || "#/";
-    var m;
-    document.querySelectorAll(".nav a").forEach(function (a) { a.classList.toggle("on", a.getAttribute("href") === (h.indexOf("#/about") === 0 ? "#/about" : "#/")); });
-    if ((m = h.match(/^#\/tool\/([\w-]+)/))) { renderTool(m[1]); window.scrollTo(0, 0); }
-    else if (h.indexOf("#/qr") === 0) { renderQR(); window.scrollTo(0, 0); }
-    else if (h.indexOf("#/terms") === 0) { renderTerms(); window.scrollTo(0, 0); }
-    else if (h.indexOf("#/about") === 0) { renderAbout(); window.scrollTo(0, 0); }
-    else if (h === "#/" || h === "#" || h === "" || h === "#tools") {
+    var r = current(), m = r.match(/^tool\/([\w-]+)\/$/), tl = m ? tool(m[1]) : null, name = "", desc = t("heroSub");
+    document.querySelectorAll(".nav a").forEach(function (a) { a.classList.toggle("on", a.getAttribute("data-r") === (r === "about/" ? r : "")); });
+    if (m) { renderTool(m[1]); if (tl) { name = L(tl.name); desc = L(tl.short); } else name = t("notFound"); }
+    else if (r === "qr/") { renderQR(); name = t("qrPageH"); desc = t("qrPageP"); }
+    else if (r === "terms/") { renderTerms(); name = t("termsLink"); desc = TERMS[lang].intro; }
+    else if (r === "about/") { renderAbout(); name = ABOUT[lang].kicker + ": " + ABOUT[lang].name; desc = ABOUT[lang].role; }
+    else if (r === "") {
+      var hc = (location.hash.match(/^#cat-(\w+)$/) || [])[1];
+      if (hc && cat(hc)) catFilter = hc;
       renderHome();
-      if (catFilter !== "all" || h === "#tools") { var el = document.getElementById("tools"); if (el) el.scrollIntoView(); }
-    } else renderNotFound();
-    var tl = (m && tool(m[1])) || null;
-    document.title = tl ? L(tl.name) + " | " + t("brand") : h.indexOf("#/terms") === 0 ? t("termsLink") + " | " + t("brand") : t("brand");
+      if (catFilter !== "all" || location.hash === "#tools") { var el = document.getElementById("tools"); if (el) el.scrollIntoView(); }
+    } else { renderNotFound(); name = t("notFound"); }
+    if (location.hash.indexOf("#/") === 0 && r) window.scrollTo(0, 0);
+    document.title = name ? name + " | " + t("brand") : t("brand") + " | " + t("homeTitle");
+    window.SF_PAGE = { title: document.title, desc: desc, name: name, cat: tl ? L(cat(tl.cat).name) : "" }; // يستعملها build/build.js
   }
 
   // ---------- أدوات جديدة من جدول Google Sheets ----------
@@ -491,16 +508,21 @@
         extraTools.push({ id: "x" + i, extra: true, cat: "other", icon: "✨", url: url,
           name: { ar: g(0), he: g(1) || g(0), en: g(2) || g(0) }, short: { ar: g(3), he: g(4) || g(3), en: g(5) || g(3) } });
       });
-      if (extraTools.length) route();
+      if (extraTools.length && /^(about\/)?$/.test(current())) route();
     }).catch(function () { /* الموقع يعمل بدون الجدول */ });
   }
 
   // ---------- تشغيل ----------
-  document.querySelectorAll(".lang button").forEach(function (b) { b.addEventListener("click", function () { setLang(b.getAttribute("data-lang")); }); });
+  document.querySelectorAll(".lang button").forEach(function (b) { b.addEventListener("click", function () {
+    var l = b.getAttribute("data-lang");
+    try { localStorage.setItem("sf-lang", l); } catch (e) {}
+    location.href = new URL(url(current(), l), document.baseURI).href;
+  }); });
   window.addEventListener("hashchange", route);
   var qp = (location.search.match(/[?&]lang=(ar|he|en)/) || [])[1];
   var saved = null; try { saved = localStorage.getItem("sf-lang"); } catch (e) {}
-  setLang(qp || saved || "ar", true);
+  setLang(pathLang || qp || saved || "ar", true);
   route();
+  document.documentElement.classList.remove("wait");
   loadSheet();
 })();

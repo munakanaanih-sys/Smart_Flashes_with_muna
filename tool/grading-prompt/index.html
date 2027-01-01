@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<base href="../../">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="author" content="منى مصطفى · Muna Mustafa">
+<meta name="copyright" content="© 2026 Muna Mustafa. All rights reserved.">
+<!--seo: يكتبه build/build.js-->
+<title>برومبت التصحيح السريع بالقلم الأخضر | ومضات ذكية مع منى مصطفى</title>
+<meta name="description" content="برومبت واحد: ترفقون أوراق الطلاب، فيعيد Claude ملف PDF مصحّحًا بالأخضر فيه علامة كل سؤال وملاحظات وعلامة نهائية.">
+<link rel="canonical" href="https://smartflashes-muna.com/tool/grading-prompt/">
+<link rel="alternate" hreflang="ar" href="https://smartflashes-muna.com/tool/grading-prompt/">
+<link rel="alternate" hreflang="he" href="https://smartflashes-muna.com/he/tool/grading-prompt/">
+<link rel="alternate" hreflang="en" href="https://smartflashes-muna.com/en/tool/grading-prompt/">
+<link rel="alternate" hreflang="x-default" href="https://smartflashes-muna.com/tool/grading-prompt/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ومضات ذكية مع منى مصطفى","item":"https://smartflashes-muna.com/"},{"@type":"ListItem","position":2,"name":"برومبت التصحيح السريع بالقلم الأخضر","item":"https://smartflashes-muna.com/tool/grading-prompt/"}]}</script>
+<meta property="og:title" content="برومبت التصحيح السريع بالقلم الأخضر | ومضات ذكية مع منى مصطفى">
+<meta property="og:description" content="برومبت واحد: ترفقون أوراق الطلاب، فيعيد Claude ملف PDF مصحّحًا بالأخضر فيه علامة كل سؤال وملاحظات وعلامة نهائية.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://smartflashes-muna.com/tool/grading-prompt/">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:image" content="https://smartflashes-muna.com/img/logo.png">
+<meta name="twitter:card" content="summary">
+<!--/seo-->
+<link rel="icon" href="img/logo.png">
+<link rel="apple-touch-icon" href="img/logo.png">
+<link rel="manifest" href="manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Rubik:wght@400;500;700;900&family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>/* لا تُظهر العربية للحظة لمن اختار لغة أخرى أو فتح رابطًا قديمًا (#/...) */
+(function(){var s;try{s=localStorage.getItem("sf-lang")}catch(e){}
+if(!document.querySelector("base")&&(location.hash.indexOf("#/")===0||/[?&]lang=(he|en)/.test(location.search)||(s&&s!="ar"))){var h=document.documentElement;h.classList.add("wait");setTimeout(function(){h.classList.remove("wait")},2500)}})();</script>
+<style>.wait body{visibility:hidden}</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" data-r="" href="./" aria-label="home">
+      <img src="img/logo.png" alt="" width="40" height="40">
+      <span data-t="brand">ومضات ذكية مع منى مصطفى</span>
+    </a>
+    <nav class="nav">
+      <a data-r="" href="./" data-t="navTools" class="on">الأدوات</a>
+      <a data-r="about/" href="about/" data-t="navAbout">لمحة عني</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button data-lang="ar" class="on">ع</button>
+      <button data-lang="he">עב</button>
+      <button data-lang="en">En</button>
+    </div>
+  </div>
+</header>
+
+<main id="app"><!--app--><div class="tool-page" style="--c:#b0413e"><section class="tp-head"><div class="wrap"><div class="crumb"><a href="./">الرئيسية</a><span>›</span><a href="./#cat-grade">التصحيح</a></div><div class="tp-title"><div class="ti">🟢</div><h1>برومبت التصحيح السريع بالقلم الأخضر</h1></div><p class="lead">برومبت واحد: ترفقون أوراق الطلاب، فيعيد Claude ملف PDF مصحّحًا بالأخضر فيه علامة كل سؤال وملاحظات وعلامة نهائية.</p><span class="who">👥 لمن؟ المعلمون في كل المواضيع</span><div><a class="btn gold" href="https://claude.ai/new" target="_blank" rel="noopener noreferrer">افتحوا Claude ↗</a></div></div></section><div class="wrap"><div class="tp-body"><div><div class="box"><h2>🎬 فيديو إرشادي</h2><div class="video"><video controls="" preload="metadata" src="files/grading-prompt-video-ar.mp4"></video></div></div><div class="box"><h2>💡 ما هذه الأداة؟</h2><p style="margin:0">للتصحيح السريع بدون منصة. على صور ورقة الطالب نفسها: علامة لكل بند داخل دائرة خضراء مع ✓ أو ✗، ملاحظة قصيرة عند كل علامة منقوصة فيها الإجابة الصحيحة، الإجابة الصحيحة مكان كل بند متروك، وفي الصفحة الأولى العلامة النهائية وجدول علامات وجملة تشجيع. في المحادثة يكتب Claude ملخّصًا بالعلامات وأسباب الخصم. لتصحيح صف كامل بخصوصية تامة استعملوا «مرافق تصحيح الامتحانات».</p></div><div class="box"><h2>🪜 خطوات الاستعمال <span class="n">5</span></h2><ol class="steps"><li>انسخوا البرومبت من هذه الصفحة.</li><li>عدّلوا ما بين الأقواس المربّعة: المادة والصف.</li><li>افتحوا محادثة جديدة مع Claude والصقوا البرومبت.</li><li>أرفقوا نموذج الإجابة إن وُجد، ثم صور أوراق الطلاب بالترتيب أو ملف PDF.</li><li>راجعوا العلامات قبل اعتمادها، خصوصًا البنود التي لم يستطع Claude قراءتها.</li></ol></div><div class="box prompt"><h2>✍️ البرومبت</h2><pre id="ptext" class="rtl">أنت معلّم/ة [المادة] ذو خبرة، وتصحّح امتحانات الطلاب بدقّة وإنصاف.
+ 
+ما سأعطيك إيّاه:
+- نموذج الإجابة أو ورقة الامتحان الفارغة (إن وُجدت). إن لم أرفقها، حلّ الامتحان أنت أولًا وابنِ نموذج إجابة قبل التصحيح.
+- ورقة أو أكثر محلولة من الطلاب: صور أو ملف PDF.
+ 
+خطوات العمل:
+1. اقرأ كل صفحة بعناية، بما فيها خط اليد والشطب والرسوم. إذا لم تستطع قراءة إجابة بثقة، اذكر ذلك ولا تخمّن.
+2. صحّح كل سؤال وكل بند حسب العلامة المكتوبة بجانبه في الورقة:
+- أعطِ العلامة الكاملة للإجابة الصحيحة حتى لو اختلفت صياغتها عن النموذج.
+- في المسائل الحسابية وزّع العلامة على: القانون، التعويض، النتيجة مع الوحدة. أعطِ علامة جزئية على الخطوات الصحيحة حتى لو كانت النتيجة خاطئة.
+- في أسئلة التعليل اخصم إذا كان التعليل ناقصًا أو غير دقيق علميًا، حتى لو كان الجواب النهائي صحيحًا.
+- البند المتروك فارغًا علامته صفر.
+- لا تُعطِ أنصاف علامات إلا إذا كانت العلامة الأصلية تسمح بذلك.
+3. أنشئ ملف PDF مصحّح فوق صور ورقة الطالب نفسها، بقلم أخضر:
+- علامة البند داخل دائرة خضراء بجانب كل سؤال وبند (مثل 3/4)، في مكان فارغ لا يغطّي كتابة الطالب ولا نص السؤال.
+- ✓ بجانب الإجابات الصحيحة و ✗ بجانب الخاطئة.
+- عند كل علامة منقوصة: ملاحظة قصيرة بالأخضر تبيّن الخطأ والإجابة الصحيحة وكم خُصم، مثل (−1).
+- إذا ترك الطالب بندًا فارغًا، اكتب الإجابة الصحيحة في مكانه.
+- في الصفحة الأولى: العلامة النهائية داخل دائرة في خانة "العلامة النهائية"، ومربّع "تقييم المعلّم" فيه جدول بعلامة كل سؤال، ومجموع كل قسم، والعلامة الكلية، وجملة تشجيع قصيرة مع نصيحة للتحسين.
+4. بعد إنشاء الملف افتح كل صفحة وتأكّد أنه لا يوجد تداخل بين التصحيح وكتابة الطالب، وأن مجموع العلامات صحيح حسابيًا.
+5. اسم الملف: تصحيح_[رقم الامتحان]_[العلامة].pdf. إذا كانت هناك عدّة أوراق طلاب، أنشئ ملفًا لكل رقم امتحان. لا تكتب اسم أي طالب في الملفات أو في ردّك، حتى لو ظهر على الورقة.
+ 
+في ردّك في المحادثة اكتب فقط:
+- العلامة النهائية لكل رقم امتحان.
+- قائمة قصيرة بالبنود التي خُصمت منها علامات وسبب الخصم.
+- أي ملاحظة لي كمعلّمة: خطأ في نص الامتحان، أو رسم غير واضح في الطباعة، أو إجابة لم تستطع قراءتها.
+ 
+اكتب كل الملاحظات بالعربية، وبلغة يفهمها طالب في [الصف].</pre><button class="btn dark" id="copyBtn" type="button">نسخ البرومبت</button></div><div class="box"><h2>🗂️ أمثلة لأعمال أُنجزت بالأداة <span class="n">2</span></h2><ul class="ex"><li><a href="files/grading-prompt-guide.docx" target="_blank" rel="noopener noreferrer"><span class="k">W</span><span><span class="t">دليل استخدام برومبت التصحيح <i class="lg lg-ar">عربي</i></span><span class="d">خطوة بخطوة، حفظ البرومبت في مشروع، ونصائح للتصوير</span></span></a></li><li><a href="files/grading-prompt-guide-he.docx" target="_blank" rel="noopener noreferrer"><span class="k">W</span><span><span class="t">دليل استخدام برومبت التصحيح بالعبرية <i class="lg lg-he">עברית</i></span><span class="d">الخطوات والنصائح والبرومبت العبري الجاهز للنسخ</span></span></a></li></ul></div></div><aside><div class="sticky"><div class="box opener"><a class="btn dark" href="https://claude.ai/new" target="_blank" rel="noopener noreferrer">افتحوا Claude ↗</a><a class="btn soft" href="files/grading-prompt-user-guide-ar.pdf" target="_blank" rel="noopener noreferrer">📘 صفحة الإرشاد الكاملة</a></div><div class="box"><h2>🎁 ماذا تحصلون؟</h2><ul class="gets"><li>ملف PDF مصحّح لكل طالب</li><li>علامة لكل سؤال وملاحظات تصحيح</li><li>ملخّص بالعلامات وأسباب الخصم</li></ul></div><div class="box" style="background:#fffaf0"><p style="margin:0;font-size:14.5px;color:var(--muted)">🔒 تذكير: الأداة تنظّم التفكير وتوفّر الوقت، والمنتج يُراجَع دائمًا قبل وصوله للطلاب. لا تُدخلوا أسماء طلاب في أي أداة ذكاء اصطناعي.</p></div></div></aside></div><nav class="pn"><a href="tool/grading/"><small>الأداة السابقة</small><b>مرافق تصحيح الامتحانات</b></a><a class="nx" href="tool/mapping/"><small>الأداة التالية</small><b>منصة المرافق للمسح الصفي</b></a></nav></div></div><!--/app--></main>
+
+<footer class="foot">
+  <img src="img/logo.png" alt="" width="34" height="34">
+  <div>
+    <b data-t="brand">ومضات ذكية مع منى مصطفى</b>
+    <span data-t="footLine">أدوات للمعلمين ومركّزي التقييم · القرار دائمًا للمعلم</span>
+    <a data-r="qr/" href="qr/" data-t="qrAll" style="display:block;color:#e3b44c;font-size:13px">كل رموز QR للطباعة</a>
+    <span style="display:block;font-size:13px;margin-top:4px"><span data-t="rights">© 2026 منى مصطفى · جميع الحقوق محفوظة</span> · <a data-r="terms/" href="terms/" data-t="termsLink" style="color:#e3b44c">شروط الاستخدام</a></span>
+  </div>
+</footer>
+
+<script src="tools.js"></script>
+<script src="app.js"></script>
+<script>/* ومضات ذكية: عدّ كل صفحة في الموقع (بدون تفريق بين اللغات) */
+(function(){function p(){var h=location.hash;h=h.indexOf("#/")===0?h.slice(2):"";return location.pathname.replace(/^\/(he|en)(?=\/)/,"").replace(/\/(index\.html)?$/,"")+(h?"/"+h:"")||"/";}
+var last="";function c(){var x=p();if(x==last||!window.goatcounter||!window.goatcounter.count)return;last=x;window.goatcounter.count({path:x});}
+window.addEventListener("hashchange",c);window.addEventListener("load",function(){var i=0,t=setInterval(function(){c();if(last||++i>20)clearInterval(t);},250);});})();</script>
+<script data-goatcounter="https://wamadat.goatcounter.com/count" data-goatcounter-settings='{"no_onload":true}' async src="//gc.zgo.at/count.js"></script>
+<script>/* ومضات ذكية: عداد زيارات عام */
+(function(){var MIN=100,show=location.hash=="#count"||/[?&]count\b/.test(location.search);
+fetch("https://wamadat.goatcounter.com/counter/TOTAL.json").then(function(r){return r.ok?r.json():null}).then(function(d){
+if(!d)return;var n=parseInt(String(d.count).replace(/[^0-9]/g,""),10)||0;if(n<MIN&&!show)return;
+var r=n>=MIN?Math.floor(n/10)*10:n,el=document.createElement("div");el.id="wm-visits";
+el.style.cssText="background:#12324a;color:#fff;text-align:center;padding:7px 12px;font-weight:600;font-size:15px;line-height:1.4;font-family:inherit;position:relative;z-index:50";
+function t(){var l=(document.documentElement.lang||"ar").slice(0,2),f=r.toLocaleString("en-US"),m=n>=MIN,b="<b style='color:#f2a541'>"+f+"</b>";
+el.dir=l=="en"?"ltr":"rtl";
+el.innerHTML="✨ "+(l=="he"?(m?"יותר מ־":"")+b+" כניסות לפלטפורמות הבזקים חכמים":l=="en"?(m?"Over ":"")+b+" visits to Smart Flashes platforms":(m?"أكثر من ":"")+b+" زيارة لمنصات ومضات ذكية");}
+t();document.body.insertBefore(el,document.body.firstChild);
+new MutationObserver(t).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
+}).catch(function(){});})();</script>
+</body>
+</html>

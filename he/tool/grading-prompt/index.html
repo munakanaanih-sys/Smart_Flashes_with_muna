@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<base href="../../../">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="author" content="منى مصطفى · Muna Mustafa">
+<meta name="copyright" content="© 2026 Muna Mustafa. All rights reserved.">
+<!--seo: يكتبه build/build.js-->
+<title>פרומפט בדיקה מהירה בעט ירוק | הבזקים חכמים עם מונא מוסטפא</title>
+<meta name="description" content="פרומפט אחד: מצרפים את דפי התלמידים, ו-Claude מחזיר PDF בדוק בירוק עם ציון לכל שאלה, הערות וציון סופי.">
+<link rel="canonical" href="https://smartflashes-muna.com/he/tool/grading-prompt/">
+<link rel="alternate" hreflang="ar" href="https://smartflashes-muna.com/tool/grading-prompt/">
+<link rel="alternate" hreflang="he" href="https://smartflashes-muna.com/he/tool/grading-prompt/">
+<link rel="alternate" hreflang="en" href="https://smartflashes-muna.com/en/tool/grading-prompt/">
+<link rel="alternate" hreflang="x-default" href="https://smartflashes-muna.com/tool/grading-prompt/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"הבזקים חכמים עם מונא מוסטפא","item":"https://smartflashes-muna.com/he/"},{"@type":"ListItem","position":2,"name":"פרומפט בדיקה מהירה בעט ירוק","item":"https://smartflashes-muna.com/he/tool/grading-prompt/"}]}</script>
+<meta property="og:title" content="פרומפט בדיקה מהירה בעט ירוק | הבזקים חכמים עם מונא מוסטפא">
+<meta property="og:description" content="פרומפט אחד: מצרפים את דפי התלמידים, ו-Claude מחזיר PDF בדוק בירוק עם ציון לכל שאלה, הערות וציון סופי.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://smartflashes-muna.com/he/tool/grading-prompt/">
+<meta property="og:locale" content="he_IL">
+<meta property="og:image" content="https://smartflashes-muna.com/img/logo.png">
+<meta name="twitter:card" content="summary">
+<!--/seo-->
+<link rel="icon" href="img/logo.png">
+<link rel="apple-touch-icon" href="img/logo.png">
+<link rel="manifest" href="manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Rubik:wght@400;500;700;900&family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>/* لا تُظهر العربية للحظة لمن اختار لغة أخرى أو فتح رابطًا قديمًا (#/...) */
+(function(){var s;try{s=localStorage.getItem("sf-lang")}catch(e){}
+if(!document.querySelector("base")&&(location.hash.indexOf("#/")===0||/[?&]lang=(he|en)/.test(location.search)||(s&&s!="ar"))){var h=document.documentElement;h.classList.add("wait");setTimeout(function(){h.classList.remove("wait")},2500)}})();</script>
+<style>.wait body{visibility:hidden}</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" data-r="" href="he/" aria-label="home">
+      <img src="img/logo.png" alt="" width="40" height="40">
+      <span data-t="brand">הבזקים חכמים עם מונא מוסטפא</span>
+    </a>
+    <nav class="nav">
+      <a data-r="" href="he/" data-t="navTools" class="on">הכלים</a>
+      <a data-r="about/" href="he/about/" data-t="navAbout">מי אני?</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button data-lang="ar" class="">ع</button>
+      <button data-lang="he" class="on">עב</button>
+      <button data-lang="en">En</button>
+    </div>
+  </div>
+</header>
+
+<main id="app"><!--app--><div class="tool-page" style="--c:#b0413e"><section class="tp-head"><div class="wrap"><div class="crumb"><a href="he/">דף הבית</a><span>›</span><a href="he/#cat-grade">בדיקת מבחנים</a></div><div class="tp-title"><div class="ti">🟢</div><h1>פרומפט בדיקה מהירה בעט ירוק</h1></div><p class="lead">פרומפט אחד: מצרפים את דפי התלמידים, ו-Claude מחזיר PDF בדוק בירוק עם ציון לכל שאלה, הערות וציון סופי.</p><span class="who">👥 למי? מורים בכל המקצועות</span><div><a class="btn gold" href="https://claude.ai/new" target="_blank" rel="noopener noreferrer">פתחו את Claude ↗</a></div></div></section><div class="wrap"><div class="tp-body"><div><div class="box"><h2>🎬 סרטון הדרכה</h2><div class="video"><video controls="" preload="metadata" src="files/grading-prompt-video-he.mp4"></video></div></div><div class="box"><h2>💡 מה הכלי עושה?</h2><p style="margin:0">לבדיקה מהירה בלי פלטפורמה. על צילומי הדף של התלמיד עצמו: ציון לכל סעיף בעיגול ירוק עם ✓ או ✗, הערה קצרה ליד כל ציון חסר עם התשובה הנכונה, התשובה הנכונה במקום כל סעיף שנשאר ריק, ובעמוד הראשון הציון הסופי, טבלת ציונים ומשפט עידוד. בשיחה Claude כותב סיכום של הציונים וסיבות ההורדה. לבדיקת כיתה שלמה בפרטיות מלאה השתמשו ב״מלווה בדיקת מבחנים״.</p></div><div class="box"><h2>🪜 שלבי העבודה <span class="n">5</span></h2><ol class="steps"><li>העתיקו את הפרומפט מהעמוד הזה.</li><li>עדכנו את מה שבסוגריים המרובעים: מקצוע וכיתה.</li><li>פתחו שיחה חדשה עם Claude והדביקו את הפרומפט.</li><li>צרפו מחוון אם יש, ואחריו צילומי דפי התלמידים לפי הסדר או קובץ PDF.</li><li>בדקו את הציונים לפני שמאשרים, בעיקר סעיפים ש-Claude לא הצליח לקרוא.</li></ol></div><div class="box prompt"><h2>✍️ הפרומפט</h2><pre id="ptext" class="rtl">את/ה מורה מנוסה ל[מקצוע], ובודק/ת מבחנים של תלמידים בדייקנות ובהגינות.
+ 
+מה אצרף לך:
+- מחוון או טופס המבחן הריק (אם יש). אם לא צירפתי, פתור/פתרי את המבחן קודם ובנה/י מחוון לפני הבדיקה.
+- דף אחד או יותר של תלמידים שפתרו את המבחן: תמונות או קובץ PDF.
+ 
+שלבי העבודה:
+1. קרא/י כל עמוד בעיון, כולל כתב יד, מחיקות ושרטוטים. אם אינך יכול/ה לקרוא תשובה בביטחון, ציין/צייני זאת ואל תנחש/י.
+2. בדוק/בדקי כל שאלה וכל סעיף לפי הניקוד הכתוב לידם בדף:
+- תן/י ניקוד מלא לתשובה נכונה גם אם הניסוח שונה מהמחוון.
+- בשאלות חישוב חלק/י את הניקוד בין: הנוסחה, ההצבה, התוצאה עם יחידות. תן/י ניקוד חלקי על שלבים נכונים גם אם התוצאה שגויה.
+- בשאלות הנמקה הורד/י ניקוד אם ההנמקה חסרה או לא מדויקת מדעית, גם אם התשובה הסופית נכונה.
+- סעיף שנשאר ריק מקבל אפס.
+- אל תיתן/תתני חצאי נקודות אלא אם הניקוד המקורי מאפשר זאת.
+3. צור/י קובץ PDF בדוק מעל תמונות הדף של התלמיד עצמו, בעט ירוק:
+- ניקוד הסעיף בתוך עיגול ירוק ליד כל שאלה וסעיף (למשל 3/4), במקום ריק שאינו מכסה את כתיבת התלמיד או את נוסח השאלה.
+- ✓ ליד תשובות נכונות ו־✗ ליד תשובות שגויות.
+- בכל ניקוד חסר: הערה קצרה בירוק שמסבירה את הטעות, את התשובה הנכונה וכמה הורד, למשל (−1).
+- אם התלמיד השאיר סעיף ריק, כתוב/כתבי את התשובה הנכונה במקומו.
+- בעמוד הראשון: הציון הסופי בתוך עיגול במשבצת "ציון סופי", ותיבת "הערכת המורה" ובה טבלה עם ניקוד כל שאלה, סיכום כל פרק, הציון הכולל ומשפט עידוד קצר עם עצה לשיפור.
+4. אחרי יצירת הקובץ פתח/י כל עמוד ובדוק/בדקי שאין חפיפה בין הבדיקה לכתיבת התלמיד, ושסכום הנקודות נכון חשבונית.
+5. שם הקובץ: בדיקה_[מספר נבחן]_[ציון].pdf. אם יש כמה דפי תלמידים, צור/י קובץ לכל מספר נבחן. אל תכתוב/תכתבי שם של אף תלמיד בקבצים או בתשובתך, גם אם הוא מופיע על הדף.
+ 
+בתשובתך בשיחה כתוב/כתבי רק:
+- הציון הסופי לכל מספר נבחן.
+- רשימה קצרה של הסעיפים שהורד בהם ניקוד וסיבת ההורדה.
+- כל הערה עבורי כמורה: טעות בנוסח המבחן, שרטוט לא ברור בהדפסה, או תשובה שלא הצלחת לקרוא.
+ 
+כתוב/כתבי את כל ההערות בעברית, בשפה שתלמיד ב[כיתה] מבין.</pre><button class="btn dark" id="copyBtn" type="button">העתקת הפרומפט</button></div><div class="box"><h2>🗂️ דוגמאות לתוצרים שנעשו בכלי <span class="n">2</span></h2><ul class="ex"><li><a href="files/grading-prompt-guide-he.docx" target="_blank" rel="noopener noreferrer"><span class="k">W</span><span><span class="t">מדריך שימוש בפרומפט הבדיקה <i class="lg lg-he">עברית</i></span><span class="d">שלבים, טיפים והפרומפט בעברית מוכן להעתקה</span></span></a></li><li><a href="files/grading-prompt-guide.docx" target="_blank" rel="noopener noreferrer"><span class="k">W</span><span><span class="t">מדריך שימוש בפרומפט הבדיקה (ערבית) <i class="lg lg-ar">عربي</i></span><span class="d">צעד אחר צעד, שמירת הפרומפט בפרויקט וטיפים לצילום</span></span></a></li></ul></div></div><aside><div class="sticky"><div class="box opener"><a class="btn dark" href="https://claude.ai/new" target="_blank" rel="noopener noreferrer">פתחו את Claude ↗</a><a class="btn soft" href="files/grading-prompt-user-guide-he.pdf" target="_blank" rel="noopener noreferrer">📘 עמוד ההדרכה המלא</a></div><div class="box"><h2>🎁 מה מקבלים?</h2><ul class="gets"><li>קובץ PDF בדוק לכל תלמיד</li><li>ציון לכל שאלה והערות בדיקה</li><li>סיכום ציונים וסיבות הורדה</li></ul></div><div class="box" style="background:#fffaf0"><p style="margin:0;font-size:14.5px;color:var(--muted)">🔒 תזכורת: הכלי מארגן את החשיבה וחוסך זמן, ואת התוצר תמיד בודקים לפני שהוא מגיע לתלמידים. אל תזינו שמות תלמידים בשום כלי בינה מלאכותית.</p></div></div></aside></div><nav class="pn"><a href="he/tool/grading/"><small>הכלי הקודם</small><b>מלווה בדיקת מבחנים</b></a><a class="nx" href="he/tool/mapping/"><small>הכלי הבא</small><b>פלטפורמה לבניית וניתוח מיפוי כיתתי</b></a></nav></div></div><!--/app--></main>
+
+<footer class="foot">
+  <img src="img/logo.png" alt="" width="34" height="34">
+  <div>
+    <b data-t="brand">הבזקים חכמים עם מונא מוסטפא</b>
+    <span data-t="footLine">כלים למורים ולרכזי הערכה · ההחלטה תמיד של המורה</span>
+    <a data-r="qr/" href="he/qr/" data-t="qrAll" style="display:block;color:#e3b44c;font-size:13px">כל קודי ה-QR להדפסה</a>
+    <span style="display:block;font-size:13px;margin-top:4px"><span data-t="rights">© 2026 מונא מוסטפא · כל הזכויות שמורות</span> · <a data-r="terms/" href="he/terms/" data-t="termsLink" style="color:#e3b44c">תנאי שימוש</a></span>
+  </div>
+</footer>
+
+<script src="tools.js"></script>
+<script src="app.js"></script>
+<script>/* ومضات ذكية: عدّ كل صفحة في الموقع (بدون تفريق بين اللغات) */
+(function(){function p(){var h=location.hash;h=h.indexOf("#/")===0?h.slice(2):"";return location.pathname.replace(/^\/(he|en)(?=\/)/,"").replace(/\/(index\.html)?$/,"")+(h?"/"+h:"")||"/";}
+var last="";function c(){var x=p();if(x==last||!window.goatcounter||!window.goatcounter.count)return;last=x;window.goatcounter.count({path:x});}
+window.addEventListener("hashchange",c);window.addEventListener("load",function(){var i=0,t=setInterval(function(){c();if(last||++i>20)clearInterval(t);},250);});})();</script>
+<script data-goatcounter="https://wamadat.goatcounter.com/count" data-goatcounter-settings='{"no_onload":true}' async src="//gc.zgo.at/count.js"></script>
+<script>/* ومضات ذكية: عداد زيارات عام */
+(function(){var MIN=100,show=location.hash=="#count"||/[?&]count\b/.test(location.search);
+fetch("https://wamadat.goatcounter.com/counter/TOTAL.json").then(function(r){return r.ok?r.json():null}).then(function(d){
+if(!d)return;var n=parseInt(String(d.count).replace(/[^0-9]/g,""),10)||0;if(n<MIN&&!show)return;
+var r=n>=MIN?Math.floor(n/10)*10:n,el=document.createElement("div");el.id="wm-visits";
+el.style.cssText="background:#12324a;color:#fff;text-align:center;padding:7px 12px;font-weight:600;font-size:15px;line-height:1.4;font-family:inherit;position:relative;z-index:50";
+function t(){var l=(document.documentElement.lang||"ar").slice(0,2),f=r.toLocaleString("en-US"),m=n>=MIN,b="<b style='color:#f2a541'>"+f+"</b>";
+el.dir=l=="en"?"ltr":"rtl";
+el.innerHTML="✨ "+(l=="he"?(m?"יותר מ־":"")+b+" כניסות לפלטפורמות הבזקים חכמים":l=="en"?(m?"Over ":"")+b+" visits to Smart Flashes platforms":(m?"أكثر من ":"")+b+" زيارة لمنصات ومضات ذكية");}
+t();document.body.insertBefore(el,document.body.firstChild);
+new MutationObserver(t).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
+}).catch(function(){});})();</script>
+</body>
+</html>
