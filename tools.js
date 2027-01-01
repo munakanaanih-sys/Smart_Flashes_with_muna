@@ -542,7 +542,7 @@ window.TOOLS = [
       label: { ar: "انسخوا الجدول إلى حسابكم", he: "העתקת הטבלה לחשבון שלכם", en: "Copy the sheet to your account" } }
   ],
   img: { ar: "img/calendar_ar.webp", he: "img/calendar_he.webp" },
-  video: { ar: { mp4: "files/calendar-video-ar.mp4" } },
+  video: { ar: { mp4: "files/calendar-video-ar.mp4" }, he: { mp4: "files/calendar-video-he.mp4" } },
   name:  { ar: "منشئ رزنامة الطاقم", he: "מחולל לוח עבודה לצוות", en: "Staff Calendar Builder" },
   short: { ar: "حوّلوا لوح الجانت المدرسي إلى رزنامة رقمية تفاعلية للطاقم، برابط واحد يُفتح من أي هاتف أو حاسوب.",
            he: "הפכו את לוח הגאנט של בית הספר ללוח עבודה דיגיטלי לצוות, עם קישור אחד שנפתח מכל טלפון או מחשב.",
